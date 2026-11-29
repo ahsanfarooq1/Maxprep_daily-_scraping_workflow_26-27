@@ -1,10 +1,7 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29 09:32:36 UTC",
- "regressions": [
-  "Oklahoma/Final_ok_accumulated_boys_26_27.json: player_records went down 180 -> 177",
-  "Oklahoma/Final_ok_accumulated_boys_26_27.json: total_gp went down 36 -> 35"
- ],
+ "generated_at": "2026-11-29 13:59:29 UTC",
+ "regressions": [],
  "final_files": 53,
  "states_sports": {
   "AL_boys": {
