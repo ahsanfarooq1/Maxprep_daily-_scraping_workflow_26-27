@@ -35,25 +35,36 @@ CORE = wf_core.CORE_DIR
 def add_total_games_scheduled(final, gaps):
     """Add `total_games_scheduled` to every team_total record: the number of games the gap finder
     found on that team's schedule (rows still on the schedule, stale duplicate contests excluded).
-    Teams with no schedule rows (e.g. schedule fetch failed) get 0."""
-    n = {}
+    Teams with no schedule rows (e.g. schedule fetch failed) get 0.
+    Also adds `wins`, `losses`, `win_pct` (wins / (wins + losses), 3 decimals; null before the first result) from the
+    result MaxPreps shows on the team's schedule ("W 88-64"). That result exists even when the box score does not,
+    so these are not limited to games with stats. Ties (rare) count in neither wins nor losses."""
+    n, wl = {}, {}
     if os.path.exists(gaps):
         with open(gaps, encoding="utf-8") as f:
             for r in json.load(f).get("games", []):
                 if r.get("on_schedule", True) and not r.get("duplicate_of"):
                     n[r["team_id"]] = n.get(r["team_id"], 0) + 1
+                    if r.get("result") in ("W", "L"):
+                        w = wl.setdefault(r["team_id"], [0, 0])
+                        w[0 if r["result"] == "W" else 1] += 1
     with open(final, encoding="utf-8") as f:
         recs = json.load(f)
     for i, r in enumerate(recs):
         if r.get("record_type") == "team_total":
             val = n.get(r.get("team_id"), 0)
+            w, l = wl.get(r.get("team_id"), (0, 0))
+            wlf = {"wins": w, "losses": l, "win_pct": round(w / (w + l), 3) if w + l else None}
             out = {}
-            for k, v in r.items():                      # key order: GP, TotalGamesChecked, total_games_scheduled, ...
-                if k != "total_games_scheduled":
+            for k, v in r.items():             # key order: GP, TotalGamesChecked, total_games_scheduled, wins, losses, win_pct, ...
+                if k not in ("total_games_scheduled", "wins", "losses", "win_pct"):
                     out[k] = v
                 if k == "TotalGamesChecked":
                     out["total_games_scheduled"] = val
+                    out.update(wlf)
             out.setdefault("total_games_scheduled", val)
+            for k2, v2 in wlf.items():
+                out.setdefault(k2, v2)
             recs[i] = out
     tmp = final + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:

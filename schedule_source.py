@@ -75,6 +75,28 @@ def _opponent_from_row(c, our_base_path):
     return others[0] if len(others) == 1 else ("", "")
 
 
+def _result_from_row(c, our_base_path):
+    """(result, our_score, opponent_score) from the two team rows in c[0] - the result MaxPreps shows on the
+    schedule page ("L 88-64"). Row layout (verified 2026-11 on the live schedule.json): tr[5] = "W"/"L"/"T"
+    (None until the game is played), tr[6] = that team's score. ("", None, None) while there is no result."""
+    rows = c[0] if isinstance(c, list) and c and isinstance(c[0], list) else []
+    ours = opp = None
+    for tr in rows:
+        if not (isinstance(tr, list) and len(tr) > 13 and isinstance(tr[13], str)):
+            continue
+        mine = team_path_from_row_url(tr[13]) == team_path_from_row_url(our_base_path)
+        if mine:
+            ours = tr
+        else:
+            opp = tr
+    if ours is None or opp is None:
+        return "", None, None
+    res, a, b = ours[5], ours[6], opp[6]
+    if res not in ("W", "L", "T") or not isinstance(a, int) or not isinstance(b, int) or isinstance(a, bool):
+        return "", None, None
+    return res, a, b
+
+
 def refs_from_contests(contests, team, state, sport, season, level, opp_index=None):
     """Schedule contests -> list of game-ref dicts."""
     bx, _ = legacy()
@@ -104,6 +126,7 @@ def refs_from_contests(contests, team, state, sport, season, level, opp_index=No
             opp_name = opp_name or ""
         if opp_path and "/" in opp_path:
             opp_path = bx.apply_level(opp_path, level)
+        result, our_score, opp_score = _result_from_row(c, base)
         refs.append({
             "game_key": key, "state": state, "sport": sport, "season": season, "level": level,
             "team_id": path, "team_name": team["teamName"], "team_url": team["teamUrl"],
@@ -113,6 +136,7 @@ def refs_from_contests(contests, team, state, sport, season, level, opp_index=No
             "ssid": (c[14] if len(c) > 14 and c[14] and c[14] != NULL_GUID else team_ssid) or "",
             "scheduled_time": sched if isinstance(sched, str) else "",
             "game_type": c[21] if len(c) > 21 and isinstance(c[21], str) else "",
+            "result": result, "team_score": our_score, "opponent_score": opp_score,
         })
     return refs
 

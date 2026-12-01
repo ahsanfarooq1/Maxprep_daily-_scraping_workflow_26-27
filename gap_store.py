@@ -109,6 +109,7 @@ def new_row(**f):
         "opponent_team_id": "", "opponent_team_name": "",
         "game_date": "", "game_url": "", "contest_id": "", "ssid": "",
         "scheduled_time": "", "game_type": "",
+        "result": "", "team_score": None, "opponent_score": None,
         "status": PENDING, "data_retrieved": False, "data_class": "",
         "first_seen": now_str(), "last_attempt": "", "last_success": "",
         "retry_count": 0, "cycle_attempts": 0, "next_retry_after": "",
@@ -483,6 +484,8 @@ class GapFile:
                 if f in ("game_date", "game_url") and row.get(f):
                     changed.append(f"{f}: {row[f]} -> {ref[f]}")
                 row[f] = ref[f]
+        if ref.get("result"):                  # final score shown on the schedule: a correction is not a schedule change
+            row["result"], row["team_score"], row["opponent_score"] = ref["result"], ref.get("team_score"), ref.get("opponent_score")
         row["on_schedule"] = True
         if changed:
             msg = "Schedule changed (" + "; ".join(changed) + ")"
