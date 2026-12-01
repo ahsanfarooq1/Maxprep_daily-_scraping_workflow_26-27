@@ -1,0 +1,4303 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01 10:51:33 UTC",
+ "regressions": [],
+ "final_files": 55,
+ "states_sports": {
+  "AL_boys": {
+   "games": 6010,
+   "status": {
+    "SUCCESS": 476,
+    "PENDING": 4346,
+    "NO_DATA": 1188
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 70,
+     "SUCCESS": 27
+    },
+    "2026-11-11": {
+     "NO_DATA": 22,
+     "SUCCESS": 10
+    },
+    "2026-11-12": {
+     "SUCCESS": 34,
+     "NO_DATA": 48
+    },
+    "2026-11-13": {
+     "NO_DATA": 61,
+     "SUCCESS": 23
+    },
+    "2026-11-14": {
+     "NO_DATA": 21,
+     "SUCCESS": 13
+    },
+    "2026-11-16": {
+     "NO_DATA": 45,
+     "PENDING": 3,
+     "SUCCESS": 33
+    },
+    "2026-11-17": {
+     "NO_DATA": 87,
+     "SUCCESS": 57,
+     "PENDING": 5
+    },
+    "2026-11-18": {
+     "NO_DATA": 5,
+     "SUCCESS": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 78,
+     "SUCCESS": 49,
+     "PENDING": 8
+    },
+    "2026-11-20": {
+     "SUCCESS": 39,
+     "NO_DATA": 84,
+     "PENDING": 13
+    },
+    "2026-11-21": {
+     "NO_DATA": 42,
+     "PENDING": 4,
+     "SUCCESS": 18
+    },
+    "2026-11-23": {
+     "SUCCESS": 44,
+     "NO_DATA": 108,
+     "PENDING": 11
+    },
+    "2026-11-24": {
+     "SUCCESS": 47,
+     "NO_DATA": 127,
+     "PENDING": 9
+    },
+    "2026-11-25": {
+     "SUCCESS": 13,
+     "NO_DATA": 39,
+     "PENDING": 1
+    },
+    "2026-11-26": {
+     "NO_DATA": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 9,
+     "PENDING": 2,
+     "SUCCESS": 2
+    },
+    "2026-11-28": {
+     "NO_DATA": 7,
+     "PENDING": 1,
+     "SUCCESS": 3
+    },
+    "2026-11-30": {
+     "PENDING": 9,
+     "NO_DATA": 81,
+     "SUCCESS": 10
+    },
+    "2026-12-01": {
+     "PENDING": 11,
+     "NO_DATA": 172
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "AL_girls": {
+   "games": 5751,
+   "status": {
+    "SUCCESS": 434,
+    "NO_DATA": 1281,
+    "PENDING": 4036
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 67,
+     "SUCCESS": 29
+    },
+    "2026-11-11": {
+     "SUCCESS": 10,
+     "NO_DATA": 21
+    },
+    "2026-11-12": {
+     "NO_DATA": 57,
+     "SUCCESS": 24
+    },
+    "2026-11-13": {
+     "NO_DATA": 64,
+     "SUCCESS": 24
+    },
+    "2026-11-14": {
+     "SUCCESS": 22,
+     "NO_DATA": 44
+    },
+    "2026-11-16": {
+     "NO_DATA": 51,
+     "PENDING": 3,
+     "SUCCESS": 25
+    },
+    "2026-11-17": {
+     "NO_DATA": 98,
+     "SUCCESS": 51,
+     "PENDING": 2
+    },
+    "2026-11-18": {
+     "SUCCESS": 2,
+     "NO_DATA": 9
+    },
+    "2026-11-19": {
+     "NO_DATA": 93,
+     "SUCCESS": 39,
+     "PENDING": 8
+    },
+    "2026-11-20": {
+     "SUCCESS": 34,
+     "NO_DATA": 87,
+     "PENDING": 13
+    },
+    "2026-11-21": {
+     "NO_DATA": 35,
+     "SUCCESS": 19,
+     "PENDING": 3
+    },
+    "2026-11-23": {
+     "SUCCESS": 37,
+     "NO_DATA": 116,
+     "PENDING": 7
+    },
+    "2026-11-24": {
+     "SUCCESS": 26,
+     "NO_DATA": 116,
+     "PENDING": 10
+    },
+    "2026-11-25": {
+     "NO_DATA": 38,
+     "PENDING": 4,
+     "SUCCESS": 8
+    },
+    "2026-11-26": {
+     "PENDING": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 9,
+     "SUCCESS": 3,
+     "PENDING": 2
+    },
+    "2026-11-28": {
+     "NO_DATA": 7,
+     "SUCCESS": 3,
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "PENDING": 10,
+     "NO_DATA": 75,
+     "SUCCESS": 9
+    },
+    "2026-12-01": {
+     "NO_DATA": 175,
+     "PENDING": 14
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "AZ_boys": {
+   "games": 3427,
+   "status": {
+    "NO_DATA": 309,
+    "PENDING": 2753,
+    "SUCCESS": 365
+   },
+   "recent_by_date": {
+    "2026-11-11": {
+     "SUCCESS": 1
+    },
+    "2026-11-13": {
+     "SUCCESS": 2
+    },
+    "2026-11-14": {
+     "SUCCESS": 3
+    },
+    "2026-11-15": {
+     "SUCCESS": 1,
+     "PENDING": 1
+    },
+    "2026-11-16": {
+     "NO_DATA": 2
+    },
+    "2026-11-18": {
+     "SUCCESS": 52,
+     "NO_DATA": 21,
+     "PENDING": 1
+    },
+    "2026-11-19": {
+     "SUCCESS": 19,
+     "NO_DATA": 8
+    },
+    "2026-11-20": {
+     "SUCCESS": 57,
+     "NO_DATA": 19
+    },
+    "2026-11-21": {
+     "SUCCESS": 19,
+     "NO_DATA": 7
+    },
+    "2026-11-22": {
+     "NO_DATA": 1
+    },
+    "2026-11-23": {
+     "SUCCESS": 35,
+     "NO_DATA": 23,
+     "PENDING": 2
+    },
+    "2026-11-24": {
+     "SUCCESS": 40,
+     "NO_DATA": 37
+    },
+    "2026-11-25": {
+     "SUCCESS": 30,
+     "NO_DATA": 13,
+     "PENDING": 1
+    },
+    "2026-11-26": {
+     "SUCCESS": 2
+    },
+    "2026-11-27": {
+     "SUCCESS": 40,
+     "NO_DATA": 26
+    },
+    "2026-11-28": {
+     "SUCCESS": 44,
+     "NO_DATA": 35,
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 27,
+     "SUCCESS": 7
+    },
+    "2026-12-01": {
+     "NO_DATA": 82,
+     "PENDING": 4
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "AZ_girls": {
+   "games": 3014,
+   "status": {
+    "NO_DATA": 256,
+    "PENDING": 2475,
+    "SUCCESS": 283
+   },
+   "recent_by_date": {
+    "2026-11-12": {
+     "NO_DATA": 1
+    },
+    "2026-11-13": {
+     "SUCCESS": 1,
+     "NO_DATA": 2
+    },
+    "2026-11-16": {
+     "NO_DATA": 1
+    },
+    "2026-11-18": {
+     "SUCCESS": 52,
+     "NO_DATA": 18
+    },
+    "2026-11-19": {
+     "SUCCESS": 21,
+     "NO_DATA": 13,
+     "PENDING": 1
+    },
+    "2026-11-20": {
+     "SUCCESS": 44,
+     "NO_DATA": 21,
+     "PENDING": 2
+    },
+    "2026-11-21": {
+     "SUCCESS": 17,
+     "NO_DATA": 9,
+     "PENDING": 1
+    },
+    "2026-11-23": {
+     "SUCCESS": 36,
+     "NO_DATA": 18,
+     "PENDING": 2
+    },
+    "2026-11-24": {
+     "NO_DATA": 32,
+     "SUCCESS": 41,
+     "PENDING": 1
+    },
+    "2026-11-25": {
+     "NO_DATA": 5,
+     "SUCCESS": 11
+    },
+    "2026-11-27": {
+     "SUCCESS": 30,
+     "PENDING": 1,
+     "NO_DATA": 15
+    },
+    "2026-11-28": {
+     "SUCCESS": 24,
+     "NO_DATA": 15
+    },
+    "2026-11-30": {
+     "NO_DATA": 33,
+     "PENDING": 2,
+     "SUCCESS": 6
+    },
+    "2026-12-01": {
+     "NO_DATA": 73,
+     "PENDING": 2
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "AR_boys": {
+   "games": 3816,
+   "status": {
+    "NO_DATA": 931,
+    "SUCCESS": 126,
+    "PENDING": 2759
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 72,
+     "SUCCESS": 9,
+     "PENDING": 1
+    },
+    "2026-11-11": {
+     "NO_DATA": 3
+    },
+    "2026-11-12": {
+     "SUCCESS": 4,
+     "NO_DATA": 53
+    },
+    "2026-11-13": {
+     "NO_DATA": 51,
+     "SUCCESS": 9
+    },
+    "2026-11-14": {
+     "NO_DATA": 16,
+     "SUCCESS": 2
+    },
+    "2026-11-16": {
+     "SUCCESS": 5,
+     "NO_DATA": 28,
+     "PENDING": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 88,
+     "SUCCESS": 16,
+     "PENDING": 2
+    },
+    "2026-11-18": {
+     "NO_DATA": 10,
+     "SUCCESS": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 67,
+     "SUCCESS": 9,
+     "PENDING": 6
+    },
+    "2026-11-20": {
+     "NO_DATA": 57,
+     "SUCCESS": 8,
+     "PENDING": 3
+    },
+    "2026-11-21": {
+     "NO_DATA": 29,
+     "SUCCESS": 3,
+     "PENDING": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 49,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-24": {
+     "NO_DATA": 39,
+     "SUCCESS": 3,
+     "PENDING": 7
+    },
+    "2026-11-25": {
+     "NO_DATA": 1
+    },
+    "2026-11-26": {
+     "NO_DATA": 2
+    },
+    "2026-11-27": {
+     "NO_DATA": 13,
+     "SUCCESS": 3
+    },
+    "2026-11-28": {
+     "NO_DATA": 10,
+     "SUCCESS": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 44,
+     "SUCCESS": 1,
+     "PENDING": 2
+    },
+    "2026-12-01": {
+     "NO_DATA": 92,
+     "PENDING": 6
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "AR_girls": {
+   "games": 3485,
+   "status": {
+    "NO_DATA": 908,
+    "PENDING": 2472,
+    "SUCCESS": 105
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 79,
+     "SUCCESS": 14
+    },
+    "2026-11-11": {
+     "NO_DATA": 2,
+     "SUCCESS": 1
+    },
+    "2026-11-12": {
+     "NO_DATA": 60,
+     "SUCCESS": 10
+    },
+    "2026-11-13": {
+     "NO_DATA": 48,
+     "SUCCESS": 8
+    },
+    "2026-11-14": {
+     "SUCCESS": 2,
+     "PENDING": 1,
+     "NO_DATA": 12
+    },
+    "2026-11-15": {
+     "NO_DATA": 1
+    },
+    "2026-11-16": {
+     "NO_DATA": 47,
+     "SUCCESS": 7
+    },
+    "2026-11-17": {
+     "NO_DATA": 86,
+     "PENDING": 6,
+     "SUCCESS": 14
+    },
+    "2026-11-18": {
+     "NO_DATA": 9,
+     "SUCCESS": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 75,
+     "SUCCESS": 12,
+     "PENDING": 6
+    },
+    "2026-11-20": {
+     "NO_DATA": 53,
+     "PENDING": 5,
+     "SUCCESS": 3
+    },
+    "2026-11-21": {
+     "NO_DATA": 24,
+     "SUCCESS": 7,
+     "PENDING": 2
+    },
+    "2026-11-23": {
+     "NO_DATA": 50,
+     "SUCCESS": 5,
+     "PENDING": 1
+    },
+    "2026-11-24": {
+     "NO_DATA": 39,
+     "SUCCESS": 5,
+     "PENDING": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 7
+    },
+    "2026-11-28": {
+     "NO_DATA": 7,
+     "SUCCESS": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 47,
+     "PENDING": 2
+    },
+    "2026-12-01": {
+     "NO_DATA": 85,
+     "PENDING": 3
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "CA_boys": {
+   "games": 15968,
+   "status": {
+    "NO_DATA": 1784,
+    "SUCCESS": 981,
+    "PENDING": 13203
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 1,
+     "NO_DATA": 2
+    },
+    "2026-11-11": {
+     "SUCCESS": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-12": {
+     "SUCCESS": 1,
+     "NO_DATA": 3
+    },
+    "2026-11-13": {
+     "NO_DATA": 21,
+     "SUCCESS": 15
+    },
+    "2026-11-14": {
+     "NO_DATA": 9,
+     "SUCCESS": 4
+    },
+    "2026-11-15": {
+     "NO_DATA": 1
+    },
+    "2026-11-16": {
+     "PENDING": 5,
+     "SUCCESS": 72,
+     "NO_DATA": 78
+    },
+    "2026-11-17": {
+     "NO_DATA": 108,
+     "SUCCESS": 77,
+     "PENDING": 4
+    },
+    "2026-11-18": {
+     "NO_DATA": 126,
+     "SUCCESS": 87,
+     "PENDING": 8
+    },
+    "2026-11-19": {
+     "SUCCESS": 91,
+     "NO_DATA": 123,
+     "PENDING": 11
+    },
+    "2026-11-20": {
+     "NO_DATA": 120,
+     "SUCCESS": 141,
+     "PENDING": 25
+    },
+    "2026-11-21": {
+     "SUCCESS": 92,
+     "NO_DATA": 121,
+     "PENDING": 11
+    },
+    "2026-11-23": {
+     "NO_DATA": 114,
+     "SUCCESS": 84,
+     "PENDING": 17
+    },
+    "2026-11-24": {
+     "NO_DATA": 159,
+     "SUCCESS": 127,
+     "PENDING": 30
+    },
+    "2026-11-25": {
+     "NO_DATA": 56,
+     "SUCCESS": 53,
+     "PENDING": 3
+    },
+    "2026-11-26": {
+     "NO_DATA": 3,
+     "PENDING": 2,
+     "SUCCESS": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 84,
+     "PENDING": 7,
+     "SUCCESS": 44
+    },
+    "2026-11-28": {
+     "NO_DATA": 171,
+     "SUCCESS": 60,
+     "PENDING": 11
+    },
+    "2026-11-30": {
+     "NO_DATA": 160,
+     "SUCCESS": 28,
+     "PENDING": 19
+    },
+    "2026-12-01": {
+     "NO_DATA": 316,
+     "PENDING": 24
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "CA_girls": {
+   "games": 14571,
+   "status": {
+    "PENDING": 12023,
+    "SUCCESS": 970,
+    "NO_DATA": 1578
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 2
+    },
+    "2026-11-11": {
+     "NO_DATA": 1
+    },
+    "2026-11-12": {
+     "SUCCESS": 1,
+     "NO_DATA": 9
+    },
+    "2026-11-13": {
+     "NO_DATA": 16,
+     "SUCCESS": 8
+    },
+    "2026-11-14": {
+     "NO_DATA": 17,
+     "SUCCESS": 3
+    },
+    "2026-11-15": {
+     "NO_DATA": 1
+    },
+    "2026-11-16": {
+     "PENDING": 8,
+     "SUCCESS": 78,
+     "NO_DATA": 90
+    },
+    "2026-11-17": {
+     "NO_DATA": 123,
+     "SUCCESS": 96,
+     "PENDING": 14
+    },
+    "2026-11-18": {
+     "SUCCESS": 80,
+     "NO_DATA": 97,
+     "PENDING": 8
+    },
+    "2026-11-19": {
+     "SUCCESS": 105,
+     "NO_DATA": 134,
+     "PENDING": 20
+    },
+    "2026-11-20": {
+     "SUCCESS": 139,
+     "PENDING": 22,
+     "NO_DATA": 119
+    },
+    "2026-11-21": {
+     "PENDING": 19,
+     "NO_DATA": 85,
+     "SUCCESS": 105
+    },
+    "2026-11-23": {
+     "SUCCESS": 90,
+     "NO_DATA": 95,
+     "PENDING": 18
+    },
+    "2026-11-24": {
+     "NO_DATA": 131,
+     "PENDING": 31,
+     "SUCCESS": 105
+    },
+    "2026-11-25": {
+     "NO_DATA": 43,
+     "SUCCESS": 39,
+     "PENDING": 13
+    },
+    "2026-11-26": {
+     "PENDING": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 48,
+     "PENDING": 10,
+     "SUCCESS": 28
+    },
+    "2026-11-28": {
+     "NO_DATA": 81,
+     "PENDING": 12,
+     "SUCCESS": 46
+    },
+    "2026-11-29": {
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 160,
+     "SUCCESS": 47,
+     "PENDING": 16
+    },
+    "2026-12-01": {
+     "NO_DATA": 322,
+     "PENDING": 36
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "CO_boys": {
+   "games": 3634,
+   "status": {
+    "NO_DATA": 75,
+    "PENDING": 3555,
+    "SUCCESS": 4
+   },
+   "recent_by_date": {
+    "2026-11-21": {
+     "NO_DATA": 1,
+     "PENDING": 4
+    },
+    "2026-11-24": {
+     "NO_DATA": 1,
+     "PENDING": 6
+    },
+    "2026-11-25": {
+     "PENDING": 6
+    },
+    "2026-11-27": {
+     "NO_DATA": 2,
+     "PENDING": 1
+    },
+    "2026-11-28": {
+     "SUCCESS": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 9,
+     "SUCCESS": 3
+    },
+    "2026-12-01": {
+     "PENDING": 2,
+     "NO_DATA": 62
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "CO_girls": {
+   "games": 3398,
+   "status": {
+    "PENDING": 3326,
+    "NO_DATA": 69,
+    "SUCCESS": 3
+   },
+   "recent_by_date": {
+    "2026-11-18": {
+     "NO_DATA": 1
+    },
+    "2026-11-21": {
+     "PENDING": 3
+    },
+    "2026-11-23": {
+     "PENDING": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-24": {
+     "PENDING": 1
+    },
+    "2026-11-28": {
+     "PENDING": 4,
+     "NO_DATA": 3
+    },
+    "2026-11-30": {
+     "NO_DATA": 9,
+     "SUCCESS": 3,
+     "PENDING": 4
+    },
+    "2026-12-01": {
+     "PENDING": 3,
+     "NO_DATA": 55
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "FL_boys": {
+   "games": 9213,
+   "status": {
+    "NO_DATA": 1104,
+    "PENDING": 7126,
+    "SUCCESS": 982,
+    "RETRY": 1
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 28,
+     "NO_DATA": 49,
+     "PENDING": 2
+    },
+    "2026-11-11": {
+     "NO_DATA": 20,
+     "SUCCESS": 2
+    },
+    "2026-11-12": {
+     "SUCCESS": 19,
+     "NO_DATA": 38,
+     "PENDING": 1
+    },
+    "2026-11-13": {
+     "SUCCESS": 25,
+     "NO_DATA": 27,
+     "PENDING": 1
+    },
+    "2026-11-14": {
+     "SUCCESS": 9,
+     "NO_DATA": 13,
+     "PENDING": 1
+    },
+    "2026-11-15": {
+     "NO_DATA": 3
+    },
+    "2026-11-16": {
+     "SUCCESS": 104,
+     "NO_DATA": 29,
+     "PENDING": 2
+    },
+    "2026-11-17": {
+     "SUCCESS": 162,
+     "NO_DATA": 70,
+     "PENDING": 5
+    },
+    "2026-11-18": {
+     "SUCCESS": 61,
+     "NO_DATA": 34,
+     "PENDING": 1
+    },
+    "2026-11-19": {
+     "SUCCESS": 110,
+     "NO_DATA": 75,
+     "PENDING": 22
+    },
+    "2026-11-20": {
+     "NO_DATA": 64,
+     "SUCCESS": 119,
+     "PENDING": 21
+    },
+    "2026-11-21": {
+     "SUCCESS": 28,
+     "NO_DATA": 16,
+     "PENDING": 3
+    },
+    "2026-11-22": {
+     "NO_DATA": 3,
+     "PENDING": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 46,
+     "SUCCESS": 66,
+     "PENDING": 14
+    },
+    "2026-11-24": {
+     "NO_DATA": 52,
+     "SUCCESS": 77,
+     "PENDING": 12
+    },
+    "2026-11-25": {
+     "NO_DATA": 20,
+     "SUCCESS": 7,
+     "PENDING": 2
+    },
+    "2026-11-26": {
+     "NO_DATA": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 47,
+     "NO_DATA": 34,
+     "PENDING": 13
+    },
+    "2026-11-28": {
+     "NO_DATA": 63,
+     "SUCCESS": 51,
+     "PENDING": 13
+    },
+    "2026-11-29": {
+     "NO_DATA": 1
+    },
+    "2026-11-30": {
+     "SUCCESS": 17,
+     "NO_DATA": 97,
+     "PENDING": 9
+    },
+    "2026-12-01": {
+     "NO_DATA": 260,
+     "PENDING": 11
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "FL_girls": {
+   "games": 6974,
+   "status": {
+    "NO_DATA": 830,
+    "SUCCESS": 721,
+    "PENDING": 5423
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 42,
+     "PENDING": 1,
+     "SUCCESS": 23
+    },
+    "2026-11-11": {
+     "NO_DATA": 6,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-12": {
+     "SUCCESS": 15,
+     "NO_DATA": 22
+    },
+    "2026-11-13": {
+     "NO_DATA": 15,
+     "SUCCESS": 8,
+     "PENDING": 1
+    },
+    "2026-11-14": {
+     "NO_DATA": 3,
+     "SUCCESS": 2
+    },
+    "2026-11-15": {
+     "SUCCESS": 1
+    },
+    "2026-11-16": {
+     "NO_DATA": 36,
+     "SUCCESS": 80,
+     "PENDING": 10
+    },
+    "2026-11-17": {
+     "NO_DATA": 69,
+     "SUCCESS": 142,
+     "PENDING": 6
+    },
+    "2026-11-18": {
+     "SUCCESS": 66,
+     "NO_DATA": 39,
+     "PENDING": 3
+    },
+    "2026-11-19": {
+     "SUCCESS": 104,
+     "NO_DATA": 82,
+     "PENDING": 18
+    },
+    "2026-11-20": {
+     "SUCCESS": 72,
+     "NO_DATA": 48,
+     "PENDING": 18
+    },
+    "2026-11-21": {
+     "SUCCESS": 21,
+     "NO_DATA": 7,
+     "PENDING": 4
+    },
+    "2026-11-22": {
+     "SUCCESS": 2,
+     "NO_DATA": 1,
+     "PENDING": 2
+    },
+    "2026-11-23": {
+     "SUCCESS": 41,
+     "NO_DATA": 36,
+     "PENDING": 7
+    },
+    "2026-11-24": {
+     "NO_DATA": 30,
+     "SUCCESS": 47,
+     "PENDING": 10
+    },
+    "2026-11-25": {
+     "NO_DATA": 10,
+     "SUCCESS": 9,
+     "PENDING": 2
+    },
+    "2026-11-27": {
+     "NO_DATA": 14,
+     "SUCCESS": 20,
+     "PENDING": 9
+    },
+    "2026-11-28": {
+     "SUCCESS": 16,
+     "PENDING": 7,
+     "NO_DATA": 18
+    },
+    "2026-11-29": {
+     "SUCCESS": 1,
+     "NO_DATA": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 95,
+     "PENDING": 5,
+     "SUCCESS": 24
+    },
+    "2026-12-01": {
+     "NO_DATA": 211,
+     "PENDING": 17
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "GA_boys": {
+   "games": 7314,
+   "status": {
+    "NO_DATA": 873,
+    "SUCCESS": 606,
+    "PENDING": 5835
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 59,
+     "NO_DATA": 36
+    },
+    "2026-11-11": {
+     "SUCCESS": 4,
+     "NO_DATA": 9
+    },
+    "2026-11-12": {
+     "NO_DATA": 21,
+     "SUCCESS": 25
+    },
+    "2026-11-13": {
+     "SUCCESS": 49,
+     "NO_DATA": 42
+    },
+    "2026-11-14": {
+     "SUCCESS": 33,
+     "NO_DATA": 45
+    },
+    "2026-11-16": {
+     "PENDING": 4,
+     "NO_DATA": 10,
+     "SUCCESS": 5
+    },
+    "2026-11-17": {
+     "SUCCESS": 86,
+     "NO_DATA": 67,
+     "PENDING": 6
+    },
+    "2026-11-18": {
+     "SUCCESS": 4,
+     "NO_DATA": 6
+    },
+    "2026-11-19": {
+     "PENDING": 4,
+     "NO_DATA": 41,
+     "SUCCESS": 34
+    },
+    "2026-11-20": {
+     "SUCCESS": 53,
+     "PENDING": 7,
+     "NO_DATA": 47
+    },
+    "2026-11-21": {
+     "NO_DATA": 53,
+     "SUCCESS": 45,
+     "PENDING": 4
+    },
+    "2026-11-23": {
+     "NO_DATA": 66,
+     "SUCCESS": 36,
+     "PENDING": 9
+    },
+    "2026-11-24": {
+     "NO_DATA": 69,
+     "PENDING": 10,
+     "SUCCESS": 34
+    },
+    "2026-11-25": {
+     "PENDING": 1,
+     "NO_DATA": 3
+    },
+    "2026-11-27": {
+     "SUCCESS": 16,
+     "NO_DATA": 18,
+     "PENDING": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 32,
+     "SUCCESS": 15,
+     "PENDING": 5
+    },
+    "2026-11-30": {
+     "SUCCESS": 4,
+     "NO_DATA": 18
+    },
+    "2026-12-01": {
+     "NO_DATA": 189,
+     "PENDING": 8
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "GA_girls": {
+   "games": 6501,
+   "status": {
+    "NO_DATA": 784,
+    "PENDING": 5184,
+    "SUCCESS": 533
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 42,
+     "SUCCESS": 48
+    },
+    "2026-11-11": {
+     "NO_DATA": 8,
+     "SUCCESS": 1
+    },
+    "2026-11-12": {
+     "NO_DATA": 23,
+     "SUCCESS": 18
+    },
+    "2026-11-13": {
+     "NO_DATA": 28,
+     "SUCCESS": 43
+    },
+    "2026-11-14": {
+     "NO_DATA": 33,
+     "SUCCESS": 39
+    },
+    "2026-11-16": {
+     "PENDING": 2,
+     "SUCCESS": 5,
+     "NO_DATA": 5
+    },
+    "2026-11-17": {
+     "SUCCESS": 81,
+     "NO_DATA": 70,
+     "PENDING": 4
+    },
+    "2026-11-18": {
+     "NO_DATA": 3,
+     "SUCCESS": 2
+    },
+    "2026-11-19": {
+     "NO_DATA": 32,
+     "SUCCESS": 41
+    },
+    "2026-11-20": {
+     "NO_DATA": 46,
+     "PENDING": 4,
+     "SUCCESS": 40
+    },
+    "2026-11-21": {
+     "NO_DATA": 49,
+     "SUCCESS": 54,
+     "PENDING": 2
+    },
+    "2026-11-23": {
+     "NO_DATA": 55,
+     "SUCCESS": 44,
+     "PENDING": 4
+    },
+    "2026-11-24": {
+     "PENDING": 14,
+     "SUCCESS": 35,
+     "NO_DATA": 62
+    },
+    "2026-11-25": {
+     "PENDING": 1,
+     "NO_DATA": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 9,
+     "NO_DATA": 17,
+     "PENDING": 2
+    },
+    "2026-11-28": {
+     "SUCCESS": 8,
+     "NO_DATA": 23,
+     "PENDING": 3
+    },
+    "2026-11-30": {
+     "NO_DATA": 14
+    },
+    "2026-12-01": {
+     "NO_DATA": 179,
+     "PENDING": 8
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "ID_boys": {
+   "games": 1579,
+   "status": {
+    "NO_DATA": 53,
+    "PENDING": 1524,
+    "SUCCESS": 2
+   },
+   "recent_by_date": {
+    "2026-11-23": {
+     "PENDING": 2
+    },
+    "2026-11-24": {
+     "NO_DATA": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 7,
+     "SUCCESS": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 11,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 34
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "ID_girls": {
+   "games": 1586,
+   "status": {
+    "NO_DATA": 155,
+    "PENDING": 1292,
+    "SUCCESS": 139
+   },
+   "recent_by_date": {
+    "2026-11-13": {
+     "SUCCESS": 7,
+     "NO_DATA": 4,
+     "PENDING": 1
+    },
+    "2026-11-14": {
+     "SUCCESS": 15,
+     "NO_DATA": 8,
+     "PENDING": 3
+    },
+    "2026-11-16": {
+     "SUCCESS": 4,
+     "NO_DATA": 6
+    },
+    "2026-11-17": {
+     "NO_DATA": 17,
+     "SUCCESS": 24,
+     "PENDING": 1
+    },
+    "2026-11-18": {
+     "NO_DATA": 9,
+     "SUCCESS": 5
+    },
+    "2026-11-19": {
+     "NO_DATA": 19,
+     "SUCCESS": 30,
+     "PENDING": 1
+    },
+    "2026-11-20": {
+     "SUCCESS": 19,
+     "NO_DATA": 13,
+     "PENDING": 3
+    },
+    "2026-11-21": {
+     "NO_DATA": 15,
+     "SUCCESS": 16
+    },
+    "2026-11-23": {
+     "NO_DATA": 2,
+     "SUCCESS": 4,
+     "PENDING": 1
+    },
+    "2026-11-24": {
+     "NO_DATA": 10,
+     "SUCCESS": 10
+    },
+    "2026-11-28": {
+     "PENDING": 2,
+     "SUCCESS": 2
+    },
+    "2026-11-30": {
+     "SUCCESS": 3,
+     "NO_DATA": 6
+    },
+    "2026-12-01": {
+     "PENDING": 2,
+     "NO_DATA": 44
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "IL_boys": {
+   "games": 8919,
+   "status": {
+    "SUCCESS": 360,
+    "NO_DATA": 1087,
+    "PENDING": 7472
+   },
+   "recent_by_date": {
+    "2026-11-11": {
+     "NO_DATA": 1
+    },
+    "2026-11-12": {
+     "NO_DATA": 1
+    },
+    "2026-11-13": {
+     "NO_DATA": 2,
+     "SUCCESS": 1
+    },
+    "2026-11-16": {
+     "NO_DATA": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 3,
+     "SUCCESS": 3
+    },
+    "2026-11-18": {
+     "SUCCESS": 1
+    },
+    "2026-11-19": {
+     "SUCCESS": 4
+    },
+    "2026-11-20": {
+     "SUCCESS": 7,
+     "NO_DATA": 2
+    },
+    "2026-11-21": {
+     "SUCCESS": 4,
+     "NO_DATA": 2
+    },
+    "2026-11-23": {
+     "SUCCESS": 70,
+     "NO_DATA": 165,
+     "PENDING": 14
+    },
+    "2026-11-24": {
+     "NO_DATA": 155,
+     "PENDING": 8,
+     "SUCCESS": 79
+    },
+    "2026-11-25": {
+     "NO_DATA": 159,
+     "SUCCESS": 57,
+     "PENDING": 8
+    },
+    "2026-11-26": {
+     "PENDING": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 59,
+     "NO_DATA": 159,
+     "PENDING": 3
+    },
+    "2026-11-28": {
+     "SUCCESS": 62,
+     "NO_DATA": 175,
+     "PENDING": 10
+    },
+    "2026-11-29": {
+     "NO_DATA": 2
+    },
+    "2026-11-30": {
+     "SUCCESS": 10,
+     "NO_DATA": 52
+    },
+    "2026-12-01": {
+     "NO_DATA": 205,
+     "PENDING": 4
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "IL_girls": {
+   "games": 8331,
+   "status": {
+    "SUCCESS": 691,
+    "NO_DATA": 1201,
+    "PENDING": 6439
+   },
+   "recent_by_date": {
+    "2026-11-12": {
+     "SUCCESS": 1
+    },
+    "2026-11-13": {
+     "NO_DATA": 1
+    },
+    "2026-11-14": {
+     "NO_DATA": 1
+    },
+    "2026-11-16": {
+     "NO_DATA": 87,
+     "SUCCESS": 90,
+     "PENDING": 5
+    },
+    "2026-11-17": {
+     "SUCCESS": 82,
+     "NO_DATA": 78,
+     "PENDING": 2
+    },
+    "2026-11-18": {
+     "NO_DATA": 84,
+     "SUCCESS": 55,
+     "PENDING": 4
+    },
+    "2026-11-19": {
+     "NO_DATA": 92,
+     "SUCCESS": 75,
+     "PENDING": 2
+    },
+    "2026-11-20": {
+     "NO_DATA": 88,
+     "SUCCESS": 63,
+     "PENDING": 10
+    },
+    "2026-11-21": {
+     "NO_DATA": 148,
+     "SUCCESS": 103,
+     "PENDING": 10
+    },
+    "2026-11-22": {
+     "NO_DATA": 3,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 75,
+     "SUCCESS": 56,
+     "PENDING": 9
+    },
+    "2026-11-24": {
+     "SUCCESS": 58,
+     "NO_DATA": 99,
+     "PENDING": 14
+    },
+    "2026-11-25": {
+     "NO_DATA": 37,
+     "PENDING": 6,
+     "SUCCESS": 15
+    },
+    "2026-11-27": {
+     "NO_DATA": 47,
+     "PENDING": 8,
+     "SUCCESS": 26
+    },
+    "2026-11-28": {
+     "NO_DATA": 64,
+     "SUCCESS": 28,
+     "PENDING": 10
+    },
+    "2026-11-29": {
+     "SUCCESS": 2,
+     "NO_DATA": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 123,
+     "SUCCESS": 33,
+     "PENDING": 9
+    },
+    "2026-12-01": {
+     "NO_DATA": 167,
+     "PENDING": 4
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "IN_boys": {
+   "games": 5107,
+   "status": {
+    "NO_DATA": 309,
+    "PENDING": 4564,
+    "SUCCESS": 234
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 2
+    },
+    "2026-11-12": {
+     "SUCCESS": 3
+    },
+    "2026-11-13": {
+     "NO_DATA": 4,
+     "SUCCESS": 5
+    },
+    "2026-11-14": {
+     "SUCCESS": 5,
+     "NO_DATA": 5
+    },
+    "2026-11-16": {
+     "SUCCESS": 3
+    },
+    "2026-11-17": {
+     "SUCCESS": 4,
+     "NO_DATA": 4
+    },
+    "2026-11-18": {
+     "NO_DATA": 10,
+     "PENDING": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 29,
+     "SUCCESS": 5,
+     "PENDING": 5
+    },
+    "2026-11-20": {
+     "NO_DATA": 14,
+     "SUCCESS": 7
+    },
+    "2026-11-21": {
+     "PENDING": 4,
+     "NO_DATA": 28,
+     "SUCCESS": 7
+    },
+    "2026-11-23": {
+     "SUCCESS": 11,
+     "NO_DATA": 9,
+     "PENDING": 1
+    },
+    "2026-11-24": {
+     "SUCCESS": 59,
+     "NO_DATA": 31,
+     "PENDING": 2
+    },
+    "2026-11-25": {
+     "PENDING": 3,
+     "SUCCESS": 40,
+     "NO_DATA": 18
+    },
+    "2026-11-27": {
+     "NO_DATA": 8,
+     "SUCCESS": 3,
+     "PENDING": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 50,
+     "SUCCESS": 58,
+     "PENDING": 6
+    },
+    "2026-11-30": {
+     "NO_DATA": 9,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 75,
+     "PENDING": 7
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "IN_girls": {
+   "games": 4595,
+   "status": {
+    "NO_DATA": 499,
+    "SUCCESS": 1074,
+    "PENDING": 3022
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 101,
+     "NO_DATA": 18
+    },
+    "2026-11-11": {
+     "SUCCESS": 16,
+     "NO_DATA": 3
+    },
+    "2026-11-12": {
+     "NO_DATA": 24,
+     "SUCCESS": 58
+    },
+    "2026-11-13": {
+     "NO_DATA": 19,
+     "SUCCESS": 52
+    },
+    "2026-11-14": {
+     "NO_DATA": 15,
+     "SUCCESS": 97
+    },
+    "2026-11-16": {
+     "SUCCESS": 8,
+     "NO_DATA": 2
+    },
+    "2026-11-17": {
+     "SUCCESS": 121,
+     "NO_DATA": 23,
+     "PENDING": 1
+    },
+    "2026-11-18": {
+     "SUCCESS": 10,
+     "NO_DATA": 5
+    },
+    "2026-11-19": {
+     "SUCCESS": 66,
+     "NO_DATA": 16,
+     "PENDING": 3
+    },
+    "2026-11-20": {
+     "SUCCESS": 63,
+     "NO_DATA": 12,
+     "PENDING": 2
+    },
+    "2026-11-21": {
+     "SUCCESS": 100,
+     "NO_DATA": 22,
+     "PENDING": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 18,
+     "SUCCESS": 19
+    },
+    "2026-11-24": {
+     "NO_DATA": 33,
+     "SUCCESS": 68,
+     "PENDING": 4
+    },
+    "2026-11-25": {
+     "SUCCESS": 13,
+     "NO_DATA": 6,
+     "PENDING": 2
+    },
+    "2026-11-26": {
+     "NO_DATA": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 2,
+     "NO_DATA": 7,
+     "PENDING": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 28,
+     "SUCCESS": 34
+    },
+    "2026-11-30": {
+     "NO_DATA": 20,
+     "PENDING": 3,
+     "SUCCESS": 3
+    },
+    "2026-12-01": {
+     "NO_DATA": 115,
+     "PENDING": 3
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "KS_boys": {
+   "games": 2939,
+   "status": {
+    "NO_DATA": 126,
+    "PENDING": 2808,
+    "SUCCESS": 5
+   },
+   "recent_by_date": {
+    "2026-11-13": {
+     "NO_DATA": 4
+    },
+    "2026-11-14": {
+     "NO_DATA": 2
+    },
+    "2026-11-16": {
+     "SUCCESS": 2
+    },
+    "2026-11-19": {
+     "SUCCESS": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-20": {
+     "SUCCESS": 1,
+     "NO_DATA": 2
+    },
+    "2026-11-21": {
+     "PENDING": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-24": {
+     "SUCCESS": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 5,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 110,
+     "PENDING": 1
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "KS_girls": {
+   "games": 2410,
+   "status": {
+    "NO_DATA": 107,
+    "PENDING": 2301,
+    "SUCCESS": 2
+   },
+   "recent_by_date": {
+    "2026-11-16": {
+     "NO_DATA": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 1
+    },
+    "2026-11-20": {
+     "SUCCESS": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-21": {
+     "NO_DATA": 1
+    },
+    "2026-11-22": {
+     "NO_DATA": 1
+    },
+    "2026-11-24": {
+     "NO_DATA": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 2
+    },
+    "2026-11-30": {
+     "PENDING": 2,
+     "SUCCESS": 1,
+     "NO_DATA": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 95,
+     "PENDING": 1
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "KY_boys": {
+   "games": 4179,
+   "status": {
+    "NO_DATA": 341,
+    "PENDING": 3782,
+    "SUCCESS": 56
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 2
+    },
+    "2026-11-12": {
+     "SUCCESS": 5,
+     "NO_DATA": 2
+    },
+    "2026-11-13": {
+     "SUCCESS": 5
+    },
+    "2026-11-14": {
+     "NO_DATA": 27,
+     "SUCCESS": 1
+    },
+    "2026-11-16": {
+     "NO_DATA": 3,
+     "SUCCESS": 3
+    },
+    "2026-11-17": {
+     "NO_DATA": 13,
+     "SUCCESS": 4,
+     "PENDING": 1
+    },
+    "2026-11-18": {
+     "NO_DATA": 3
+    },
+    "2026-11-19": {
+     "NO_DATA": 14,
+     "SUCCESS": 2
+    },
+    "2026-11-20": {
+     "NO_DATA": 4,
+     "SUCCESS": 2
+    },
+    "2026-11-21": {
+     "NO_DATA": 64,
+     "SUCCESS": 7,
+     "PENDING": 5
+    },
+    "2026-11-23": {
+     "PENDING": 2,
+     "NO_DATA": 8
+    },
+    "2026-11-24": {
+     "NO_DATA": 28,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-25": {
+     "NO_DATA": 14
+    },
+    "2026-11-27": {
+     "PENDING": 1,
+     "NO_DATA": 8
+    },
+    "2026-11-28": {
+     "NO_DATA": 13,
+     "SUCCESS": 2,
+     "PENDING": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 32,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 105,
+     "PENDING": 1
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "KY_girls": {
+   "games": 3867,
+   "status": {
+    "NO_DATA": 336,
+    "PENDING": 3514,
+    "SUCCESS": 17
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 2
+    },
+    "2026-11-12": {
+     "NO_DATA": 5,
+     "SUCCESS": 1
+    },
+    "2026-11-13": {
+     "NO_DATA": 4
+    },
+    "2026-11-14": {
+     "NO_DATA": 70,
+     "SUCCESS": 1
+    },
+    "2026-11-16": {
+     "PENDING": 1,
+     "NO_DATA": 2
+    },
+    "2026-11-17": {
+     "NO_DATA": 7,
+     "SUCCESS": 1
+    },
+    "2026-11-18": {
+     "NO_DATA": 4,
+     "PENDING": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 8,
+     "PENDING": 1
+    },
+    "2026-11-20": {
+     "NO_DATA": 5,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-21": {
+     "NO_DATA": 31,
+     "PENDING": 2,
+     "SUCCESS": 2
+    },
+    "2026-11-23": {
+     "NO_DATA": 12,
+     "PENDING": 2,
+     "SUCCESS": 1
+    },
+    "2026-11-24": {
+     "NO_DATA": 17,
+     "PENDING": 1
+    },
+    "2026-11-25": {
+     "NO_DATA": 9
+    },
+    "2026-11-28": {
+     "NO_DATA": 10,
+     "SUCCESS": 3,
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 50,
+     "PENDING": 4,
+     "SUCCESS": 3
+    },
+    "2026-12-01": {
+     "NO_DATA": 84,
+     "PENDING": 3
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "LA_boys": {
+   "games": 4550,
+   "status": {
+    "NO_DATA": 620,
+    "PENDING": 3783,
+    "SUCCESS": 147
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 11,
+     "NO_DATA": 30
+    },
+    "2026-11-11": {
+     "NO_DATA": 1
+    },
+    "2026-11-12": {
+     "NO_DATA": 24,
+     "SUCCESS": 3
+    },
+    "2026-11-13": {
+     "NO_DATA": 22,
+     "SUCCESS": 8
+    },
+    "2026-11-14": {
+     "NO_DATA": 16,
+     "SUCCESS": 5
+    },
+    "2026-11-16": {
+     "SUCCESS": 5,
+     "NO_DATA": 7
+    },
+    "2026-11-17": {
+     "NO_DATA": 22,
+     "SUCCESS": 9
+    },
+    "2026-11-18": {
+     "NO_DATA": 3,
+     "SUCCESS": 2
+    },
+    "2026-11-19": {
+     "PENDING": 1,
+     "SUCCESS": 7,
+     "NO_DATA": 32
+    },
+    "2026-11-20": {
+     "NO_DATA": 22,
+     "SUCCESS": 5,
+     "PENDING": 1
+    },
+    "2026-11-21": {
+     "SUCCESS": 4,
+     "NO_DATA": 7
+    },
+    "2026-11-23": {
+     "NO_DATA": 85,
+     "SUCCESS": 18,
+     "PENDING": 5
+    },
+    "2026-11-24": {
+     "NO_DATA": 84,
+     "SUCCESS": 21,
+     "PENDING": 5
+    },
+    "2026-11-25": {
+     "NO_DATA": 27,
+     "PENDING": 1,
+     "SUCCESS": 7
+    },
+    "2026-11-26": {
+     "NO_DATA": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 18,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 14,
+     "SUCCESS": 6,
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 46,
+     "PENDING": 3
+    },
+    "2026-12-01": {
+     "NO_DATA": 122,
+     "PENDING": 1
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "LA_girls": {
+   "games": 4139,
+   "status": {
+    "NO_DATA": 633,
+    "PENDING": 3426,
+    "SUCCESS": 80
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 6,
+     "NO_DATA": 26
+    },
+    "2026-11-11": {
+     "NO_DATA": 1
+    },
+    "2026-11-12": {
+     "NO_DATA": 18,
+     "SUCCESS": 6
+    },
+    "2026-11-13": {
+     "NO_DATA": 19,
+     "SUCCESS": 3
+    },
+    "2026-11-14": {
+     "NO_DATA": 9,
+     "SUCCESS": 1
+    },
+    "2026-11-16": {
+     "NO_DATA": 8,
+     "SUCCESS": 3
+    },
+    "2026-11-17": {
+     "SUCCESS": 2,
+     "PENDING": 1,
+     "NO_DATA": 19
+    },
+    "2026-11-18": {
+     "NO_DATA": 2
+    },
+    "2026-11-19": {
+     "NO_DATA": 26,
+     "SUCCESS": 5
+    },
+    "2026-11-20": {
+     "SUCCESS": 3,
+     "NO_DATA": 13
+    },
+    "2026-11-21": {
+     "SUCCESS": 2,
+     "NO_DATA": 10
+    },
+    "2026-11-23": {
+     "NO_DATA": 123,
+     "SUCCESS": 11,
+     "PENDING": 6
+    },
+    "2026-11-24": {
+     "NO_DATA": 109,
+     "SUCCESS": 11,
+     "PENDING": 2
+    },
+    "2026-11-25": {
+     "NO_DATA": 23,
+     "SUCCESS": 2
+    },
+    "2026-11-27": {
+     "NO_DATA": 2
+    },
+    "2026-11-28": {
+     "NO_DATA": 19,
+     "SUCCESS": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 66,
+     "SUCCESS": 3
+    },
+    "2026-12-01": {
+     "NO_DATA": 121,
+     "PENDING": 1
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "MI_boys": {
+   "games": 9020,
+   "status": {
+    "NO_DATA": 445,
+    "PENDING": 8541,
+    "SUCCESS": 34
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 1
+    },
+    "2026-11-11": {
+     "NO_DATA": 1
+    },
+    "2026-11-12": {
+     "NO_DATA": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-13": {
+     "SUCCESS": 1
+    },
+    "2026-11-14": {
+     "NO_DATA": 2,
+     "SUCCESS": 4
+    },
+    "2026-11-16": {
+     "SUCCESS": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-18": {
+     "NO_DATA": 2
+    },
+    "2026-11-19": {
+     "NO_DATA": 12,
+     "SUCCESS": 1
+    },
+    "2026-11-20": {
+     "NO_DATA": 25,
+     "SUCCESS": 4
+    },
+    "2026-11-21": {
+     "NO_DATA": 12,
+     "PENDING": 1,
+     "SUCCESS": 4
+    },
+    "2026-11-22": {
+     "PENDING": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-23": {
+     "PENDING": 2,
+     "NO_DATA": 10,
+     "SUCCESS": 1
+    },
+    "2026-11-24": {
+     "SUCCESS": 2,
+     "NO_DATA": 30,
+     "PENDING": 2
+    },
+    "2026-11-25": {
+     "NO_DATA": 9
+    },
+    "2026-11-26": {
+     "PENDING": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 11,
+     "PENDING": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 18,
+     "PENDING": 4
+    },
+    "2026-11-29": {
+     "NO_DATA": 1
+    },
+    "2026-11-30": {
+     "SUCCESS": 7,
+     "NO_DATA": 83,
+     "PENDING": 6
+    },
+    "2026-12-01": {
+     "NO_DATA": 221,
+     "PENDING": 5
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "MS_boys": {
+   "games": 3718,
+   "status": {
+    "NO_DATA": 744,
+    "SUCCESS": 537,
+    "PENDING": 2437
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 58,
+     "SUCCESS": 61
+    },
+    "2026-11-11": {
+     "SUCCESS": 1
+    },
+    "2026-11-12": {
+     "NO_DATA": 45,
+     "SUCCESS": 42
+    },
+    "2026-11-13": {
+     "SUCCESS": 19,
+     "NO_DATA": 24
+    },
+    "2026-11-14": {
+     "NO_DATA": 18,
+     "SUCCESS": 16
+    },
+    "2026-11-16": {
+     "NO_DATA": 13,
+     "SUCCESS": 13,
+     "PENDING": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 54,
+     "SUCCESS": 61,
+     "PENDING": 7
+    },
+    "2026-11-18": {
+     "SUCCESS": 2,
+     "NO_DATA": 4
+    },
+    "2026-11-19": {
+     "NO_DATA": 34,
+     "SUCCESS": 41,
+     "PENDING": 5
+    },
+    "2026-11-20": {
+     "SUCCESS": 35,
+     "NO_DATA": 23,
+     "PENDING": 8
+    },
+    "2026-11-21": {
+     "PENDING": 5,
+     "NO_DATA": 18,
+     "SUCCESS": 18
+    },
+    "2026-11-23": {
+     "NO_DATA": 67,
+     "SUCCESS": 37,
+     "PENDING": 10
+    },
+    "2026-11-24": {
+     "NO_DATA": 40,
+     "PENDING": 6,
+     "SUCCESS": 34
+    },
+    "2026-11-25": {
+     "NO_DATA": 1
+    },
+    "2026-11-26": {
+     "SUCCESS": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 4,
+     "PENDING": 1,
+     "NO_DATA": 7
+    },
+    "2026-11-28": {
+     "NO_DATA": 26,
+     "PENDING": 3,
+     "SUCCESS": 7
+    },
+    "2026-11-30": {
+     "NO_DATA": 22,
+     "SUCCESS": 2,
+     "PENDING": 2
+    },
+    "2026-12-01": {
+     "NO_DATA": 122,
+     "PENDING": 7
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "MS_girls": {
+   "games": 3607,
+   "status": {
+    "NO_DATA": 769,
+    "SUCCESS": 520,
+    "PENDING": 2318
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 68,
+     "NO_DATA": 58
+    },
+    "2026-11-11": {
+     "NO_DATA": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-12": {
+     "SUCCESS": 41,
+     "NO_DATA": 43
+    },
+    "2026-11-13": {
+     "NO_DATA": 24,
+     "SUCCESS": 13
+    },
+    "2026-11-14": {
+     "NO_DATA": 24,
+     "SUCCESS": 21
+    },
+    "2026-11-16": {
+     "NO_DATA": 15,
+     "SUCCESS": 7
+    },
+    "2026-11-17": {
+     "NO_DATA": 59,
+     "SUCCESS": 55,
+     "PENDING": 1
+    },
+    "2026-11-18": {
+     "NO_DATA": 4
+    },
+    "2026-11-19": {
+     "NO_DATA": 31,
+     "SUCCESS": 41,
+     "PENDING": 5
+    },
+    "2026-11-20": {
+     "NO_DATA": 30,
+     "SUCCESS": 27,
+     "PENDING": 6
+    },
+    "2026-11-21": {
+     "NO_DATA": 20,
+     "SUCCESS": 13,
+     "PENDING": 3
+    },
+    "2026-11-23": {
+     "NO_DATA": 56,
+     "PENDING": 4,
+     "SUCCESS": 30
+    },
+    "2026-11-24": {
+     "NO_DATA": 41,
+     "SUCCESS": 23,
+     "PENDING": 9
+    },
+    "2026-11-27": {
+     "PENDING": 1,
+     "NO_DATA": 3
+    },
+    "2026-11-28": {
+     "NO_DATA": 20,
+     "SUCCESS": 6,
+     "PENDING": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 22,
+     "SUCCESS": 3,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 111,
+     "PENDING": 5
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "MO_boys": {
+   "games": 5883,
+   "status": {
+    "NO_DATA": 504,
+    "PENDING": 5263,
+    "SUCCESS": 116
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 4,
+     "NO_DATA": 2
+    },
+    "2026-11-11": {
+     "PENDING": 1
+    },
+    "2026-11-12": {
+     "SUCCESS": 4
+    },
+    "2026-11-13": {
+     "SUCCESS": 5,
+     "NO_DATA": 4
+    },
+    "2026-11-14": {
+     "NO_DATA": 1
+    },
+    "2026-11-15": {
+     "SUCCESS": 1
+    },
+    "2026-11-16": {
+     "SUCCESS": 6,
+     "PENDING": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 12,
+     "PENDING": 3,
+     "SUCCESS": 11
+    },
+    "2026-11-19": {
+     "SUCCESS": 10,
+     "NO_DATA": 17,
+     "PENDING": 1
+    },
+    "2026-11-20": {
+     "SUCCESS": 17,
+     "NO_DATA": 64,
+     "PENDING": 2
+    },
+    "2026-11-21": {
+     "NO_DATA": 16,
+     "SUCCESS": 9
+    },
+    "2026-11-22": {
+     "NO_DATA": 13,
+     "SUCCESS": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 41,
+     "SUCCESS": 9
+    },
+    "2026-11-24": {
+     "NO_DATA": 102,
+     "SUCCESS": 14,
+     "PENDING": 3
+    },
+    "2026-11-25": {
+     "NO_DATA": 11
+    },
+    "2026-11-26": {
+     "NO_DATA": 7,
+     "SUCCESS": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 16,
+     "SUCCESS": 4
+    },
+    "2026-11-28": {
+     "NO_DATA": 23,
+     "SUCCESS": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 53,
+     "SUCCESS": 9
+    },
+    "2026-12-01": {
+     "NO_DATA": 112,
+     "PENDING": 5
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "MO_girls": {
+   "games": 5361,
+   "status": {
+    "NO_DATA": 510,
+    "PENDING": 4763,
+    "SUCCESS": 88
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 4
+    },
+    "2026-11-12": {
+     "SUCCESS": 2,
+     "NO_DATA": 2
+    },
+    "2026-11-13": {
+     "SUCCESS": 3
+    },
+    "2026-11-15": {
+     "NO_DATA": 1
+    },
+    "2026-11-16": {
+     "NO_DATA": 6,
+     "PENDING": 1,
+     "SUCCESS": 2
+    },
+    "2026-11-17": {
+     "SUCCESS": 10,
+     "NO_DATA": 3
+    },
+    "2026-11-18": {
+     "NO_DATA": 6
+    },
+    "2026-11-19": {
+     "NO_DATA": 23,
+     "SUCCESS": 8,
+     "PENDING": 1
+    },
+    "2026-11-20": {
+     "SUCCESS": 21,
+     "NO_DATA": 54,
+     "PENDING": 2
+    },
+    "2026-11-21": {
+     "SUCCESS": 9,
+     "NO_DATA": 35,
+     "PENDING": 2
+    },
+    "2026-11-22": {
+     "NO_DATA": 10,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 62,
+     "PENDING": 1,
+     "SUCCESS": 9
+    },
+    "2026-11-24": {
+     "NO_DATA": 102,
+     "PENDING": 2,
+     "SUCCESS": 8
+    },
+    "2026-11-25": {
+     "NO_DATA": 8,
+     "SUCCESS": 1
+    },
+    "2026-11-26": {
+     "NO_DATA": 9
+    },
+    "2026-11-27": {
+     "SUCCESS": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 3
+    },
+    "2026-11-29": {
+     "NO_DATA": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 80,
+     "PENDING": 2,
+     "SUCCESS": 6
+    },
+    "2026-12-01": {
+     "NO_DATA": 103,
+     "PENDING": 4
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "NV_boys": {
+   "games": 1099,
+   "status": {
+    "PENDING": 1045,
+    "SUCCESS": 12,
+    "NO_DATA": 42
+   },
+   "recent_by_date": {
+    "2026-11-20": {
+     "NO_DATA": 1
+    },
+    "2026-11-21": {
+     "NO_DATA": 1
+    },
+    "2026-11-26": {
+     "SUCCESS": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 2,
+     "SUCCESS": 4
+    },
+    "2026-11-28": {
+     "NO_DATA": 8,
+     "SUCCESS": 4,
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "SUCCESS": 3,
+     "NO_DATA": 6,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 24
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "NV_girls": {
+   "games": 1037,
+   "status": {
+    "PENDING": 963,
+    "SUCCESS": 24,
+    "NO_DATA": 50
+   },
+   "recent_by_date": {
+    "2026-11-19": {
+     "NO_DATA": 1
+    },
+    "2026-11-20": {
+     "NO_DATA": 1
+    },
+    "2026-11-21": {
+     "PENDING": 1,
+     "NO_DATA": 2
+    },
+    "2026-11-27": {
+     "SUCCESS": 9,
+     "NO_DATA": 7,
+     "PENDING": 2
+    },
+    "2026-11-28": {
+     "SUCCESS": 12,
+     "NO_DATA": 8
+    },
+    "2026-11-30": {
+     "SUCCESS": 3,
+     "NO_DATA": 3
+    },
+    "2026-12-01": {
+     "NO_DATA": 28,
+     "PENDING": 2
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "NM_boys": {
+   "games": 1408,
+   "status": {
+    "SUCCESS": 26,
+    "PENDING": 1318,
+    "NO_DATA": 64
+   },
+   "recent_by_date": {
+    "2026-11-14": {
+     "SUCCESS": 1
+    },
+    "2026-11-20": {
+     "NO_DATA": 1
+    },
+    "2026-11-21": {
+     "NO_DATA": 3,
+     "PENDING": 2,
+     "SUCCESS": 6
+    },
+    "2026-11-23": {
+     "SUCCESS": 4,
+     "NO_DATA": 3
+    },
+    "2026-11-24": {
+     "SUCCESS": 11,
+     "NO_DATA": 8
+    },
+    "2026-11-27": {
+     "NO_DATA": 1
+    },
+    "2026-11-28": {
+     "SUCCESS": 4,
+     "NO_DATA": 9
+    },
+    "2026-11-30": {
+     "NO_DATA": 4,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 35,
+     "PENDING": 2
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "NM_girls": {
+   "games": 1432,
+   "status": {
+    "NO_DATA": 79,
+    "SUCCESS": 21,
+    "PENDING": 1332
+   },
+   "recent_by_date": {
+    "2026-11-19": {
+     "SUCCESS": 1
+    },
+    "2026-11-21": {
+     "NO_DATA": 2,
+     "SUCCESS": 1
+    },
+    "2026-11-23": {
+     "SUCCESS": 3,
+     "NO_DATA": 4,
+     "PENDING": 1
+    },
+    "2026-11-24": {
+     "NO_DATA": 13,
+     "SUCCESS": 9,
+     "PENDING": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-28": {
+     "SUCCESS": 6,
+     "NO_DATA": 10,
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 4,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 45,
+     "PENDING": 2
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "NC_boys": {
+   "games": 8479,
+   "status": {
+    "PENDING": 6716,
+    "SUCCESS": 1131,
+    "NO_DATA": 631,
+    "RETRY": 1
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 16,
+     "SUCCESS": 58,
+     "PENDING": 1
+    },
+    "2026-11-11": {
+     "SUCCESS": 14,
+     "NO_DATA": 2
+    },
+    "2026-11-12": {
+     "SUCCESS": 56,
+     "NO_DATA": 23
+    },
+    "2026-11-13": {
+     "SUCCESS": 117,
+     "NO_DATA": 24,
+     "PENDING": 2
+    },
+    "2026-11-14": {
+     "SUCCESS": 38,
+     "NO_DATA": 28
+    },
+    "2026-11-15": {
+     "NO_DATA": 1
+    },
+    "2026-11-16": {
+     "SUCCESS": 41,
+     "NO_DATA": 6,
+     "PENDING": 6
+    },
+    "2026-11-17": {
+     "SUCCESS": 148,
+     "NO_DATA": 38,
+     "PENDING": 7
+    },
+    "2026-11-18": {
+     "SUCCESS": 33,
+     "NO_DATA": 10,
+     "PENDING": 1
+    },
+    "2026-11-19": {
+     "SUCCESS": 83,
+     "PENDING": 10,
+     "NO_DATA": 14
+    },
+    "2026-11-20": {
+     "SUCCESS": 138,
+     "PENDING": 14,
+     "NO_DATA": 18
+    },
+    "2026-11-21": {
+     "SUCCESS": 34,
+     "NO_DATA": 11,
+     "PENDING": 4
+    },
+    "2026-11-22": {
+     "SUCCESS": 1
+    },
+    "2026-11-23": {
+     "PENDING": 10,
+     "SUCCESS": 53,
+     "NO_DATA": 17
+    },
+    "2026-11-24": {
+     "SUCCESS": 97,
+     "PENDING": 8,
+     "NO_DATA": 38
+    },
+    "2026-11-25": {
+     "PENDING": 2,
+     "SUCCESS": 6,
+     "NO_DATA": 4
+    },
+    "2026-11-26": {
+     "PENDING": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 32,
+     "PENDING": 2,
+     "NO_DATA": 11
+    },
+    "2026-11-28": {
+     "SUCCESS": 39,
+     "NO_DATA": 28,
+     "PENDING": 3
+    },
+    "2026-11-29": {
+     "NO_DATA": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 39,
+     "SUCCESS": 17,
+     "PENDING": 6
+    },
+    "2026-12-01": {
+     "NO_DATA": 229,
+     "PENDING": 13
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "NC_girls": {
+   "games": 7140,
+   "status": {
+    "NO_DATA": 517,
+    "SUCCESS": 908,
+    "PENDING": 5714,
+    "RETRY": 1
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 14,
+     "SUCCESS": 35
+    },
+    "2026-11-11": {
+     "SUCCESS": 8,
+     "NO_DATA": 2
+    },
+    "2026-11-12": {
+     "SUCCESS": 47,
+     "NO_DATA": 11
+    },
+    "2026-11-13": {
+     "SUCCESS": 81,
+     "NO_DATA": 24
+    },
+    "2026-11-14": {
+     "SUCCESS": 29,
+     "NO_DATA": 6
+    },
+    "2026-11-16": {
+     "SUCCESS": 28,
+     "NO_DATA": 8,
+     "PENDING": 3
+    },
+    "2026-11-17": {
+     "SUCCESS": 126,
+     "NO_DATA": 26,
+     "PENDING": 11
+    },
+    "2026-11-18": {
+     "SUCCESS": 30,
+     "PENDING": 2,
+     "NO_DATA": 12
+    },
+    "2026-11-19": {
+     "SUCCESS": 77,
+     "NO_DATA": 16,
+     "PENDING": 11
+    },
+    "2026-11-20": {
+     "SUCCESS": 112,
+     "PENDING": 20,
+     "NO_DATA": 28
+    },
+    "2026-11-21": {
+     "SUCCESS": 43,
+     "PENDING": 2,
+     "NO_DATA": 5
+    },
+    "2026-11-22": {
+     "SUCCESS": 1
+    },
+    "2026-11-23": {
+     "SUCCESS": 59,
+     "NO_DATA": 16,
+     "PENDING": 8
+    },
+    "2026-11-24": {
+     "NO_DATA": 34,
+     "SUCCESS": 110,
+     "PENDING": 9
+    },
+    "2026-11-25": {
+     "NO_DATA": 3,
+     "SUCCESS": 5
+    },
+    "2026-11-27": {
+     "SUCCESS": 24,
+     "NO_DATA": 7,
+     "PENDING": 3
+    },
+    "2026-11-28": {
+     "SUCCESS": 19,
+     "NO_DATA": 19,
+     "PENDING": 4
+    },
+    "2026-11-30": {
+     "NO_DATA": 37,
+     "SUCCESS": 16,
+     "PENDING": 2
+    },
+    "2026-12-01": {
+     "NO_DATA": 205,
+     "PENDING": 24
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "OH_boys": {
+   "games": 9463,
+   "status": {
+    "PENDING": 9050,
+    "NO_DATA": 370,
+    "SUCCESS": 43
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 3
+    },
+    "2026-11-11": {
+     "NO_DATA": 3
+    },
+    "2026-11-12": {
+     "NO_DATA": 9
+    },
+    "2026-11-13": {
+     "NO_DATA": 6,
+     "SUCCESS": 1
+    },
+    "2026-11-14": {
+     "NO_DATA": 15,
+     "SUCCESS": 3
+    },
+    "2026-11-16": {
+     "SUCCESS": 3,
+     "NO_DATA": 5,
+     "PENDING": 1
+    },
+    "2026-11-17": {
+     "SUCCESS": 5,
+     "NO_DATA": 9,
+     "PENDING": 2
+    },
+    "2026-11-18": {
+     "NO_DATA": 12,
+     "PENDING": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 11,
+     "SUCCESS": 4,
+     "PENDING": 3
+    },
+    "2026-11-20": {
+     "SUCCESS": 5,
+     "NO_DATA": 8
+    },
+    "2026-11-21": {
+     "SUCCESS": 11,
+     "PENDING": 7,
+     "NO_DATA": 23
+    },
+    "2026-11-22": {
+     "NO_DATA": 1,
+     "PENDING": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-23": {
+     "SUCCESS": 4,
+     "NO_DATA": 8,
+     "PENDING": 2
+    },
+    "2026-11-24": {
+     "PENDING": 8,
+     "NO_DATA": 21,
+     "SUCCESS": 1
+    },
+    "2026-11-25": {
+     "NO_DATA": 6,
+     "PENDING": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 8,
+     "PENDING": 6
+    },
+    "2026-11-28": {
+     "NO_DATA": 8,
+     "SUCCESS": 1
+    },
+    "2026-11-29": {
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 33,
+     "PENDING": 2,
+     "SUCCESS": 3
+    },
+    "2026-12-01": {
+     "NO_DATA": 179,
+     "PENDING": 5
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "OH_girls": {
+   "games": 9043,
+   "status": {
+    "SUCCESS": 142,
+    "NO_DATA": 708,
+    "PENDING": 8193
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 6
+    },
+    "2026-11-11": {
+     "NO_DATA": 6
+    },
+    "2026-11-12": {
+     "NO_DATA": 17,
+     "SUCCESS": 1
+    },
+    "2026-11-13": {
+     "NO_DATA": 1,
+     "PENDING": 1
+    },
+    "2026-11-14": {
+     "NO_DATA": 31
+    },
+    "2026-11-16": {
+     "NO_DATA": 5,
+     "PENDING": 2
+    },
+    "2026-11-17": {
+     "NO_DATA": 11,
+     "SUCCESS": 2
+    },
+    "2026-11-18": {
+     "NO_DATA": 12,
+     "PENDING": 2
+    },
+    "2026-11-19": {
+     "PENDING": 6,
+     "NO_DATA": 9
+    },
+    "2026-11-20": {
+     "NO_DATA": 4,
+     "SUCCESS": 2
+    },
+    "2026-11-21": {
+     "NO_DATA": 18,
+     "PENDING": 4,
+     "SUCCESS": 2
+    },
+    "2026-11-22": {
+     "SUCCESS": 2
+    },
+    "2026-11-23": {
+     "NO_DATA": 65,
+     "SUCCESS": 27,
+     "PENDING": 11
+    },
+    "2026-11-24": {
+     "NO_DATA": 95,
+     "SUCCESS": 45,
+     "PENDING": 5
+    },
+    "2026-11-25": {
+     "NO_DATA": 42,
+     "SUCCESS": 20,
+     "PENDING": 2
+    },
+    "2026-11-27": {
+     "SUCCESS": 14,
+     "NO_DATA": 39,
+     "PENDING": 2
+    },
+    "2026-11-28": {
+     "NO_DATA": 43,
+     "SUCCESS": 13,
+     "PENDING": 2
+    },
+    "2026-11-29": {
+     "SUCCESS": 5,
+     "NO_DATA": 9
+    },
+    "2026-11-30": {
+     "NO_DATA": 126,
+     "PENDING": 13,
+     "SUCCESS": 9
+    },
+    "2026-12-01": {
+     "NO_DATA": 130,
+     "PENDING": 6
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "OK_boys": {
+   "games": 4261,
+   "status": {
+    "SUCCESS": 54,
+    "NO_DATA": 642,
+    "PENDING": 3565
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 4,
+     "NO_DATA": 44
+    },
+    "2026-11-11": {
+     "NO_DATA": 2
+    },
+    "2026-11-12": {
+     "NO_DATA": 17,
+     "SUCCESS": 2
+    },
+    "2026-11-13": {
+     "SUCCESS": 7,
+     "NO_DATA": 47
+    },
+    "2026-11-14": {
+     "NO_DATA": 12
+    },
+    "2026-11-16": {
+     "NO_DATA": 8,
+     "SUCCESS": 1
+    },
+    "2026-11-17": {
+     "SUCCESS": 6,
+     "NO_DATA": 53,
+     "PENDING": 1
+    },
+    "2026-11-18": {
+     "NO_DATA": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 31,
+     "SUCCESS": 3
+    },
+    "2026-11-20": {
+     "NO_DATA": 74,
+     "SUCCESS": 7,
+     "PENDING": 2
+    },
+    "2026-11-21": {
+     "NO_DATA": 15,
+     "PENDING": 2,
+     "SUCCESS": 2
+    },
+    "2026-11-23": {
+     "NO_DATA": 7,
+     "SUCCESS": 1,
+     "PENDING": 1
+    },
+    "2026-11-24": {
+     "NO_DATA": 3,
+     "SUCCESS": 1,
+     "PENDING": 1
+    },
+    "2026-11-25": {
+     "NO_DATA": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 1,
+     "NO_DATA": 2
+    },
+    "2026-11-28": {
+     "NO_DATA": 4,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 18
+    },
+    "2026-12-01": {
+     "NO_DATA": 194,
+     "PENDING": 2
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "OK_girls": {
+   "games": 3964,
+   "status": {
+    "NO_DATA": 619,
+    "PENDING": 3320,
+    "SUCCESS": 25
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 43,
+     "SUCCESS": 2
+    },
+    "2026-11-12": {
+     "NO_DATA": 18
+    },
+    "2026-11-13": {
+     "NO_DATA": 44,
+     "SUCCESS": 4
+    },
+    "2026-11-16": {
+     "NO_DATA": 11
+    },
+    "2026-11-17": {
+     "NO_DATA": 51,
+     "SUCCESS": 3,
+     "PENDING": 2
+    },
+    "2026-11-19": {
+     "NO_DATA": 33,
+     "SUCCESS": 1
+    },
+    "2026-11-20": {
+     "NO_DATA": 70,
+     "SUCCESS": 3,
+     "PENDING": 2
+    },
+    "2026-11-21": {
+     "NO_DATA": 6,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-22": {
+     "SUCCESS": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 8
+    },
+    "2026-11-24": {
+     "NO_DATA": 9
+    },
+    "2026-11-26": {
+     "NO_DATA": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 2
+    },
+    "2026-11-28": {
+     "NO_DATA": 3
+    },
+    "2026-11-30": {
+     "NO_DATA": 16,
+     "SUCCESS": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 193,
+     "PENDING": 3
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "TN_boys": {
+   "games": 5438,
+   "status": {
+    "NO_DATA": 797,
+    "PENDING": 4232,
+    "SUCCESS": 409
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 2,
+     "NO_DATA": 7
+    },
+    "2026-11-12": {
+     "NO_DATA": 11,
+     "SUCCESS": 4
+    },
+    "2026-11-13": {
+     "NO_DATA": 5,
+     "SUCCESS": 8
+    },
+    "2026-11-14": {
+     "NO_DATA": 7,
+     "SUCCESS": 6
+    },
+    "2026-11-15": {
+     "SUCCESS": 1
+    },
+    "2026-11-16": {
+     "SUCCESS": 23,
+     "NO_DATA": 27,
+     "PENDING": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 86,
+     "SUCCESS": 64,
+     "PENDING": 3
+    },
+    "2026-11-18": {
+     "NO_DATA": 6,
+     "SUCCESS": 6,
+     "PENDING": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 72,
+     "SUCCESS": 53,
+     "PENDING": 8
+    },
+    "2026-11-20": {
+     "PENDING": 12,
+     "SUCCESS": 34,
+     "NO_DATA": 41
+    },
+    "2026-11-21": {
+     "NO_DATA": 48,
+     "SUCCESS": 32,
+     "PENDING": 4
+    },
+    "2026-11-22": {
+     "SUCCESS": 1
+    },
+    "2026-11-23": {
+     "SUCCESS": 48,
+     "PENDING": 11,
+     "NO_DATA": 66
+    },
+    "2026-11-24": {
+     "NO_DATA": 91,
+     "SUCCESS": 52,
+     "PENDING": 8
+    },
+    "2026-11-25": {
+     "SUCCESS": 9,
+     "NO_DATA": 23,
+     "PENDING": 1
+    },
+    "2026-11-26": {
+     "NO_DATA": 1,
+     "SUCCESS": 2
+    },
+    "2026-11-27": {
+     "SUCCESS": 25,
+     "NO_DATA": 35,
+     "PENDING": 3
+    },
+    "2026-11-28": {
+     "SUCCESS": 14,
+     "NO_DATA": 37,
+     "PENDING": 3
+    },
+    "2026-11-29": {
+     "NO_DATA": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 44,
+     "SUCCESS": 4,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 166,
+     "PENDING": 3
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "TN_girls": {
+   "games": 4741,
+   "status": {
+    "NO_DATA": 674,
+    "PENDING": 3713,
+    "SUCCESS": 354
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 2,
+     "NO_DATA": 4
+    },
+    "2026-11-11": {
+     "NO_DATA": 2
+    },
+    "2026-11-12": {
+     "SUCCESS": 2,
+     "NO_DATA": 1
+    },
+    "2026-11-13": {
+     "SUCCESS": 4,
+     "NO_DATA": 3
+    },
+    "2026-11-14": {
+     "NO_DATA": 7,
+     "SUCCESS": 2
+    },
+    "2026-11-16": {
+     "NO_DATA": 30,
+     "SUCCESS": 16,
+     "PENDING": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 81,
+     "SUCCESS": 61
+    },
+    "2026-11-18": {
+     "NO_DATA": 6,
+     "SUCCESS": 1
+    },
+    "2026-11-19": {
+     "SUCCESS": 57,
+     "NO_DATA": 59,
+     "PENDING": 6
+    },
+    "2026-11-20": {
+     "NO_DATA": 35,
+     "PENDING": 8,
+     "SUCCESS": 28
+    },
+    "2026-11-21": {
+     "NO_DATA": 41,
+     "SUCCESS": 26,
+     "PENDING": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 66,
+     "SUCCESS": 37,
+     "PENDING": 5
+    },
+    "2026-11-24": {
+     "NO_DATA": 71,
+     "SUCCESS": 58,
+     "PENDING": 3
+    },
+    "2026-11-25": {
+     "NO_DATA": 16,
+     "SUCCESS": 23,
+     "PENDING": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 17,
+     "NO_DATA": 23,
+     "PENDING": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 29,
+     "SUCCESS": 9
+    },
+    "2026-11-30": {
+     "NO_DATA": 43,
+     "SUCCESS": 6
+    },
+    "2026-12-01": {
+     "NO_DATA": 151,
+     "PENDING": 8
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "TX_boys": {
+   "games": 20706,
+   "status": {
+    "NO_DATA": 3864,
+    "PENDING": 15102,
+    "SUCCESS": 1740
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 50,
+     "NO_DATA": 102
+    },
+    "2026-11-11": {
+     "SUCCESS": 7,
+     "NO_DATA": 14,
+     "PENDING": 1
+    },
+    "2026-11-12": {
+     "SUCCESS": 32,
+     "NO_DATA": 25
+    },
+    "2026-11-13": {
+     "NO_DATA": 266,
+     "SUCCESS": 163,
+     "PENDING": 1
+    },
+    "2026-11-14": {
+     "NO_DATA": 154,
+     "SUCCESS": 112
+    },
+    "2026-11-15": {
+     "NO_DATA": 3
+    },
+    "2026-11-16": {
+     "NO_DATA": 31,
+     "SUCCESS": 29,
+     "PENDING": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 391,
+     "SUCCESS": 228,
+     "PENDING": 22
+    },
+    "2026-11-18": {
+     "NO_DATA": 12,
+     "SUCCESS": 6
+    },
+    "2026-11-19": {
+     "NO_DATA": 317,
+     "SUCCESS": 208,
+     "PENDING": 30
+    },
+    "2026-11-20": {
+     "SUCCESS": 279,
+     "NO_DATA": 495,
+     "PENDING": 51
+    },
+    "2026-11-21": {
+     "NO_DATA": 249,
+     "PENDING": 13,
+     "SUCCESS": 156
+    },
+    "2026-11-22": {
+     "SUCCESS": 1,
+     "NO_DATA": 2
+    },
+    "2026-11-23": {
+     "NO_DATA": 332,
+     "PENDING": 54,
+     "SUCCESS": 120
+    },
+    "2026-11-24": {
+     "NO_DATA": 353,
+     "SUCCESS": 134,
+     "PENDING": 50
+    },
+    "2026-11-25": {
+     "NO_DATA": 32,
+     "SUCCESS": 11,
+     "PENDING": 3
+    },
+    "2026-11-26": {
+     "NO_DATA": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 77,
+     "SUCCESS": 21,
+     "PENDING": 7
+    },
+    "2026-11-28": {
+     "SUCCESS": 33,
+     "NO_DATA": 104,
+     "PENDING": 7
+    },
+    "2026-11-30": {
+     "NO_DATA": 43,
+     "PENDING": 3,
+     "SUCCESS": 9
+    },
+    "2026-12-01": {
+     "PENDING": 69,
+     "NO_DATA": 659
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "TX_girls": {
+   "games": 19628,
+   "status": {
+    "NO_DATA": 5204,
+    "PENDING": 12133,
+    "SUCCESS": 2291
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 404,
+     "SUCCESS": 216
+    },
+    "2026-11-11": {
+     "SUCCESS": 6,
+     "NO_DATA": 4
+    },
+    "2026-11-12": {
+     "SUCCESS": 208,
+     "NO_DATA": 272,
+     "PENDING": 3
+    },
+    "2026-11-13": {
+     "SUCCESS": 283,
+     "NO_DATA": 447,
+     "PENDING": 2
+    },
+    "2026-11-14": {
+     "NO_DATA": 245,
+     "PENDING": 3,
+     "SUCCESS": 178
+    },
+    "2026-11-15": {
+     "SUCCESS": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-16": {
+     "SUCCESS": 10,
+     "NO_DATA": 12,
+     "PENDING": 1
+    },
+    "2026-11-17": {
+     "SUCCESS": 244,
+     "NO_DATA": 440,
+     "PENDING": 14
+    },
+    "2026-11-18": {
+     "NO_DATA": 8,
+     "SUCCESS": 2
+    },
+    "2026-11-19": {
+     "NO_DATA": 488,
+     "SUCCESS": 260,
+     "PENDING": 30
+    },
+    "2026-11-20": {
+     "SUCCESS": 263,
+     "NO_DATA": 547,
+     "PENDING": 34
+    },
+    "2026-11-21": {
+     "NO_DATA": 307,
+     "SUCCESS": 149,
+     "PENDING": 14
+    },
+    "2026-11-22": {
+     "NO_DATA": 4
+    },
+    "2026-11-23": {
+     "SUCCESS": 89,
+     "NO_DATA": 371,
+     "PENDING": 30
+    },
+    "2026-11-24": {
+     "NO_DATA": 340,
+     "SUCCESS": 101,
+     "PENDING": 35
+    },
+    "2026-11-25": {
+     "NO_DATA": 13,
+     "SUCCESS": 7,
+     "PENDING": 4
+    },
+    "2026-11-27": {
+     "SUCCESS": 4,
+     "NO_DATA": 19,
+     "PENDING": 3
+    },
+    "2026-11-28": {
+     "SUCCESS": 20,
+     "NO_DATA": 45,
+     "PENDING": 3
+    },
+    "2026-11-29": {
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "PENDING": 5,
+     "NO_DATA": 32,
+     "SUCCESS": 1
+    },
+    "2026-12-01": {
+     "PENDING": 41,
+     "NO_DATA": 642
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "UT_boys": {
+   "games": 1600,
+   "status": {
+    "NO_DATA": 65,
+    "PENDING": 1371,
+    "SUCCESS": 164
+   },
+   "recent_by_date": {
+    "2026-11-17": {
+     "NO_DATA": 2,
+     "SUCCESS": 12
+    },
+    "2026-11-18": {
+     "SUCCESS": 13,
+     "NO_DATA": 2
+    },
+    "2026-11-19": {
+     "SUCCESS": 23,
+     "NO_DATA": 2
+    },
+    "2026-11-20": {
+     "SUCCESS": 43,
+     "NO_DATA": 4
+    },
+    "2026-11-21": {
+     "NO_DATA": 2,
+     "SUCCESS": 28
+    },
+    "2026-11-23": {
+     "SUCCESS": 5,
+     "NO_DATA": 3
+    },
+    "2026-11-24": {
+     "NO_DATA": 14,
+     "SUCCESS": 32,
+     "PENDING": 1
+    },
+    "2026-11-25": {
+     "SUCCESS": 7,
+     "NO_DATA": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 1,
+     "SUCCESS": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 33
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "UT_girls": {
+   "games": 1571,
+   "status": {
+    "SUCCESS": 153,
+    "NO_DATA": 73,
+    "PENDING": 1345
+   },
+   "recent_by_date": {
+    "2026-11-17": {
+     "NO_DATA": 2,
+     "SUCCESS": 20,
+     "PENDING": 1
+    },
+    "2026-11-18": {
+     "SUCCESS": 13,
+     "NO_DATA": 2
+    },
+    "2026-11-19": {
+     "NO_DATA": 5,
+     "SUCCESS": 23,
+     "PENDING": 1
+    },
+    "2026-11-20": {
+     "SUCCESS": 41,
+     "PENDING": 2,
+     "NO_DATA": 4
+    },
+    "2026-11-21": {
+     "NO_DATA": 1,
+     "SUCCESS": 11
+    },
+    "2026-11-23": {
+     "NO_DATA": 1,
+     "SUCCESS": 4
+    },
+    "2026-11-24": {
+     "NO_DATA": 10,
+     "SUCCESS": 39
+    },
+    "2026-11-25": {
+     "SUCCESS": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 2
+    },
+    "2026-12-01": {
+     "NO_DATA": 46
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "VA_boys": {
+   "games": 5606,
+   "status": {
+    "NO_DATA": 538,
+    "PENDING": 4918,
+    "SUCCESS": 150
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "NO_DATA": 2,
+     "SUCCESS": 3
+    },
+    "2026-11-11": {
+     "SUCCESS": 2
+    },
+    "2026-11-12": {
+     "NO_DATA": 2,
+     "SUCCESS": 5
+    },
+    "2026-11-13": {
+     "NO_DATA": 10,
+     "SUCCESS": 15
+    },
+    "2026-11-14": {
+     "NO_DATA": 12,
+     "SUCCESS": 14
+    },
+    "2026-11-15": {
+     "SUCCESS": 2
+    },
+    "2026-11-16": {
+     "NO_DATA": 14,
+     "SUCCESS": 6,
+     "PENDING": 2
+    },
+    "2026-11-17": {
+     "NO_DATA": 40,
+     "PENDING": 3,
+     "SUCCESS": 11
+    },
+    "2026-11-18": {
+     "NO_DATA": 19,
+     "SUCCESS": 4,
+     "PENDING": 3
+    },
+    "2026-11-19": {
+     "NO_DATA": 70,
+     "SUCCESS": 21,
+     "PENDING": 4
+    },
+    "2026-11-20": {
+     "SUCCESS": 16,
+     "NO_DATA": 33,
+     "PENDING": 4
+    },
+    "2026-11-21": {
+     "PENDING": 4,
+     "NO_DATA": 20,
+     "SUCCESS": 8
+    },
+    "2026-11-22": {
+     "NO_DATA": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 36,
+     "PENDING": 9,
+     "SUCCESS": 5
+    },
+    "2026-11-24": {
+     "SUCCESS": 7,
+     "NO_DATA": 54,
+     "PENDING": 15
+    },
+    "2026-11-25": {
+     "PENDING": 1,
+     "NO_DATA": 13,
+     "SUCCESS": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 7,
+     "PENDING": 2,
+     "SUCCESS": 2
+    },
+    "2026-11-28": {
+     "SUCCESS": 5,
+     "NO_DATA": 16,
+     "PENDING": 5
+    },
+    "2026-11-29": {
+     "PENDING": 1,
+     "NO_DATA": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 46,
+     "SUCCESS": 5,
+     "PENDING": 6
+    },
+    "2026-12-01": {
+     "NO_DATA": 121,
+     "PENDING": 4
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "VA_girls": {
+   "games": 4855,
+   "status": {
+    "NO_DATA": 438,
+    "PENDING": 4333,
+    "SUCCESS": 84
+   },
+   "recent_by_date": {
+    "2026-11-10": {
+     "SUCCESS": 1
+    },
+    "2026-11-11": {
+     "NO_DATA": 1
+    },
+    "2026-11-12": {
+     "NO_DATA": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-13": {
+     "NO_DATA": 3,
+     "SUCCESS": 10
+    },
+    "2026-11-14": {
+     "NO_DATA": 5,
+     "SUCCESS": 10
+    },
+    "2026-11-16": {
+     "NO_DATA": 12,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 25,
+     "SUCCESS": 7,
+     "PENDING": 2
+    },
+    "2026-11-18": {
+     "NO_DATA": 23,
+     "SUCCESS": 5,
+     "PENDING": 1
+    },
+    "2026-11-19": {
+     "NO_DATA": 65,
+     "SUCCESS": 13,
+     "PENDING": 1
+    },
+    "2026-11-20": {
+     "NO_DATA": 23,
+     "SUCCESS": 12,
+     "PENDING": 3
+    },
+    "2026-11-21": {
+     "PENDING": 4,
+     "NO_DATA": 9,
+     "SUCCESS": 2
+    },
+    "2026-11-23": {
+     "NO_DATA": 43,
+     "SUCCESS": 3,
+     "PENDING": 9
+    },
+    "2026-11-24": {
+     "NO_DATA": 44,
+     "PENDING": 14,
+     "SUCCESS": 5
+    },
+    "2026-11-25": {
+     "NO_DATA": 16,
+     "SUCCESS": 2,
+     "PENDING": 1
+    },
+    "2026-11-27": {
+     "SUCCESS": 1
+    },
+    "2026-11-28": {
+     "SUCCESS": 2,
+     "NO_DATA": 5,
+     "PENDING": 1
+    },
+    "2026-11-30": {
+     "NO_DATA": 55,
+     "SUCCESS": 7,
+     "PENDING": 4
+    },
+    "2026-12-01": {
+     "NO_DATA": 106,
+     "PENDING": 4
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "WA_boys": {
+   "games": 3769,
+   "status": {
+    "SUCCESS": 19,
+    "PENDING": 3570,
+    "NO_DATA": 180
+   },
+   "recent_by_date": {
+    "2026-11-24": {
+     "PENDING": 1,
+     "NO_DATA": 3
+    },
+    "2026-11-25": {
+     "NO_DATA": 7,
+     "SUCCESS": 3
+    },
+    "2026-11-27": {
+     "SUCCESS": 3,
+     "NO_DATA": 3
+    },
+    "2026-11-28": {
+     "NO_DATA": 20,
+     "PENDING": 3,
+     "SUCCESS": 8
+    },
+    "2026-11-30": {
+     "SUCCESS": 5,
+     "NO_DATA": 32,
+     "PENDING": 2
+    },
+    "2026-12-01": {
+     "NO_DATA": 114,
+     "PENDING": 8
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "WA_girls": {
+   "games": 3640,
+   "status": {
+    "NO_DATA": 183,
+    "PENDING": 3441,
+    "SUCCESS": 16
+   },
+   "recent_by_date": {
+    "2026-11-12": {
+     "NO_DATA": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 6
+    },
+    "2026-11-24": {
+     "NO_DATA": 6,
+     "SUCCESS": 2
+    },
+    "2026-11-25": {
+     "NO_DATA": 6,
+     "SUCCESS": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 3,
+     "SUCCESS": 2
+    },
+    "2026-11-28": {
+     "SUCCESS": 8,
+     "NO_DATA": 27,
+     "PENDING": 7
+    },
+    "2026-11-30": {
+     "NO_DATA": 36,
+     "PENDING": 2,
+     "SUCCESS": 3
+    },
+    "2026-12-01": {
+     "NO_DATA": 94,
+     "PENDING": 9
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "WV_boys": {
+   "games": 1630,
+   "status": {
+    "SUCCESS": 6,
+    "PENDING": 1596,
+    "NO_DATA": 28
+   },
+   "recent_by_date": {
+    "2026-11-13": {
+     "NO_DATA": 1
+    },
+    "2026-11-14": {
+     "NO_DATA": 2
+    },
+    "2026-11-16": {
+     "SUCCESS": 1,
+     "NO_DATA": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 3,
+     "SUCCESS": 1
+    },
+    "2026-11-19": {
+     "PENDING": 2,
+     "NO_DATA": 1,
+     "SUCCESS": 1
+    },
+    "2026-11-20": {
+     "SUCCESS": 1
+    },
+    "2026-11-21": {
+     "NO_DATA": 5,
+     "PENDING": 1
+    },
+    "2026-11-24": {
+     "PENDING": 7,
+     "NO_DATA": 2,
+     "SUCCESS": 1
+    },
+    "2026-11-25": {
+     "NO_DATA": 2,
+     "PENDING": 3
+    },
+    "2026-11-27": {
+     "PENDING": 2
+    },
+    "2026-11-28": {
+     "PENDING": 3,
+     "NO_DATA": 3
+    },
+    "2026-11-30": {
+     "SUCCESS": 1,
+     "PENDING": 3,
+     "NO_DATA": 3
+    },
+    "2026-12-01": {
+     "NO_DATA": 5,
+     "PENDING": 8
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "WV_girls": {
+   "games": 1458,
+   "status": {
+    "NO_DATA": 73,
+    "PENDING": 1384,
+    "SUCCESS": 1
+   },
+   "recent_by_date": {
+    "2026-11-13": {
+     "NO_DATA": 1
+    },
+    "2026-11-14": {
+     "NO_DATA": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 5
+    },
+    "2026-11-18": {
+     "NO_DATA": 2
+    },
+    "2026-11-19": {
+     "NO_DATA": 11
+    },
+    "2026-11-20": {
+     "NO_DATA": 5,
+     "PENDING": 2
+    },
+    "2026-11-21": {
+     "PENDING": 2,
+     "NO_DATA": 2
+    },
+    "2026-11-22": {
+     "PENDING": 1
+    },
+    "2026-11-23": {
+     "NO_DATA": 2
+    },
+    "2026-11-24": {
+     "PENDING": 5,
+     "NO_DATA": 11,
+     "SUCCESS": 1
+    },
+    "2026-11-25": {
+     "NO_DATA": 1
+    },
+    "2026-11-28": {
+     "NO_DATA": 7
+    },
+    "2026-11-30": {
+     "NO_DATA": 6,
+     "PENDING": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 18,
+     "PENDING": 1
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "WI_boys": {
+   "games": 5002,
+   "status": {
+    "NO_DATA": 399,
+    "PENDING": 4566,
+    "SUCCESS": 37
+   },
+   "recent_by_date": {
+    "2026-11-12": {
+     "SUCCESS": 1
+    },
+    "2026-11-13": {
+     "NO_DATA": 1
+    },
+    "2026-11-17": {
+     "SUCCESS": 3
+    },
+    "2026-11-19": {
+     "NO_DATA": 10
+    },
+    "2026-11-20": {
+     "NO_DATA": 21,
+     "SUCCESS": 2
+    },
+    "2026-11-21": {
+     "NO_DATA": 29,
+     "SUCCESS": 2
+    },
+    "2026-11-23": {
+     "NO_DATA": 13,
+     "SUCCESS": 1
+    },
+    "2026-11-24": {
+     "NO_DATA": 74,
+     "SUCCESS": 13
+    },
+    "2026-11-25": {
+     "NO_DATA": 7,
+     "SUCCESS": 2
+    },
+    "2026-11-27": {
+     "NO_DATA": 15,
+     "SUCCESS": 2
+    },
+    "2026-11-28": {
+     "NO_DATA": 47,
+     "SUCCESS": 10,
+     "PENDING": 2
+    },
+    "2026-11-30": {
+     "NO_DATA": 52,
+     "SUCCESS": 1
+    },
+    "2026-12-01": {
+     "NO_DATA": 128,
+     "PENDING": 1
+    }
+   },
+   "failed_contest_ids": []
+  },
+  "WI_girls": {
+   "games": 4725,
+   "status": {
+    "NO_DATA": 724,
+    "PENDING": 3911,
+    "SUCCESS": 90
+   },
+   "recent_by_date": {
+    "2026-11-12": {
+     "NO_DATA": 3
+    },
+    "2026-11-13": {
+     "NO_DATA": 3,
+     "PENDING": 1
+    },
+    "2026-11-14": {
+     "NO_DATA": 23
+    },
+    "2026-11-16": {
+     "NO_DATA": 1
+    },
+    "2026-11-17": {
+     "NO_DATA": 83,
+     "SUCCESS": 16,
+     "PENDING": 1
+    },
+    "2026-11-18": {
+     "SUCCESS": 4,
+     "NO_DATA": 3
+    },
+    "2026-11-19": {
+     "NO_DATA": 121,
+     "SUCCESS": 16
+    },
+    "2026-11-20": {
+     "NO_DATA": 55,
+     "SUCCESS": 13
+    },
+    "2026-11-21": {
+     "NO_DATA": 11,
+     "SUCCESS": 7
+    },
+    "2026-11-23": {
+     "NO_DATA": 50,
+     "SUCCESS": 8
+    },
+    "2026-11-24": {
+     "NO_DATA": 120,
+     "SUCCESS": 19,
+     "PENDING": 1
+    },
+    "2026-11-25": {
+     "PENDING": 1
+    },
+    "2026-11-27": {
+     "NO_DATA": 29,
+     "SUCCESS": 4,
+     "PENDING": 2
+    },
+    "2026-11-28": {
+     "NO_DATA": 41,
+     "PENDING": 1,
+     "SUCCESS": 3
+    },
+    "2026-11-29": {
+     "NO_DATA": 3
+    },
+    "2026-11-30": {
+     "NO_DATA": 30
+    },
+    "2026-12-01": {
+     "NO_DATA": 145,
+     "PENDING": 1
+    }
+   },
+   "failed_contest_ids": []
+  }
+ }
+}
