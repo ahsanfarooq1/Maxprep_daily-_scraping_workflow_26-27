@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-01 10:23:11",
+{"generated_at": "2026-12-02 05:40:35",
 "teams": {
 "id/aberdeen/aberdeen-tigers/basketball/girls": {"level": "3A", "level_source": "state_division", "state_division": "Division 3A", "section_division": "", "league": "3A South East Idaho", "fetched_at": "2026-11-24 14:36:42"},
 "id/american-falls/american-falls-beavers/basketball/girls": {"level": "4A", "level_source": "state_division", "state_division": "Division 4A", "section_division": "", "league": "4A South East Idaho", "fetched_at": "2026-11-24 14:36:35"},
@@ -36,7 +36,7 @@
 "id/cottonwood/prairie-pirates/basketball/girls": {"level": "2A", "level_source": "state_division", "state_division": "Division 2A", "section_division": "", "league": "2A Whitepine", "fetched_at": "2026-11-24 14:36:38"},
 "id/cottonwood/st-john-bosco-academy-patriots/basketball/girls": {"level": "1A", "level_source": "state_division", "state_division": "Division 1A", "section_division": "", "league": "1A Whitepine", "fetched_at": "2026-11-24 14:36:42"},
 "id/council/council-lumberjacks/basketball/girls": {"level": "2A", "level_source": "state_division", "state_division": "Division 2A", "section_division": "", "league": "1A Long Pin", "fetched_at": "2026-11-24 14:36:38"},
-"id/craigmont/highland-culdesac-huskies/basketball/girls": {"level": null, "level_source": "none", "state_division": "", "section_division": "", "league": "", "fetched_at": "2026-11-24 14:36:44"},
+"id/craigmont/highland-culdesac-huskies/basketball/girls": {"level": null, "level_source": "none", "state_division": "", "section_division": "", "league": "", "fetched_at": "2026-12-02 05:40:35"},
 "id/craigmont/highland-huskies/basketball/girls": {"level": "1A", "level_source": "state_division", "state_division": "Division 1A", "section_division": "", "league": "1A Whitepine", "fetched_at": "2026-11-24 14:36:42"},
 "id/dayton/west-side-pirates/basketball/girls": {"level": "3A", "level_source": "state_division", "state_division": "Division 3A", "section_division": "", "league": "3A South East Idaho", "fetched_at": "2026-11-24 14:36:42"},
 "id/deary/deary-mustangs/basketball/girls": {"level": "1A", "level_source": "state_division", "state_division": "Division 1A", "section_division": "", "league": "1A Whitepine", "fetched_at": "2026-11-24 14:36:42"},
@@ -156,7 +156,7 @@
 "id/twin-falls/canyon-ridge-riverhawks/basketball/girls": {"level": "6A", "level_source": "state_division", "state_division": "Division 6A", "section_division": "", "league": "5A Great Basin", "fetched_at": "2026-11-24 14:36:41"},
 "id/twin-falls/lighthouse-christian-lions/basketball/girls": {"level": "2A", "level_source": "state_division", "state_division": "Division 2A", "section_division": "", "league": "Freelance", "fetched_at": "2026-11-24 14:36:44"},
 "id/twin-falls/twin-falls-bruins/basketball/girls": {"level": "5A", "level_source": "state_division", "state_division": "Division 5A", "section_division": "", "league": "5A Great Basin", "fetched_at": "2026-11-24 14:36:41"},
-"id/twin-falls/twin-falls-christian-academy-warriors/basketball/girls": {"level": null, "level_source": "none", "state_division": "", "section_division": "", "league": "Freelance", "fetched_at": "2026-11-24 14:36:44"},
+"id/twin-falls/twin-falls-christian-academy-warriors/basketball/girls": {"level": null, "level_source": "none", "state_division": "", "section_division": "", "league": "Freelance", "fetched_at": "2026-12-02 05:40:35"},
 "id/wallace/wallace-miners/basketball/girls": {"level": "2A", "level_source": "state_division", "state_division": "Division 2A", "section_division": "", "league": "2A Scenic Idaho", "fetched_at": "2026-11-24 14:36:41"},
 "id/weippe/timberline-spartans/basketball/girls": {"level": "1A", "level_source": "state_division", "state_division": "Division 1A", "section_division": "", "league": "1A Whitepine", "fetched_at": "2026-11-24 14:36:42"},
 "id/weiser/weiser-wolverines/basketball/girls": {"level": "4A", "level_source": "state_division", "state_division": "Division 4A", "section_division": "", "league": "4A Snake River Valley", "fetched_at": "2026-11-24 14:36:41"},
