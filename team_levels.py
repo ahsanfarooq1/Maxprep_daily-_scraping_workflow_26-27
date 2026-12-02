@@ -4,7 +4,8 @@ Sources, tried in this order for each team (the first one that gives a value win
   1. state_division    MaxPreps' official field on the team page ("stateDivisionName": "Division 4A" -> "4A")
   2. section_division  the section's division on the team page (e.g. California "Division 5")
   3. league_name       the class written at the start of the league name ("5A Area 4" -> "5A", "Aaa Region 3" -> "AAA")
-  4. none              MaxPreps itself shows no level for the team -> "level": null
+  4. league_name_text  no class anywhere: the league name itself is used as the level (client's fallback), e.g. "Freelance"
+  5. none              not even a league name -> "level": null
 Private leagues keep their own label ("TAPPS 2A", "PSAL", ...) so they are never mixed up with public 2A.
 
 Stored per state + sport (small, kept in git; the level hardly ever changes, so a team is looked up once and then
@@ -28,14 +29,16 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 
+import level_rank
 import wf_core
 from wf_core import log, now_str, parse_ts
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "Scraped data 2026-27")
 
-REFRESH_DAYS = 30          # look a team up again after this long (levels are re-assigned at most once a season)
-RETRY_NONE_DAYS = 7        # a team with no level on MaxPreps is checked again sooner (sections assign late)
+REFRESH_DAYS = 365         # look a team up again after this long (client: a yearly refresh is enough)
+RETRY_NONE_DAYS = 7        # a team with no official level on MaxPreps is checked again sooner (sections assign late)
+OFFICIAL = ("state_division", "section_division")   # a level from these is kept once noted (first level wins)
 MAX_FETCH_FAIL = 25        # consecutive failed requests -> stop (VPN off / network down); partial progress is kept
 
 _BLOCK = re.compile(r'"leagueName":"([^"]*)","leagueCanonicalUrl":"[^"]*","stateDivisionId":"[^"]*",'
@@ -91,6 +94,9 @@ def resolve(state_div, section_div, league_name, master_region=""):
         v = from_league_name(name)
         if v:
             return v, "league_name"
+    for name in (league_name, master_region):                     # client's fallback: the league name as the level
+        if (name or "").strip():
+            return name.strip(), "league_name_text"
     return None, "none"
 
 
@@ -129,7 +135,8 @@ def _due(entry, now, refresh):
     if t is None:
         return True
     age = (now - t).days
-    return age >= (RETRY_NONE_DAYS if entry.get("level_source") in ("none", "league_name") else REFRESH_DAYS)
+    return age >= (RETRY_NONE_DAYS if entry.get("level_source") in ("none", "league_name", "league_name_text")
+                   else REFRESH_DAYS)
 
 
 def fetch_team(team_url):
@@ -193,8 +200,14 @@ def ensure_levels(folder, st, sport, season, teams, workers=6, refresh=False, of
                     out["failed"] += 1
                     continue
                 level, src = resolve(sd, secd, lg, region.get(tid, ""))
-                store.teams[tid] = {"level": level, "level_source": src, "state_division": sd, "section_division": secd,
-                                    "league": lg, "fetched_at": now_str()}
+                old = store.teams.get(tid) or {}
+                first_seen = old.get("first_seen_at") or now_str()
+                if old.get("level") and old.get("level_source") in OFFICIAL:      # client: keep the FIRST level noted
+                    store.teams[tid] = dict(old, latest_level=level, fetched_at=now_str(), first_seen_at=first_seen)
+                else:
+                    store.teams[tid] = {"level": level, "level_source": src, "state_division": sd,
+                                        "section_division": secd, "league": lg, "fetched_at": now_str(),
+                                        "first_seen_at": first_seen, "latest_level": level}
                 out["looked_up"] += 1
                 done += 1
                 if done % 300 == 0:
@@ -215,7 +228,8 @@ def ensure_levels(folder, st, sport, season, teams, workers=6, refresh=False, of
 
 
 def apply_levels(final_path, folder, st, sport, season="2026-2027"):
-    """Write "level" and "level_source" (right after team_name) into every record of a Final file.
+    """Write "level", "level_source" and the ranking fields (level_tier, level_rank, level_scale_size, level_share;
+    see level_rank.py) right after team_name into every record of a Final file.
     Returns (records, records_with_level). Teams not in the store (e.g. stats-tab-only) get level null."""
     store = Store(levels_path(folder, st, sport, season))
     with open(final_path, encoding="utf-8") as f:
@@ -224,15 +238,19 @@ def apply_levels(final_path, folder, st, sport, season="2026-2027"):
     for i, r in enumerate(recs):
         e = store.teams.get(r.get("team_id"), {})
         level, src = e.get("level"), e.get("level_source", "none")
+        if not level and (e.get("league") or "").strip():              # older entries: league name as the level
+            level, src = e["league"].strip(), "league_name_text"
+        rk = level_rank.rank_for(st, level, src, e.get("league", ""))
+        extra = {"level": level, "level_source": src, **rk}
         out = {}
         for k, v in r.items():
-            if k in ("level", "level_source"):
+            if k in extra:
                 continue
             out[k] = v
             if k == "team_name":
-                out["level"], out["level_source"] = level, src
-        out.setdefault("level", level)
-        out.setdefault("level_source", src)
+                out.update(extra)
+        for k, v in extra.items():
+            out.setdefault(k, v)
         recs[i] = out
         n += 1
         with_level += 1 if level else 0
@@ -272,6 +290,16 @@ def main():
                 print(f"  {os.path.basename(final)}: level written to {n} records ({w} with a level)", flush=True)
             else:
                 print(f"  (no Final file yet for {code} {sp})", flush=True)
+
+
+
+def share_of(store, team_id, st):
+    """level_share (0-100) of a team from a loaded level Store, or None (Other / Not ranked / unknown team)."""
+    e = store.teams.get(team_id) or {}
+    level, src = e.get("level"), e.get("level_source", "none")
+    if not level and (e.get("league") or "").strip():
+        level, src = e["league"].strip(), "league_name_text"
+    return level_rank.rank_for(st, level, src, e.get("league", ""))["level_share"]
 
 
 if __name__ == "__main__":

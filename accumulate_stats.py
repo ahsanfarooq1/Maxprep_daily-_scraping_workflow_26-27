@@ -146,6 +146,12 @@ def accumulate_state(folder, st, sport, season="2026-2027", use_stats_tab=True):
         lv = f"; level on {with_level}/{_n} records"
     except Exception as e:                               # never lose the data because of the level step
         lv = f"; LEVEL STEP FAILED ({e})"
+    try:                                                 # power_score / power_rank from the schedule results; see power_rank.py
+        import power_rank
+        _pn, pr = power_rank.apply_power(final, gaps, folder, st, sport, season)
+        lv += f"; power rank on {pr}/{_pn} teams"
+    except Exception as e:
+        lv += f"; POWER RANK STEP FAILED ({e})"
     return f"ok -> {os.path.basename(final)}  ({src}; total_games_scheduled on {with_sched} teams{lv})"
 
 
