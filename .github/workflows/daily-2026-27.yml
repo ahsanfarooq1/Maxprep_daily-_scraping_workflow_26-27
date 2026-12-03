@@ -7,7 +7,8 @@
 #   box scores for yesterday's games (+ retries) -> stats tab for the teams that played
 #   -> accumulated + Final files, for all 30 states, boys + girls
 #   -> team lists (Team_list_26-27) refreshed: data_availablity = none (GP=0) / partial (GP>0).
-# Sundays also re-read every team schedule (finds newly added / moved games).
+# Every run also re-reads every team schedule (finds new / moved games and the result of every game played;
+# wins, losses and the power rating are built from it).
 # A second trigger 3h later is a no-op when the first one finished.
 #
 # The existing scraper modules it reuses are bundled in ./core (copied from the old repo, unchanged).
@@ -94,7 +95,9 @@ jobs:
           if [ -z "$IN_STATES" ] && [ -z "$IN_DATE" ]; then args+=(--skip-if-done-today); fi
           if [ -n "$IN_STATES" ]; then args+=(--states "$IN_STATES"); fi
           if [ -n "$IN_DATE" ]; then args+=(--date "$IN_DATE"); fi
-          if [ "$IN_REFRESH" = "true" ] || [ "$(date -u +%u)" = "7" ]; then args+=(--refresh-schedule); fi
+          # every run re-reads every schedule: it brings the result (W/L + score) of every game played, which the
+          # wins/losses and the power rating are built from (a refresh run takes about 1 hour for all 30 states)
+          args+=(--refresh-schedule)
           echo "python -u ${args[*]}"
           python -u "${args[@]}"
           rc=$?
