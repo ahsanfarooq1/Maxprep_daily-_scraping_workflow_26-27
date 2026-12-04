@@ -1,9 +1,7 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04 06:32:56 UTC",
- "regressions": [
-  "New Mexico/Final_nm_accumulated_girls_26_27.json: team_records went down 162 -> 161"
- ],
+ "generated_at": "2026-12-04 16:43:51 UTC",
+ "regressions": [],
  "final_files": 57,
  "states_sports": {
   "AL_boys": {
