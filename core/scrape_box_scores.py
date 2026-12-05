@@ -84,12 +84,13 @@ def print(*args, **kwargs):
 # Sec-Fetch metadata is exactly what a WAF flags. The four headers below are
 # what has been observed working; don't "improve" them without re-running
 # .github/workflows/verify-boxscore.yml.
+# 5 Dec 2026: MaxPreps' WAF started answering 403 to the "Windows ... Chrome/124" (and /131) User-Agent on
+# every page and every schedule.json call (the default python/curl UA, a Mac Chrome UA and curl_cffi's own UA are served).
+# So: this UA is only for plain requests / system curl; curl_cffi sends no UA header of its own (it brings the
+# matching one with its impersonation).
+USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
 HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
-    ),
+    "User-Agent": USER_AGENT,
     "Accept":          "application/json, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
     "Referer":         "https://www.maxpreps.com/",
@@ -163,7 +164,8 @@ def _get_cffi_session(kind="html"):
             setattr(_tls, attr, None)
         else:
             s = cffi_requests.Session(impersonate=CURL_IMPERSONATE)
-            s.headers.update(HTML_HEADERS if kind == "html" else HEADERS)
+            s.headers.update({k: v for k, v in (HTML_HEADERS if kind == "html" else HEADERS).items()
+                              if k != "User-Agent"})   # curl_cffi brings its own, matching the TLS
             setattr(_tls, attr, s)
     return getattr(_tls, attr)
 

@@ -65,12 +65,13 @@ GAME_WORKERS  = 50     # Parallel game checks
 # genuinely geographic (a VPN in an allowed region fixes it; header/TLS
 # tuning does not). See the matching comment in scrape_box_scores.py;
 # this header set is kept in sync with it.
+# 5 Dec 2026: MaxPreps' WAF started answering 403 to the "Windows ... Chrome/124" (and /131) User-Agent on
+# every page and every schedule.json call (the default python/curl UA, a Mac Chrome UA and curl_cffi's own UA are served).
+# So: this UA is only for plain requests / system curl; curl_cffi sends no UA header of its own (it brings the
+# matching one with its impersonation).
+USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
 HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
-    ),
+    "User-Agent": USER_AGENT,
     "Accept":          "application/json, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
     "Referer":         "https://www.maxpreps.com/",

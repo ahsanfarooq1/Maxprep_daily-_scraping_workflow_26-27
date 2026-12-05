@@ -51,9 +51,7 @@ TEAM_WORKERS = 15
 DELAY        = 0.4            # per-request delay per worker
 
 HEADERS = {
-    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                   "AppleWebKit/537.36 (KHTML, like Gecko) "
-                   "Chrome/124.0.0.0 Safari/537.36"),
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",   # the Windows/Chrome 124 UA is 403'd by MaxPreps since 5 Dec 2026
     "Accept":          "text/html,application/xhtml+xml,*/*",
     "Accept-Language": "en-US,en;q=0.9",
     "Referer":         "https://www.maxpreps.com/",
