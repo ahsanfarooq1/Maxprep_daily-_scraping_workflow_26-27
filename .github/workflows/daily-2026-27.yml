@@ -3,13 +3,13 @@
 # Runs on a GitHub-HOSTED Linux runner: no laptop, no VPN. (Verified with test-hosted-runner.yml:
 # the hosted runner reaches MaxPreps pages with HTTP 200.)
 #
-# Every day at 10:00 Pakistan time (05:00 UTC):
+# Started manually (no schedule). One run does:
 #   box scores for yesterday's games (+ retries) -> stats tab for the teams that played
 #   -> accumulated + Final files, for all 30 states, boys + girls
 #   -> team lists (Team_list_26-27) refreshed: data_availablity = none (GP=0) / partial (GP>0).
 # Every run also re-reads every team schedule (finds new / moved games and the result of every game played;
 # wins, losses and the power rating are built from it).
-# A second trigger 3h later is a no-op when the first one finished.
+# A manual run with no states and no date is a no-op when a run already finished today (give a state list or a date to force one).
 #
 # The existing scraper modules it reuses are bundled in ./core (copied from the old repo, unchanged).
 # Data is committed back to this repo's main branch under "Scraped data 2026-27/".
@@ -17,9 +17,7 @@
 name: MaxPreps daily 2026-27 (gap finder + stats tab)
 
 on:
-  schedule:
-    - cron: '0 5 * * *'     # 10:00 PKT
-    - cron: '0 8 * * *'     # 13:00 PKT - retry slot; skipped if the 10:00 run already finished
+  # No cron schedule any more: this workflow is started by hand (Actions tab -> Run workflow, or `gh workflow run`).
   workflow_dispatch:
     inputs:
       states:
