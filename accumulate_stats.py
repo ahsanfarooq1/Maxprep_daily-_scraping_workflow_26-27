@@ -152,6 +152,12 @@ def accumulate_state(folder, st, sport, season="2026-2027", use_stats_tab=True):
         lv += f"; power rank on {pr}/{_pn} teams"
     except Exception as e:
         lv += f"; POWER RANK STEP FAILED ({e})"
+    try:                                                 # MaxPreps' own rank / rating / strength (mp_*); see mp_rankings.py
+        import mp_rankings
+        _mn, mp = mp_rankings.apply_rankings(final, folder, st, sport, season)
+        lv += f"; MaxPreps rank on {mp}/{_mn} records"
+    except Exception as e:
+        lv += f"; MP RANKINGS STEP FAILED ({e})"
     return f"ok -> {os.path.basename(final)}  ({src}; total_games_scheduled on {with_sched} teams{lv})"
 
 

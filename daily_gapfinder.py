@@ -260,6 +260,12 @@ def run_one(a, state, sport, schedule_fetcher=None, checker=None, now=None, as_o
                 log(team_levels.ensure_levels(out_dir, state, sport, a.season, teams, workers=a.stats_tab_workers))
             except Exception as e:                # the data must never be lost because of the level step
                 log(f"[WARN] team levels step failed: {e}")
+        if not getattr(a, "no_mp_rankings", False):
+            try:                                  # MaxPreps' own state rank / rating / strength (reference fields)
+                import mp_rankings
+                log(mp_rankings.ensure_rankings(out_dir, state, sport, a.season))
+            except Exception as e:                # the data must never be lost because of the ranking step
+                log(f"[WARN] MaxPreps rankings step failed: {e}")
         from accumulate_stats import accumulate_state
         log("Accumulating -> " + accumulate_state(out_dir, state, sport, a.season, not a.no_stats_tab))
 
@@ -320,6 +326,7 @@ def build_parser():
                         "an explicit --date always refreshes)")
     s.add_argument("--stats-tab-force", action="store_true", help="Ignore the TTL and refetch")
     s.add_argument("--no-accumulate", action="store_true", help="Don't rebuild the accumulated/Final files")
+    s.add_argument("--no-mp-rankings", action="store_true", help="Don't fetch MaxPreps' own rank/rating (the stored ones are still written into the Final files)")
     s.add_argument("--no-levels", action="store_true", help="Don't look up team levels (the stored ones are still written into the Final files)")
     m.add_argument("--sched-workers", type=int, default=20)
     m.add_argument("--game-workers", type=int, default=20)
