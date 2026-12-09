@@ -152,6 +152,12 @@ def accumulate_state(folder, st, sport, season="2026-2027", use_stats_tab=True):
         lv += f"; power rank on {pr}/{_pn} teams"
     except Exception as e:
         lv += f"; POWER RANK STEP FAILED ({e})"
+    try:                                                 # team_name = the master/team-list name (they must be identical)
+        _nm = master_names(final, st, sport, season)
+        if _nm:
+            lv += f"; team_name aligned to the master list on {_nm} teams"
+    except Exception as e:
+        lv += f"; NAME ALIGN FAILED ({e})"
     try:                                                 # MaxPreps' own rank / rating / strength (mp_*); see mp_rankings.py
         import mp_rankings
         _mn, mp = mp_rankings.apply_rankings(final, folder, st, sport, season)
@@ -159,6 +165,41 @@ def accumulate_state(folder, st, sport, season="2026-2027", use_stats_tab=True):
     except Exception as e:
         lv += f"; MP RANKINGS STEP FAILED ({e})"
     return f"ok -> {os.path.basename(final)}  ({src}; total_games_scheduled on {with_sched} teams{lv})"
+
+
+def master_names(final_path, st, sport, season="2026-2027"):
+    """Set team_name of every record to the name in the master team list (core/{sport}_basketball_all_states_YY-YY.json),
+    which is also the name in Team_list_26-27. MaxPreps' own pages sometimes spell it differently ("A&M Consolidated
+    Tigers" vs "Aandm Consolidated Tigers"), and the two must be identical or the team cannot be found by name.
+    Matched by team_id (state/city/slug). Teams not in the master keep their name. Returns the number of teams changed."""
+    fn = f"{sport}_basketball_all_states_{season[2:4]}-{season[7:9]}.json"
+    mp = next((p for p in (os.path.join(HERE, "Input Master File", fn), os.path.join(CORE, fn)) if os.path.exists(p)), None)
+    if mp is None:
+        return 0
+    with open(mp, encoding="utf-8") as f:
+        master = json.load(f)
+    names = {}
+    for state in master.get("byState", {}).values():
+        for reg in state.get("regions", {}).values():
+            for t in reg.get("teams", []):
+                k = "/".join(t["teamUrl"].split("maxpreps.com/")[-1].strip("/").split("/")[:3]).lower()
+                if k.split("/")[0] == st.lower() and t.get("teamName"):
+                    names[k] = t["teamName"]
+    with open(final_path, encoding="utf-8") as f:
+        recs = json.load(f)
+    changed = set()
+    for r in recs:
+        k = "/".join((r.get("team_id") or "").split("/")[:3]).lower()
+        nm = names.get(k)
+        if nm and r.get("team_name") != nm:
+            r["team_name"] = nm
+            changed.add(k)
+    if changed:
+        tmp = final_path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(recs, f, indent=4, ensure_ascii=False)
+        os.replace(tmp, final_path)
+    return len(changed)
 
 
 def _job(j):
