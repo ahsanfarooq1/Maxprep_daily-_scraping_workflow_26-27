@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-08 08:57:38",
+{"generated_at": "2026-12-09 08:36:49",
 "teams": {
 "local/team/home.aspx?schoolid=c6562e6a-92c7-4d41-93a6-a28c3a65cbf6&ssid=e3e91f97-0b3e-4627-9b25-52d957e3aad5": {"level": "2A", "level_source": "league_name", "state_division": "", "section_division": "", "league": "", "fetched_at": ""},
 "ut/altamont/altamont-longhorns/basketball/girls": {"level": "1A", "level_source": "state_division", "state_division": "Division 1A", "section_division": "", "league": "1A Region 22", "fetched_at": "2026-11-24 14:33:37"},
@@ -43,7 +43,7 @@
 "ut/highland/lone-peak-knights/basketball/girls": {"level": "6A", "level_source": "state_division", "state_division": "Division 6A", "section_division": "", "league": "6A Region 3", "fetched_at": "2026-11-24 14:33:37"},
 "ut/hildale/water-canyon-wildcats/basketball/girls": {"level": "1A", "level_source": "state_division", "state_division": "Division 1A", "section_division": "", "league": "1A Region 20", "fetched_at": "2026-11-24 14:33:45"},
 "ut/hurricane/hurricane-tigers/basketball/girls": {"level": "4A", "level_source": "state_division", "state_division": "Division 4A", "section_division": "", "league": "4A Region 9", "fetched_at": "2026-11-24 14:33:42"},
-"ut/hurricane/utah-prep-athletes/basketball/girls": {"level": null, "level_source": "none", "state_division": "", "section_division": "", "league": "Grind Session", "fetched_at": "2026-12-02 05:38:40"},
+"ut/hurricane/utah-prep-athletes/basketball/girls": {"level": "Grind Session", "level_source": "league_name_text", "state_division": "", "section_division": "", "league": "Grind Session", "fetched_at": "2026-12-09 08:36:49", "first_seen_at": "2026-12-09 08:36:49", "latest_level": "Grind Session"},
 "ut/hyrum/mountain-crest-mustangs/basketball/girls": {"level": "4A", "level_source": "state_division", "state_division": "Division 4A", "section_division": "", "league": "4A Region 11", "fetched_at": "2026-11-24 14:33:38"},
 "ut/junction/piute-thunderbirds/basketball/girls": {"level": "1A", "level_source": "state_division", "state_division": "Division 1A", "section_division": "", "league": "1A Region 20", "fetched_at": "2026-11-24 14:33:45"},
 "ut/kamas/south-summit-wildcats/basketball/girls": {"level": "2A", "level_source": "state_division", "state_division": "Division 2A", "section_division": "", "league": "2A Region 15", "fetched_at": "2026-11-24 14:33:38"},
