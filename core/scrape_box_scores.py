@@ -57,7 +57,9 @@ if sys.platform == "win32":
 INPUT_FILE   = "texas_data_gaps.json"
 OUTPUT_FILE  = "texas_box_scores.json"
 DELAY        = 0.6          # seconds between HTTP requests (per worker thread)
-SCHEDULE_JSON_TRIES = 3   # asks for a team's schedule.json this many times before using the HTML page
+SCHEDULE_JSON_TRIES = 3   # asks for a team's schedule.json this many times before using the schedule page
+JSON_DEAD_AFTER = 8       # this many HTML answers in a row = schedule.json is gone: go to the page directly
+JSON_REPROBE_EVERY = 300  # ... but one call in this many still tries it
 TEAM_WORKERS = 15           # parallel teams (each thread scrapes its team's games sequentially)
 
 # When refresh_build_id returns the SAME bid (i.e. MaxPreps hasn't rolled yet),
@@ -534,6 +536,79 @@ def _schedule_json_url(build_id, team_path, season_suffix=None):
             f"{team_path}/schedule.json")
 
 
+# Since ~10 Dec 2026 MaxPreps serves the team pages from a new front end: /_next/data/<buildId>/<team>/schedule.json
+# no longer exists (it answers 200 with the full HTML page) and the page has no __NEXT_DATA__. The same "contests"
+# array (results, scores, game urls, ssid) and the W-L record are now inside the page's streaming payload
+# (self.__next_f.push). The JSON endpoint is still asked first while it works; after JSON_DEAD_AFTER HTML answers
+# in a row it is skipped (one call in JSON_REPROBE_EVERY still probes it, to notice when it comes back).
+_JSON_LOCK = threading.Lock()
+_JSON_STATE = {"html_streak": 0, "calls": 0}
+
+
+def schedule_json_worth_trying():
+    with _JSON_LOCK:
+        _JSON_STATE["calls"] += 1
+        return (_JSON_STATE["html_streak"] < JSON_DEAD_AFTER
+                or _JSON_STATE["calls"] % JSON_REPROBE_EVERY == 0)
+
+
+def note_schedule_json(answered_json):
+    with _JSON_LOCK:
+        _JSON_STATE["html_streak"] = 0 if answered_json else _JSON_STATE["html_streak"] + 1
+
+
+def _rsc_text(html):
+    """All self.__next_f.push([1,"..."]) strings of a page, decoded and joined."""
+    parts = []
+    for c in re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)</script>', html or "", re.S):
+        try:
+            parts.append(json.loads('"' + c + '"'))
+        except ValueError:
+            continue
+    return "".join(parts)
+
+
+def contests_from_rsc(html):
+    """(contests, record) from the streaming payload of a team schedule page; (None, None) when the page has none.
+    contests has the same shape as the old schedule.json "contests"; record = games played (W+L+T) or None."""
+    text = _rsc_text(html)
+    m = re.search(r'"contests":\[', text)
+    if not m:
+        return None, None
+    try:
+        contests, _ = json.JSONDecoder().raw_decode(text[m.end() - 1:])
+    except ValueError:
+        return None, None
+    if not isinstance(contests, list):
+        return None, None
+    rec = None
+    r = re.search(r'"overallWinLossTies":"(\d+)-(\d+)(?:-(\d+))?"', text)
+    if r:
+        rec = sum(int(x) for x in r.groups() if x)
+    return contests, rec
+
+
+def fetch_schedule_page(team_path, season_suffix=None):
+    """Schedule from the schedule PAGE: (contests, record), {"_expired": True} on 404, "_retry" on 429/5xx/timeout,
+    None when the page has no readable schedule."""
+    time.sleep(DELAY)
+    try:
+        status, html, _final = _http_get_page(_schedule_page_url(team_path, season_suffix), timeout=25)
+    except (requests.exceptions.ConnectionError, requests.exceptions.Timeout):
+        return "_retry"
+    if status == 404:
+        return {"_expired": True}
+    if status in (429, 500, 502, 503, 504):
+        return "_retry"
+    if status != 200 or not html:
+        return None
+    contests, rec = contests_from_rsc(html)
+    if contests is not None:
+        return contests, rec
+    old = _contests_from_next_data(html)           # pages still on the old front end
+    return (old, None) if old else None
+
+
 def fetch_schedule(build_id, team_path, season_suffix=None):
     """Returns contest list, {"_expired": True}, or None on error.
 
@@ -541,55 +616,59 @@ def fetch_schedule(build_id, team_path, season_suffix=None):
     'schedule.json' so the past-season schedule is fetched instead of the
     current one. None means current season (existing behavior).
 
-    This is the CLEANEST source of a schedule: the contests array carries the
-    per-game ssid that boxscore.aspx wants. Verified working 2026-08-19.
-    fetch_game_entries() wraps this with HTML fallbacks for hosts where the
-    endpoint is refused.
+    1. /_next/data/.../schedule.json while MaxPreps still serves it (asked up to SCHEDULE_JSON_TRIES times when the
+       answer is empty / 429 / 5xx / not JSON); an HTML answer means the endpoint is gone, not a hiccup: no retry.
+    2. otherwise the schedule page's own payload (fetch_schedule_page).
     """
-    url = _schedule_json_url(build_id, team_path, season_suffix)
-    # The edge sometimes answers 200 with an empty / non-JSON body (or 429/5xx) for a moment, mostly when many
-    # requests arrive at once (seen 10 Dec 2026: ~1% of a state's teams in the first seconds). Falling back to the
-    # HTML anchors then over-collects games that are not the team's, so the JSON is asked again a few times first.
-    for attempt in range(SCHEDULE_JSON_TRIES):
-        if attempt:
-            time.sleep(2.0 * attempt + random.random())      # 2-3 s, then 4-5 s
-        time.sleep(DELAY)
-        try:
-            # Referer + x-nextjs-data mirror what the Next.js client sends; some
-            # edges refuse the data endpoint without them.
-            status, text, _final = _http_get(
-                url, timeout=25, kind="json",
-                extra_headers={"Referer": _schedule_page_url(team_path, season_suffix),
-                               "x-nextjs-data": "1"})
-            if status == 404:
-                return {"_expired": True}
-            if status in (429, 500, 502, 503, 504) or (status == 200 and not (text or "").strip()):
-                if attempt + 1 < SCHEDULE_JSON_TRIES:
-                    continue
-                print(f"    [WARN] schedule.json for {team_path}: HTTP {status}, empty/limited answer after "
-                      f"{SCHEDULE_JSON_TRIES} tries - using the HTML schedule page")
-                return None
-            if status != 200 or not text:
-                return None
+    if schedule_json_worth_trying():
+        url = _schedule_json_url(build_id, team_path, season_suffix)
+        for attempt in range(SCHEDULE_JSON_TRIES):
+            if attempt:
+                time.sleep(2.0 * attempt + random.random())      # 2-3 s, then 4-5 s
+            time.sleep(DELAY)
             try:
-                data = json.loads(text)
-            except ValueError as e:
-                if attempt + 1 < SCHEDULE_JSON_TRIES:
-                    continue
-                print(f"    [WARN] schedule fetch failed for {team_path}: {e} (HTTP {status}, {len(text)} bytes, "
-                      f"starts with {text[:80]!r}) after {SCHEDULE_JSON_TRIES} tries")
-                return None
-            return (
-                data.get("pageProps", {}).get("initialPageProps", {}).get("contests")
-                or data.get("pageProps", {}).get("contests")
-                or []
-            )
-        except (requests.exceptions.ConnectionError, requests.exceptions.Timeout):
-            # Re-raise so the worker's outer retry can decide whether to back off.
-            raise
-        except Exception as e:
-            print(f"    [WARN] schedule fetch failed for {team_path}: {e}")
-            return None
+                # Referer + x-nextjs-data mirror what the Next.js client sends; some
+                # edges refuse the data endpoint without them.
+                status, text, _final = _http_get(
+                    url, timeout=25, kind="json",
+                    extra_headers={"Referer": _schedule_page_url(team_path, season_suffix),
+                                   "x-nextjs-data": "1"})
+                if status == 404:
+                    return {"_expired": True}
+                if status in (429, 500, 502, 503, 504) or (status == 200 and not (text or "").strip()):
+                    if attempt + 1 < SCHEDULE_JSON_TRIES:
+                        continue
+                    break
+                if status != 200 or not text:
+                    break
+                try:
+                    data = json.loads(text)
+                except ValueError:
+                    if text.lstrip().startswith("<"):            # the HTML page: the endpoint is gone
+                        note_schedule_json(False)
+                        break
+                    if attempt + 1 < SCHEDULE_JSON_TRIES:
+                        continue
+                    print(f"    [WARN] schedule.json for {team_path}: not JSON (HTTP {status}, {len(text)} bytes, "
+                          f"starts with {text[:80]!r}) after {SCHEDULE_JSON_TRIES} tries")
+                    break
+                note_schedule_json(True)
+                return (
+                    data.get("pageProps", {}).get("initialPageProps", {}).get("contests")
+                    or data.get("pageProps", {}).get("contests")
+                    or []
+                )
+            except (requests.exceptions.ConnectionError, requests.exceptions.Timeout):
+                # Re-raise so the worker's outer retry can decide whether to back off.
+                raise
+            except Exception as e:
+                print(f"    [WARN] schedule fetch failed for {team_path}: {e}")
+                break
+    res = fetch_schedule_page(team_path, season_suffix)
+    if isinstance(res, dict):
+        return res
+    if isinstance(res, tuple):
+        return res[0]
     return None
 
 

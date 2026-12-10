@@ -74,7 +74,20 @@ def from_league_name(name):
 
 
 def parse_page(html):
-    """-> (state_division, section_division, league_name) as shown on the team page ('' when absent)."""
+    """-> (state_division, section_division, league_name) as shown on the team page ('' when absent).
+    Since ~10 Dec 2026 the team pages come from a new front end where this data sits inside the page's streaming
+    payload (quotes escaped in the raw HTML), so when the raw HTML has nothing the decoded payload is read."""
+    r = _parse_text(html)
+    if any(r):
+        return r
+    try:
+        txt = wf_core.legacy()[0]._rsc_text(html)
+    except Exception:
+        txt = ""
+    return _parse_text(txt) if txt else r
+
+
+def _parse_text(html):
     m = _BLOCK.search(html)
     if m:
         return m.group(2), m.group(3), m.group(1)

@@ -188,31 +188,43 @@ def _raw_fetch_schedule(bid, team_path, season_suffix=None):
     hosts get 406 on plain-requests traffic, and this stage makes by far the
     most requests, so it must not be the weak link.
     """
-    from scrape_box_scores import _http_get, _schedule_page_url
+    from scrape_box_scores import (_http_get, _schedule_page_url, schedule_json_worth_trying,
+                                   note_schedule_json, fetch_schedule_page)
 
-    if season_suffix:
-        url = f"https://www.maxpreps.com/_next/data/{bid}/{team_path}/{season_suffix}/schedule.json"
-    else:
-        url = f"https://www.maxpreps.com/_next/data/{bid}/{team_path}/schedule.json"
-    time.sleep(DELAY)
-    try:
-        status, text, _final = _http_get(
-            url, timeout=20, kind="json",
-            extra_headers={"Referer": _schedule_page_url(team_path, season_suffix),
-                           "x-nextjs-data": "1"})
-        if status == 404: return {"_expired": True}
-        if status == 429:
-            time.sleep(5)
+    # Since ~10 Dec 2026 /_next/data/.../schedule.json answers with the full HTML page (new MaxPreps front end);
+    # the same contests + record are then read from the schedule page itself (fetch_schedule_page).
+    if schedule_json_worth_trying():
+        if season_suffix:
+            url = f"https://www.maxpreps.com/_next/data/{bid}/{team_path}/{season_suffix}/schedule.json"
+        else:
+            url = f"https://www.maxpreps.com/_next/data/{bid}/{team_path}/schedule.json"
+        time.sleep(DELAY)
+        try:
+            status, text, _final = _http_get(
+                url, timeout=20, kind="json",
+                extra_headers={"Referer": _schedule_page_url(team_path, season_suffix),
+                               "x-nextjs-data": "1"})
+            if status == 404: return {"_expired": True}
+            if status == 429:
+                time.sleep(5)
+                return "_retry"
+            if status in (500, 502, 503, 504): return "_retry"
+            if status != 200 or not text: return None
+            try:
+                data = json.loads(text)
+            except ValueError:
+                if not text.lstrip().startswith("<"):
+                    return None
+                note_schedule_json(False)               # the HTML page: the endpoint is gone, read the page
+            else:
+                note_schedule_json(True)
+                ipp = data.get("pageProps", {}).get("initialPageProps", {}) or data.get("pageProps", {})
+                contests = ipp.get("contests") or []
+                return (contests, _extract_overall_record(ipp))
+        except (requests.exceptions.ConnectionError, requests.exceptions.Timeout):
             return "_retry"
-        if status in (500, 502, 503, 504): return "_retry"
-        if status != 200 or not text: return None
-        data = json.loads(text)
-        ipp = data.get("pageProps", {}).get("initialPageProps", {}) or data.get("pageProps", {})
-        contests = ipp.get("contests") or []
-        return (contests, _extract_overall_record(ipp))
-    except (requests.exceptions.ConnectionError, requests.exceptions.Timeout):
-        return "_retry"
-    except Exception: return None
+        except Exception: return None
+    return fetch_schedule_page(team_path, season_suffix)
 
 
 def _extract_overall_record(ipp):
