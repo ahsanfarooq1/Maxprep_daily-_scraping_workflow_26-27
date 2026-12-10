@@ -21,6 +21,7 @@ import re
 import sys
 import json
 import time
+import random
 import base64
 import struct
 import argparse
@@ -56,6 +57,7 @@ if sys.platform == "win32":
 INPUT_FILE   = "texas_data_gaps.json"
 OUTPUT_FILE  = "texas_box_scores.json"
 DELAY        = 0.6          # seconds between HTTP requests (per worker thread)
+SCHEDULE_JSON_TRIES = 3   # asks for a team's schedule.json this many times before using the HTML page
 TEAM_WORKERS = 15           # parallel teams (each thread scrapes its team's games sequentially)
 
 # When refresh_build_id returns the SAME bid (i.e. MaxPreps hasn't rolled yet),
@@ -545,30 +547,50 @@ def fetch_schedule(build_id, team_path, season_suffix=None):
     endpoint is refused.
     """
     url = _schedule_json_url(build_id, team_path, season_suffix)
-    time.sleep(DELAY)
-    try:
-        # Referer + x-nextjs-data mirror what the Next.js client sends; some
-        # edges refuse the data endpoint without them.
-        status, text, _final = _http_get(
-            url, timeout=25, kind="json",
-            extra_headers={"Referer": _schedule_page_url(team_path, season_suffix),
-                           "x-nextjs-data": "1"})
-        if status == 404:
-            return {"_expired": True}
-        if status != 200 or not text:
+    # The edge sometimes answers 200 with an empty / non-JSON body (or 429/5xx) for a moment, mostly when many
+    # requests arrive at once (seen 10 Dec 2026: ~1% of a state's teams in the first seconds). Falling back to the
+    # HTML anchors then over-collects games that are not the team's, so the JSON is asked again a few times first.
+    for attempt in range(SCHEDULE_JSON_TRIES):
+        if attempt:
+            time.sleep(2.0 * attempt + random.random())      # 2-3 s, then 4-5 s
+        time.sleep(DELAY)
+        try:
+            # Referer + x-nextjs-data mirror what the Next.js client sends; some
+            # edges refuse the data endpoint without them.
+            status, text, _final = _http_get(
+                url, timeout=25, kind="json",
+                extra_headers={"Referer": _schedule_page_url(team_path, season_suffix),
+                               "x-nextjs-data": "1"})
+            if status == 404:
+                return {"_expired": True}
+            if status in (429, 500, 502, 503, 504) or (status == 200 and not (text or "").strip()):
+                if attempt + 1 < SCHEDULE_JSON_TRIES:
+                    continue
+                print(f"    [WARN] schedule.json for {team_path}: HTTP {status}, empty/limited answer after "
+                      f"{SCHEDULE_JSON_TRIES} tries - using the HTML schedule page")
+                return None
+            if status != 200 or not text:
+                return None
+            try:
+                data = json.loads(text)
+            except ValueError as e:
+                if attempt + 1 < SCHEDULE_JSON_TRIES:
+                    continue
+                print(f"    [WARN] schedule fetch failed for {team_path}: {e} (HTTP {status}, {len(text)} bytes, "
+                      f"starts with {text[:80]!r}) after {SCHEDULE_JSON_TRIES} tries")
+                return None
+            return (
+                data.get("pageProps", {}).get("initialPageProps", {}).get("contests")
+                or data.get("pageProps", {}).get("contests")
+                or []
+            )
+        except (requests.exceptions.ConnectionError, requests.exceptions.Timeout):
+            # Re-raise so the worker's outer retry can decide whether to back off.
+            raise
+        except Exception as e:
+            print(f"    [WARN] schedule fetch failed for {team_path}: {e}")
             return None
-        data = json.loads(text)
-        return (
-            data.get("pageProps", {}).get("initialPageProps", {}).get("contests")
-            or data.get("pageProps", {}).get("contests")
-            or []
-        )
-    except (requests.exceptions.ConnectionError, requests.exceptions.Timeout):
-        # Re-raise so the worker's outer retry can decide whether to back off.
-        raise
-    except Exception as e:
-        print(f"    [WARN] schedule fetch failed for {team_path}: {e}")
-        return None
+    return None
 
 
 def _contests_from_next_data(html):
