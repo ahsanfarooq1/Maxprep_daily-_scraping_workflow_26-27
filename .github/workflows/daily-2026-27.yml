@@ -124,6 +124,17 @@ jobs:
         if: always()
         run: python publish_manifest.py --summary-md "$GITHUB_STEP_SUMMARY"
 
+      # Is today's data safe to ingest? Compares the new Final files with the previous commit (git HEAD, the
+      # step must stay before "Commit data") and reads this run's logs: states that timed out / aborted, wins+losses
+      # or power_games going DOWN, no new box scores, box scores up but results not, missing fields, duplicate ids.
+      # Result = OK / WARN / NOT OK at the top of the job summary + a green / yellow / red annotation. It never
+      # blocks the commit (the data is still saved); "NOT OK" only marks this step failed. Same script locally:
+      # python health_check.py (after pull_from_github.py).
+      - name: Data health check (safe to ingest?)
+        if: always()
+        continue-on-error: true
+        run: python health_check.py --prev-git --logs-dir auto --run-id none --summary-md "$GITHUB_STEP_SUMMARY" --annotate
+
       # Publish the working state for the next run. It is checked first, so an incomplete state is never
       # published. The previous state is kept as state-prev.tar.gz (rollback: download it and run
       #   python state_store.py unpack --archive state-prev.tar.gz   or re-upload it as state.tar.gz).
