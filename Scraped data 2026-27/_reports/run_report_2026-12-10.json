@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10 11:48:15 UTC",
+ "generated_at": "2026-12-10 12:35:38 UTC",
  "regressions": [],
  "final_files": 58,
  "states_sports": {
@@ -314,10 +314,10 @@
    "failed_contest_ids": []
   },
   "AZ_girls": {
-   "games": 3146,
+   "games": 3147,
    "status": {
     "NO_DATA": 418,
-    "PENDING": 2087,
+    "PENDING": 2088,
     "SUCCESS": 641
    },
    "recent_by_date": {
@@ -706,11 +706,11 @@
    "failed_contest_ids": []
   },
   "CA_girls": {
-   "games": 15882,
+   "games": 15885,
    "status": {
     "SUCCESS": 2305,
-    "NO_DATA": 2746,
-    "PENDING": 10831
+    "NO_DATA": 2747,
+    "PENDING": 10833
    },
    "recent_by_date": {
     "2026-11-19": {
@@ -808,7 +808,7 @@
      "PENDING": 28
     },
     "2026-12-10": {
-     "NO_DATA": 337,
+     "NO_DATA": 338,
      "PENDING": 38
     }
    },
@@ -1081,11 +1081,11 @@
    "failed_contest_ids": []
   },
   "FL_girls": {
-   "games": 7251,
+   "games": 7253,
    "status": {
     "NO_DATA": 1095,
     "SUCCESS": 1635,
-    "PENDING": 4521
+    "PENDING": 4523
    },
    "recent_by_date": {
     "2026-11-19": {
@@ -1188,7 +1188,7 @@
      "PENDING": 9
     },
     "2026-12-10": {
-     "NO_DATA": 182,
+     "NO_DATA": 181,
      "PENDING": 21
     }
    },
@@ -1543,11 +1543,11 @@
    "failed_contest_ids": []
   },
   "IL_boys": {
-   "games": 9339,
+   "games": 9340,
    "status": {
     "SUCCESS": 885,
     "NO_DATA": 1681,
-    "PENDING": 6773
+    "PENDING": 6774
    },
    "recent_by_date": {
     "2026-11-19": {
@@ -1652,11 +1652,11 @@
    "failed_contest_ids": []
   },
   "IL_girls": {
-   "games": 8741,
+   "games": 8743,
    "status": {
     "SUCCESS": 1298,
     "NO_DATA": 1789,
-    "PENDING": 5654
+    "PENDING": 5656
    },
    "recent_by_date": {
     "2026-11-19": {
@@ -2035,10 +2035,10 @@
    "failed_contest_ids": []
   },
   "KS_girls": {
-   "games": 3086,
+   "games": 3087,
    "status": {
     "NO_DATA": 388,
-    "PENDING": 2489,
+    "PENDING": 2490,
     "SUCCESS": 209
    },
    "recent_by_date": {
@@ -2306,11 +2306,11 @@
    "failed_contest_ids": []
   },
   "LA_boys": {
-   "games": 4838,
+   "games": 4868,
    "status": {
-    "NO_DATA": 1074,
+    "NO_DATA": 1092,
     "SUCCESS": 325,
-    "PENDING": 3439
+    "PENDING": 3451
    },
    "recent_by_date": {
     "2026-11-19": {
@@ -2391,28 +2391,28 @@
      "PENDING": 3
     },
     "2026-12-08": {
-     "NO_DATA": 101,
+     "NO_DATA": 105,
      "SUCCESS": 22,
      "PENDING": 1
     },
     "2026-12-09": {
-     "NO_DATA": 22,
+     "NO_DATA": 34,
      "PENDING": 1,
      "SUCCESS": 1
     },
     "2026-12-10": {
-     "NO_DATA": 63,
+     "NO_DATA": 65,
      "PENDING": 5
     }
    },
    "failed_contest_ids": []
   },
   "LA_girls": {
-   "games": 4433,
+   "games": 4443,
    "status": {
-    "NO_DATA": 1154,
+    "NO_DATA": 1159,
     "SUCCESS": 217,
-    "PENDING": 3062
+    "PENDING": 3067
    },
    "recent_by_date": {
     "2026-11-19": {
@@ -2486,12 +2486,12 @@
      "SUCCESS": 12
     },
     "2026-12-08": {
-     "NO_DATA": 118,
+     "NO_DATA": 119,
      "SUCCESS": 13,
      "PENDING": 6
     },
     "2026-12-09": {
-     "NO_DATA": 38,
+     "NO_DATA": 42,
      "SUCCESS": 3,
      "PENDING": 2
     },
@@ -2503,10 +2503,10 @@
    "failed_contest_ids": []
   },
   "MI_boys": {
-   "games": 9294,
+   "games": 9308,
    "status": {
-    "NO_DATA": 1203,
-    "PENDING": 7842,
+    "NO_DATA": 1204,
+    "PENDING": 7855,
     "SUCCESS": 249
    },
    "recent_by_date": {
@@ -2595,7 +2595,7 @@
      "PENDING": 3
     },
     "2026-12-08": {
-     "NO_DATA": 201,
+     "NO_DATA": 202,
      "SUCCESS": 35,
      "PENDING": 19
     },
@@ -2612,9 +2612,9 @@
    "failed_contest_ids": []
   },
   "MI_girls": {
-   "games": 8496,
+   "games": 8497,
    "status": {
-    "NO_DATA": 595,
+    "NO_DATA": 596,
     "PENDING": 7844,
     "SUCCESS": 57
    },
@@ -2655,7 +2655,7 @@
      "PENDING": 3
     },
     "2026-12-04": {
-     "NO_DATA": 11,
+     "NO_DATA": 12,
      "PENDING": 2,
      "SUCCESS": 1
     },
@@ -2785,11 +2785,11 @@
    "failed_contest_ids": []
   },
   "MS_girls": {
-   "games": 3737,
+   "games": 3738,
    "status": {
     "NO_DATA": 897,
     "SUCCESS": 776,
-    "PENDING": 2064
+    "PENDING": 2065
    },
    "recent_by_date": {
     "2026-11-19": {
@@ -2977,11 +2977,11 @@
    "failed_contest_ids": []
   },
   "MO_girls": {
-   "games": 5845,
+   "games": 5846,
    "status": {
     "NO_DATA": 1206,
     "SUCCESS": 299,
-    "PENDING": 4340
+    "PENDING": 4341
    },
    "recent_by_date": {
     "2026-11-19": {
@@ -3619,9 +3619,9 @@
    "failed_contest_ids": []
   },
   "OH_boys": {
-   "games": 9758,
+   "games": 9760,
    "status": {
-    "PENDING": 8497,
+    "PENDING": 8499,
     "NO_DATA": 878,
     "SUCCESS": 383
    },
@@ -3930,10 +3930,10 @@
    "failed_contest_ids": []
   },
   "OK_girls": {
-   "games": 4223,
+   "games": 4224,
    "status": {
     "NO_DATA": 1214,
-    "PENDING": 2927,
+    "PENDING": 2928,
     "SUCCESS": 82
    },
    "recent_by_date": {
@@ -4020,11 +4020,11 @@
    "failed_contest_ids": []
   },
   "OR_boys": {
-   "games": 3449,
+   "games": 3459,
    "status": {
     "NO_DATA": 467,
     "SUCCESS": 73,
-    "PENDING": 2909
+    "PENDING": 2919
    },
    "recent_by_date": {
     "2026-12-02": {
@@ -4230,9 +4230,9 @@
    "failed_contest_ids": []
   },
   "TN_girls": {
-   "games": 4900,
+   "games": 4901,
    "status": {
-    "NO_DATA": 914,
+    "NO_DATA": 915,
     "SUCCESS": 647,
     "PENDING": 3338,
     "RETRY": 1
@@ -4274,7 +4274,7 @@
      "PENDING": 1
     },
     "2026-11-28": {
-     "NO_DATA": 22,
+     "NO_DATA": 23,
      "SUCCESS": 17
     },
     "2026-11-30": {
@@ -4328,17 +4328,17 @@
    "failed_contest_ids": []
   },
   "TX_boys": {
-   "games": 23503,
+   "games": 23507,
    "status": {
-    "NO_DATA": 6409,
-    "PENDING": 13606,
+    "NO_DATA": 6412,
+    "PENDING": 13607,
     "SUCCESS": 3488
    },
    "recent_by_date": {
     "2026-11-19": {
      "NO_DATA": 319,
      "SUCCESS": 210,
-     "PENDING": 40
+     "PENDING": 41
     },
     "2026-11-20": {
      "SUCCESS": 284,
@@ -4431,18 +4431,18 @@
      "PENDING": 1
     },
     "2026-12-10": {
-     "NO_DATA": 596,
+     "NO_DATA": 599,
      "PENDING": 52
     }
    },
    "failed_contest_ids": []
   },
   "TX_girls": {
-   "games": 21643,
+   "games": 21645,
    "status": {
-    "NO_DATA": 7033,
-    "SUCCESS": 3594,
-    "PENDING": 11016
+    "NO_DATA": 7155,
+    "SUCCESS": 3714,
+    "PENDING": 10776
    },
    "recent_by_date": {
     "2026-11-19": {
@@ -4524,21 +4524,22 @@
      "NO_DATA": 4
     },
     "2026-12-07": {
-     "NO_DATA": 20,
-     "SUCCESS": 3,
+     "NO_DATA": 16,
+     "SUCCESS": 7,
      "PENDING": 1
     },
     "2026-12-08": {
-     "NO_DATA": 634,
-     "PENDING": 37,
-     "SUCCESS": 23
+     "SUCCESS": 139,
+     "PENDING": 29,
+     "NO_DATA": 526
     },
     "2026-12-09": {
-     "NO_DATA": 13,
-     "PENDING": 4
+     "NO_DATA": 15,
+     "PENDING": 2
     },
     "2026-12-10": {
-     "PENDING": 263
+     "NO_DATA": 232,
+     "PENDING": 34
     }
    },
    "failed_contest_ids": []
@@ -5001,10 +5002,10 @@
    "failed_contest_ids": []
   },
   "WA_girls": {
-   "games": 3799,
+   "games": 3801,
    "status": {
     "NO_DATA": 514,
-    "PENDING": 3040,
+    "PENDING": 3042,
     "SUCCESS": 245
    },
    "recent_by_date": {
@@ -5247,7 +5248,7 @@
      "SUCCESS": 13
     },
     "2026-12-09": {
-     "NO_DATA": 18,
+     "NO_DATA": 19,
      "PENDING": 2,
      "SUCCESS": 2
     },
@@ -5259,10 +5260,10 @@
    "failed_contest_ids": []
   },
   "WI_boys": {
-   "games": 5588,
+   "games": 5598,
    "status": {
     "NO_DATA": 891,
-    "PENDING": 4575,
+    "PENDING": 4585,
     "SUCCESS": 122
    },
    "recent_by_date": {
@@ -5271,7 +5272,7 @@
      "PENDING": 2
     },
     "2026-11-20": {
-     "PENDING": 5,
+     "PENDING": 7,
      "NO_DATA": 21,
      "SUCCESS": 2
     },
@@ -5354,9 +5355,9 @@
    "failed_contest_ids": []
   },
   "WI_girls": {
-   "games": 5250,
+   "games": 5251,
    "status": {
-    "NO_DATA": 1223,
+    "NO_DATA": 1224,
     "SUCCESS": 212,
     "PENDING": 3815
    },
@@ -5436,7 +5437,7 @@
      "SUCCESS": 1
     },
     "2026-12-08": {
-     "NO_DATA": 114,
+     "NO_DATA": 115,
      "SUCCESS": 15,
      "PENDING": 1
     },
