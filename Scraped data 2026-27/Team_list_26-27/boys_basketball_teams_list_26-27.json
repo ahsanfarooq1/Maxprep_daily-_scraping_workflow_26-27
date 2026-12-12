@@ -1245,7 +1245,7 @@
         "team_name": "Bessemer City Purple Tigers",
         "city": "Bessemer",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Bethel Christian Academy",
@@ -1479,7 +1479,7 @@
         "team_name": "Central Red Devils",
         "city": "Phenix City",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Central Wildcats",
@@ -1773,7 +1773,7 @@
         "team_name": "Davidson Warriors",
         "city": "Mobile",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Decatur Heritage Christian Academy Eagles",
@@ -2175,7 +2175,7 @@
         "team_name": "Gulf Shores Dolphins",
         "city": "Gulf Shores",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Guntersville Wildcats",
@@ -2661,7 +2661,7 @@
         "team_name": "Locust Fork Hornets",
         "city": "Locust Fork",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Long Rebels",
@@ -7791,7 +7791,7 @@
         "team_name": "Salpointe Catholic Lancers",
         "city": "Tucson",
         "state": "AZ",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "San Carlos Braves",
@@ -7833,7 +7833,7 @@
         "team_name": "San Tan Foothills Sabercats",
         "city": "Queen Creek",
         "state": "AZ",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Santa Cruz Valley Dust Devils",
@@ -8205,7 +8205,7 @@
         "team_name": "Valley Vista Monsoon",
         "city": "Surprise",
         "state": "AZ",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Verde Valley Coyotes",
@@ -8283,7 +8283,7 @@
         "team_name": "Westview Knights",
         "city": "Avondale",
         "state": "AZ",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Westwood Warriors",
@@ -8667,7 +8667,7 @@
         "team_name": "Aptos Mariners",
         "city": "Aptos",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Aquinas Falcons",
@@ -9015,7 +9015,7 @@
         "team_name": "Belmont Sentinels",
         "city": "Los Angeles",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Ben Holt College Prep Academy Bobcats",
@@ -9201,7 +9201,7 @@
         "team_name": "Bonsall Legionnaires",
         "city": "Bonsall",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Boron Bobcats",
@@ -9213,7 +9213,7 @@
         "team_name": "Borrego Springs Rams",
         "city": "Borrego Springs",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Bosco Tech Tigers",
@@ -10137,7 +10137,7 @@
         "team_name": "Coliseum College Prep Academy Lions",
         "city": "Oakland",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "College Park Falcons",
@@ -11013,7 +11013,7 @@
         "team_name": "Enterprise Hornets",
         "city": "Redding",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Entrepreneur Bulls",
@@ -11163,7 +11163,7 @@
         "team_name": "Faith Christian Lions",
         "city": "Yuba City",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Fall River Bulldogs",
@@ -11931,7 +11931,7 @@
         "team_name": "High Tech Mesa Thunder",
         "city": "San Diego",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "High Tech Nc Raptor",
@@ -12291,7 +12291,7 @@
         "team_name": "Joshua Springs Christian Lightning",
         "city": "Yucca Valley",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Jserra Catholic Lions",
@@ -12969,7 +12969,7 @@
         "team_name": "Live Oak Lions",
         "city": "Live Oak",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Livermore Cowboys",
@@ -13029,7 +13029,7 @@
         "team_name": "Lompoc Braves",
         "city": "Lompoc",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Lone Pine Golden Eagles",
@@ -13857,7 +13857,7 @@
         "team_name": "Mountain View Academy Mustangs",
         "city": "Mountain View",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mountain View Spartans",
@@ -14097,7 +14097,7 @@
         "team_name": "North Tahoe Lakers",
         "city": "Tahoe City",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "North Valley Baptist Bulldogs",
@@ -14967,7 +14967,7 @@
         "team_name": "Quincy Trojans",
         "city": "Quincy",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Ramona Bulldogs",
@@ -15117,7 +15117,7 @@
         "team_name": "Richmond Oilers",
         "city": "Richmond",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Ridgeview Wolf Pack",
@@ -15513,7 +15513,7 @@
         "team_name": "San Fernando Tigers",
         "city": "San Fernando",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "San Fernando Valley Academy Huskies",
@@ -16575,7 +16575,7 @@
         "team_name": "Tarbut V Torah Lions",
         "city": "Irvine",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Teach Tech Charter Rams",
@@ -16845,7 +16845,7 @@
         "team_name": "Tulare Western Mustangs",
         "city": "Tulare",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Tulelake Honkers",
@@ -17103,7 +17103,7 @@
         "team_name": "Van Nuys Wolves",
         "city": "Van Nuys",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Vanden Vikings",
@@ -17733,7 +17733,7 @@
         "team_name": "Ygnacio Valley Wolves",
         "city": "Concord",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Yorba Linda Mustangs",
@@ -18261,7 +18261,7 @@
         "team_name": "De Beque Dragons",
         "city": "De Beque",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Deer Trail Eagles",
@@ -18603,7 +18603,7 @@
         "team_name": "Fowler Grizzlies",
         "city": "Fowler",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Frederick Golden Eagles",
@@ -18819,7 +18819,7 @@
         "team_name": "Idalia Wolves",
         "city": "Idalia",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Ignacio Bobcats",
@@ -19077,7 +19077,7 @@
         "team_name": "Merit Academy",
         "city": "Woodland Park",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mesa Ridge Grizzlies",
@@ -19239,7 +19239,7 @@
         "team_name": "Otis Bulldogs",
         "city": "Otis",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Our Lady Help Of Christians Academy Knights",
@@ -19305,7 +19305,7 @@
         "team_name": "Peyton Panthers",
         "city": "Peyton",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Pikes Peak Christian Eagles",
@@ -19437,7 +19437,7 @@
         "team_name": "Rangely Panthers",
         "city": "Rangely",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Rangeview Raiders",
@@ -19635,7 +19635,7 @@
         "team_name": "Soroco Rams",
         "city": "Oak Creek",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "South Baca Campo Vilas Pritchett Patriots",
@@ -19905,7 +19905,7 @@
         "team_name": "Washington County Stampede",
         "city": "Anton",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Weld Central Rebels",
@@ -19923,7 +19923,7 @@
         "team_name": "Wellington Eagles",
         "city": "Wellington",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "West Grand Mustangs",
@@ -22389,7 +22389,7 @@
         "team_name": "Beaches Chapel Lions",
         "city": "Jacksonville",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Beachside Barracudas",
@@ -22743,7 +22743,7 @@
         "team_name": "Cambridge Christian Lancers",
         "city": "Tampa",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Candlelight Christian Academy Flames",
@@ -23115,7 +23115,7 @@
         "team_name": "Coral Springs Charter Panthers",
         "city": "Coral Springs",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Coral Springs Colts",
@@ -23475,7 +23475,7 @@
         "team_name": "East Lee County Jaguars",
         "city": "Lehigh Acres",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "East Ridge Knights",
@@ -23505,7 +23505,7 @@
         "team_name": "Eau Gallie Commodores",
         "city": "Melbourne",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Ed White Commanders",
@@ -23583,7 +23583,7 @@
         "team_name": "Estero Wildcats",
         "city": "Estero",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Eustis Panthers",
@@ -24135,7 +24135,7 @@
         "team_name": "Gulf Coast Heat N A",
         "city": "Sarasota",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Gulf Coast Sharks",
@@ -25611,7 +25611,7 @@
         "team_name": "Nova Titans",
         "city": "Davie",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Nsu University Sharks",
@@ -25851,7 +25851,7 @@
         "team_name": "Palmetto Panthers",
         "city": "Miami",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Palmetto Ridge Bears",
@@ -27795,7 +27795,7 @@
         "team_name": "Banks County Leopards",
         "city": "Homer",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Banneker Trojans",
@@ -28593,7 +28593,7 @@
         "team_name": "Dougherty Trojans",
         "city": "Albany",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Douglas County Tigers",
@@ -28629,7 +28629,7 @@
         "team_name": "Dublin Fighting Irish",
         "city": "Dublin",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Duluth Wildcats",
@@ -29385,7 +29385,7 @@
         "team_name": "Jefferson County Warriors",
         "city": "Louisville",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Jefferson Dragons",
@@ -29607,7 +29607,7 @@
         "team_name": "Laney Wildcats",
         "city": "Augusta",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Langston Hughes Panthers",
@@ -30219,7 +30219,7 @@
         "team_name": "Ola Mustangs",
         "city": "Mcdonough",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Old Suwanee Christian Conquerors",
@@ -30309,7 +30309,7 @@
         "team_name": "Peoples Baptist Academy Knights",
         "city": "Mcdonough",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Pepperell Dragons",
@@ -30495,7 +30495,7 @@
         "team_name": "River Ridge Knights",
         "city": "Woodstock",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Riverdale Raiders",
@@ -30687,7 +30687,7 @@
         "team_name": "South Atlanta Hornets",
         "city": "Atlanta",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "South Cobb Eagles",
@@ -30915,7 +30915,7 @@
         "team_name": "Swainsboro Tigers",
         "city": "Swainsboro",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Taliaferro County Jaguars",
@@ -31077,7 +31077,7 @@
         "team_name": "Toombs County Bulldogs",
         "city": "Lyons",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Towers Titans",
@@ -34521,7 +34521,7 @@
         "team_name": "Glenns Ferry Pilots",
         "city": "Glenns Ferry",
         "state": "ID",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Gooding Senators",
@@ -35085,7 +35085,7 @@
         "team_name": "The Ambrose School Archers",
         "city": "Meridian",
         "state": "ID",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Thunder Ridge Titans",
@@ -36213,7 +36213,7 @@
         "team_name": "Crete Monee Warriors",
         "city": "Crete",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Cristo Rey Jesuit Cristeros",
@@ -36303,7 +36303,7 @@
         "team_name": "Decatur Christian Warriors",
         "city": "Forsyth",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Decatur Eisenhower Panthers",
@@ -36315,7 +36315,7 @@
         "team_name": "Deer Creek Mackinaw Chiefs",
         "city": "Mackinaw",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Deerfield Warriors",
@@ -36453,7 +36453,7 @@
         "team_name": "Dwight Trojans",
         "city": "Dwight",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Dyett Eagles",
@@ -36465,7 +36465,7 @@
         "team_name": "Earlville Red Raiders",
         "city": "Earlville",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "East Alton Wood River Oilers",
@@ -37113,7 +37113,7 @@
         "team_name": "Henry Senachwine Mallards",
         "city": "Henry",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Heritage Hawks",
@@ -37341,7 +37341,7 @@
         "team_name": "Illinois Lutheran Chargers",
         "city": "Crete",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Illinois Math And Science Titans",
@@ -37935,7 +37935,7 @@
         "team_name": "Marion Wildcats",
         "city": "Marion",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Marissa Coulterville Meteors",
@@ -38361,7 +38361,7 @@
         "team_name": "Normal University Pioneers",
         "city": "Normal",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Normal West Wildcats",
@@ -40317,7 +40317,7 @@
         "team_name": "Bloomington North Cougars",
         "city": "Bloomington",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Bloomington South Panthers",
@@ -40527,7 +40527,7 @@
         "team_name": "Churubusco Eagles",
         "city": "Churubusco",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "City Baptist School Overcomers",
@@ -40905,7 +40905,7 @@
         "team_name": "Evansville Memorial Tigers",
         "city": "Evansville",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Evansville North Huskies",
@@ -41967,7 +41967,7 @@
         "team_name": "Noblesville Millers",
         "city": "Noblesville",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "North Central Panthers",
@@ -41979,7 +41979,7 @@
         "team_name": "North Central Thunderbirds",
         "city": "Farmersburg",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "North Daviess Cougars",
@@ -42471,7 +42471,7 @@
         "team_name": "Shoals Jug Rox",
         "city": "Shoals",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Silver Creek Dragons",
@@ -42543,7 +42543,7 @@
         "team_name": "South Decatur Cougars",
         "city": "Greensburg",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "South Knox Spartans",
@@ -42609,7 +42609,7 @@
         "team_name": "Southwestern Rebels",
         "city": "Hanover",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Southwestern Spartans",
@@ -43797,7 +43797,7 @@
         "team_name": "Golden Plains Bulldogs",
         "city": "Rexford",
         "state": "KS",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Goodland Cowboys",
@@ -43827,7 +43827,7 @@
         "team_name": "Hanover Wildcats",
         "city": "Hanover",
         "state": "KS",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Harmon Hawks",
@@ -44109,7 +44109,7 @@
         "team_name": "Lakeside Dragons",
         "city": "Downs",
         "state": "KS",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Lakin Broncs",
@@ -45975,7 +45975,7 @@
         "team_name": "Floyd Central Jaguars",
         "city": "Eastern",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Fort Campbell Falcons",
@@ -46263,7 +46263,7 @@
         "team_name": "Jenkins Cavaliers",
         "city": "Jenkins",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "John Hardin Bulldogs",
@@ -46425,7 +46425,7 @@
         "team_name": "Louisville Collegiate Amazons And Titans",
         "city": "Louisville",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Louisville Homeschool Tigers",
@@ -46935,7 +46935,7 @@
         "team_name": "Shawnee Golden Eagles",
         "city": "Louisville",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Shelby County Rockets",
@@ -48597,7 +48597,7 @@
         "team_name": "Lasalle Tigers",
         "city": "Olla",
         "state": "LA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Leesville Wampus Cats",
@@ -55317,7 +55317,7 @@
         "team_name": "Algoma Christian Knights",
         "city": "Kent City",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Algonac Muskrats",
@@ -55413,7 +55413,7 @@
         "team_name": "Armada Tigers",
         "city": "Armada",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Arts And Tech",
@@ -55677,7 +55677,7 @@
         "team_name": "Black River River Rats",
         "city": "Holland",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Blissfield Royals",
@@ -55743,13 +55743,13 @@
         "team_name": "Brethren Bobcats",
         "city": "Brethren",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Bridgeport Baptist Academy Broncos",
         "city": "Bridgeport",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Bridgeport Bearcats",
@@ -55785,7 +55785,7 @@
         "team_name": "Bronson Vikings",
         "city": "Bronson",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Brother Rice Warriors",
@@ -56943,7 +56943,7 @@
         "team_name": "Garden City Cougars",
         "city": "Garden City",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Gaylord Blue Devils",
@@ -57105,7 +57105,7 @@
         "team_name": "Grosse Pointe North Norsemen",
         "city": "Grosse Pointe",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Grosse Pointe South Blue Devils",
@@ -57189,7 +57189,7 @@
         "team_name": "Harbor Springs Rams",
         "city": "Harbor Springs",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Harper Creek Beavers",
@@ -58083,7 +58083,7 @@
         "team_name": "Mason County Eastern Cardinals",
         "city": "Custer",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mattawan Wildcats",
@@ -58239,7 +58239,7 @@
         "team_name": "Mio Au Sable Thunderbolts",
         "city": "Mio",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mona Shores Sailors",
@@ -58479,7 +58479,7 @@
         "team_name": "North Muskegon Norsemen",
         "city": "North Muskegon",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "North Oakland",
@@ -58515,7 +58515,7 @@
         "team_name": "Northwest Mounties",
         "city": "Jackson",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Northwestern",
@@ -58671,7 +58671,7 @@
         "team_name": "Oscoda Owls",
         "city": "Oscoda",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Otsego Bulldogs",
@@ -58701,7 +58701,7 @@
         "team_name": "Ovid Elsie Marauders",
         "city": "Elsie",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Owendale Gagetown Bulldogs",
@@ -59163,7 +59163,7 @@
         "team_name": "Saugatuck Trailblazers",
         "city": "Saugatuck",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Sault Area Blue Devils",
@@ -59469,7 +59469,7 @@
         "team_name": "Suttons Bay Norsemen",
         "city": "Suttons Bay",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Swan Valley Vikings",
@@ -59943,7 +59943,7 @@
         "team_name": "Will Carleton Academy Cougars",
         "city": "Hillsdale",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Williamston Hornets",
@@ -64185,7 +64185,7 @@
         "team_name": "Hurley Tigers",
         "city": "Hurley",
         "state": "MO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Iberia Rangers",
@@ -70095,7 +70095,7 @@
         "team_name": "Bunker Hill Bears",
         "city": "Claremont",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Bunn Wildcats",
@@ -70929,7 +70929,7 @@
         "team_name": "Eastern Guilford Wildcats",
         "city": "Gibsonville",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Eastern North Carolina School For The Deaf Fighting Hornet",
@@ -71763,7 +71763,7 @@
         "team_name": "Jones Senior Trojans",
         "city": "Trenton",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Jordan Falcons",
@@ -72237,7 +72237,7 @@
         "team_name": "Myers Park Mustangs",
         "city": "Charlotte",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "NC GBB Academy National",
@@ -72531,7 +72531,7 @@
         "team_name": "Northeast Academy Eagles",
         "city": "Lasker",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Northeast Academy For Aerospace And Advanced Tech Griffins",
@@ -74109,7 +74109,7 @@
         "team_name": "Wayne Country Day Chargers",
         "city": "Goldsboro",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wayne Preparatory Academy",
@@ -74133,7 +74133,7 @@
         "team_name": "Weldon Stem Chargers",
         "city": "Weldon",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wesleyan Christian Academy Trojans",
@@ -80733,7 +80733,7 @@
         "team_name": "Kirtland Central Broncos",
         "city": "Kirtland",
         "state": "NM",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "La Cueva Bears",
@@ -80913,7 +80913,7 @@
         "team_name": "Navajo Pine Warriors",
         "city": "Navajo",
         "state": "NM",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Navajo Prep Fighting Eagles",
@@ -81495,7 +81495,7 @@
         "team_name": "Desert Pines Jaguars",
         "city": "Las Vegas",
         "state": "NV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Doral Academy Red Rock Dragons",
@@ -81777,7 +81777,7 @@
         "team_name": "Pyramid Lake Lakers",
         "city": "Nixon",
         "state": "NV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Rancho Rams",
@@ -81951,7 +81951,7 @@
         "team_name": "Virginia City Muckers",
         "city": "Virginia City",
         "state": "NV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wells Leopards",
@@ -88635,7 +88635,7 @@
         "team_name": "Anderson Raptors",
         "city": "Cincinnati",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Andrews Osborne Academy Phoenix",
@@ -88971,7 +88971,7 @@
         "team_name": "Bishop Rosecrans Bishops",
         "city": "Zanesville",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Bishop Watterson Eagles",
@@ -89295,7 +89295,7 @@
         "team_name": "Centennial Stars",
         "city": "Columbus",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Centerburg Trojans",
@@ -89463,7 +89463,7 @@
         "team_name": "Clay Panthers",
         "city": "Portsmouth",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Claymont Mustangs",
@@ -89745,7 +89745,7 @@
         "team_name": "David Anderson Blue Devils",
         "city": "Lisbon",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Dawson Bryant Hornets",
@@ -89853,7 +89853,7 @@
         "team_name": "East Clinton Astros",
         "city": "Sabina",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "East Dayton Christian",
@@ -90531,7 +90531,7 @@
         "team_name": "Harding Skippers",
         "city": "Fairport Harbor",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Harrison Central Huskies",
@@ -90681,7 +90681,7 @@
         "team_name": "Hillsboro Christian Academy Crusaders",
         "city": "Hillsboro",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Hillsboro Indians",
@@ -91113,7 +91113,7 @@
         "team_name": "Lebanon Warriors",
         "city": "Lebanon",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Leetonia Bears",
@@ -91281,7 +91281,7 @@
         "team_name": "Louisville Leopards",
         "city": "Louisville",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Loveland Tigers",
@@ -92193,7 +92193,7 @@
         "team_name": "Olentangy Berlin Bears",
         "city": "Delaware",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Olentangy Braves",
@@ -92949,7 +92949,7 @@
         "team_name": "St Edward Eagles",
         "city": "Lakewood",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "St Francis De Sales Knights",
@@ -93015,7 +93015,7 @@
         "team_name": "St Mary Central Catholic Panthers",
         "city": "Sandusky",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "St Paul Flyers",
@@ -93231,7 +93231,7 @@
         "team_name": "Tree Of Life Christian Trojans",
         "city": "Columbus",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Tri County North Panthers",
@@ -93549,7 +93549,7 @@
         "team_name": "Waverly Tigers",
         "city": "Waverly",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wayne Trace Raiders",
@@ -94311,7 +94311,7 @@
         "team_name": "Calvin Bulldogs",
         "city": "Calvin",
         "state": "OK",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Cameron Yellow Jackets",
@@ -95265,7 +95265,7 @@
         "team_name": "Hugo Buffaloes",
         "city": "Hugo",
         "state": "OK",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Hulbert Riders",
@@ -96327,7 +96327,7 @@
         "team_name": "Sentinel",
         "city": "Sentinel",
         "state": "OK",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Sequoyah Eagles",
@@ -96633,7 +96633,7 @@
         "team_name": "Tupelo Tigers",
         "city": "Tupelo",
         "state": "OK",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Turner Falcons",
@@ -96915,7 +96915,7 @@
         "team_name": "Wilson Eagles",
         "city": "Wilson",
         "state": "OK",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wilson Henryetta Tigers",
@@ -97041,7 +97041,7 @@
         "team_name": "Bandon Tigers",
         "city": "Bandon",
         "state": "OR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Banks Braves",
@@ -97269,13 +97269,13 @@
         "team_name": "Country Christian Cougars",
         "city": "Molalla",
         "state": "OR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Cove Leopards",
         "city": "Cove",
         "state": "OR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Crane Mustangs",
@@ -97473,7 +97473,7 @@
         "team_name": "Four Rivers Falcons",
         "city": "Ontario",
         "state": "OR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Franklin Lightning",
@@ -97809,7 +97809,7 @@
         "team_name": "Mannahouse Christian Academy",
         "city": "Portland",
         "state": "OR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mapleton Sailors",
@@ -98487,7 +98487,7 @@
         "team_name": "The Dalles Riverhawks",
         "city": "The Dalles",
         "state": "OR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Thurston Colts",
@@ -108303,7 +108303,7 @@
         "team_name": "Kipp Nashville Collegiate Warriors",
         "city": "Nashville",
         "state": "TN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Kirby Cougars",
@@ -108543,7 +108543,7 @@
         "team_name": "Maryville Red Rebels",
         "city": "Maryville",
         "state": "TN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mccallie Blue Tornado",
@@ -111603,7 +111603,7 @@
         "team_name": "Clear Brook Wolverines",
         "city": "Friendswood",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Clear Creek Wildcats",
@@ -112311,7 +112311,7 @@
         "team_name": "Davenport Wolves",
         "city": "San Antonio",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Davinci Academy Lions",
@@ -112467,7 +112467,7 @@
         "team_name": "Dilley Wolves",
         "city": "Dilley",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Dime Box Longhorns",
@@ -113241,7 +113241,7 @@
         "team_name": "Founders Classical Academy Archers",
         "city": "Leander",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Founders Classical Academy Eagles",
@@ -119673,7 +119673,7 @@
         "team_name": "Sterling Rangers",
         "city": "Baytown",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Stevens Falcons",
@@ -122193,7 +122193,7 @@
         "team_name": "Tooele Buffaloes",
         "city": "Tooele",
         "state": "UT",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Uintah River",
@@ -122511,7 +122511,7 @@
         "team_name": "Bayside Marlins",
         "city": "Virginia Beach",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Benedictine Cadets",
@@ -122655,7 +122655,7 @@
         "team_name": "Bruton Panthers",
         "city": "Williamsburg",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Buckingham Knights",
@@ -122745,7 +122745,7 @@
         "team_name": "Centreville Wildcats",
         "city": "Clifton",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Ch Friend Red Jackets",
@@ -123603,7 +123603,7 @@
         "team_name": "Hickory Hawks",
         "city": "Chesapeake",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Hidden Valley Titans",
@@ -123765,7 +123765,7 @@
         "team_name": "John Champe Knights",
         "city": "Aldie",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "John Marshall Justices",
@@ -124629,7 +124629,7 @@
         "team_name": "Riverbend Bears",
         "city": "Fredericksburg",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Riverheads Gladiators",
@@ -124725,7 +124725,7 @@
         "team_name": "Salem Spartans",
         "city": "Salem",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Salem Sundevils",
@@ -124875,7 +124875,7 @@
         "team_name": "Stafford Indians",
         "city": "Falmouth",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Stanleytown Baptist Academy",
@@ -126111,7 +126111,7 @@
         "team_name": "Cheney Blackhawks",
         "city": "Cheney",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Chesterton Academy Of Notre Dame Knights",
@@ -126135,7 +126135,7 @@
         "team_name": "Chief Kitsap Academy Bears",
         "city": "Poulsbo",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Chief Leschi Warriors",
@@ -126261,7 +126261,7 @@
         "team_name": "Coupeville Wolves",
         "city": "Coupeville",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Crescent Loggers",
@@ -126819,7 +126819,7 @@
         "team_name": "Klahowya Eagles",
         "city": "Silverdale",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Klickitat Glenwood",
@@ -127113,7 +127113,7 @@
         "team_name": "Mount Si Wildcats",
         "city": "Snoqualmie",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mount Tahoma Thunderbirds",
@@ -127785,7 +127785,7 @@
         "team_name": "Squalicum Storm",
         "city": "Bellingham",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "St Georges Dragons",
@@ -128355,7 +128355,7 @@
         "team_name": "Auburndale Eagles",
         "city": "Auburndale",
         "state": "WI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Audubon",
@@ -128679,7 +128679,7 @@
         "team_name": "Chequamegon Eagles",
         "city": "Park Falls",
         "state": "WI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Chesterton Academy",
@@ -131145,7 +131145,7 @@
         "team_name": "Wausau East Lumberjacks",
         "city": "Wausau",
         "state": "WI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wausau West Warriors",
@@ -131451,7 +131451,7 @@
         "team_name": "Buckhannon Upshur Bucaneers",
         "city": "Buckhannon",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Buffalo Bison",
@@ -131469,7 +131469,7 @@
         "team_name": "Calhoun Red Devils",
         "city": "Mt Zion",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Calvary Baptist Academy Patriots",
@@ -131535,7 +131535,7 @@
         "team_name": "Doddridge County Bulldogs",
         "city": "West Union",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "East Fairmont Bees",
@@ -131559,7 +131559,7 @@
         "team_name": "Elkins Tigers",
         "city": "Elkins",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Expression Prep Academy Lions",
@@ -131985,7 +131985,7 @@
         "team_name": "Point Pleasant Big Blacks",
         "city": "Point Pleasant",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Preston Knights",
@@ -132009,7 +132009,7 @@
         "team_name": "Richwood Lumberjacks",
         "city": "Richwood",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Ripley Christian Academy Rhinos",
@@ -132045,7 +132045,7 @@
         "team_name": "Roane County Raiders",
         "city": "Spencer",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Robert C Byrd Eagles",
@@ -132111,7 +132111,7 @@
         "team_name": "St Albans Red Dragons",
         "city": "St Albans",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "St Joseph Central Irish",
@@ -132159,7 +132159,7 @@
         "team_name": "Tolsia Rebels",
         "city": "Fort Gay",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Tri County Homeschool Crusaders",
@@ -132507,7 +132507,7 @@
         "team_name": "Laramie Plainsmen",
         "city": "Laramie",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Lingle Fort Laramie Doggers",
@@ -132543,7 +132543,7 @@
         "team_name": "Midwest Oilers",
         "city": "Midwest",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Moorcroft Wolves",
@@ -132567,7 +132567,7 @@
         "team_name": "Newcastle Dogies",
         "city": "Newcastle",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Niobrara County Tigers",
@@ -132579,7 +132579,7 @@
         "team_name": "Pine Bluffs Hornets",
         "city": "Pine Bluffs",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Pinedale Wranglers",
@@ -132609,7 +132609,7 @@
         "team_name": "Riverton Wolverines",
         "city": "Riverton",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Rock River Longhorns",
@@ -132645,7 +132645,7 @@
         "team_name": "Shoshoni Wranglers",
         "city": "Shoshoni",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "South Bison",
@@ -132681,7 +132681,7 @@
         "team_name": "Ten Sleep Pioneers",
         "city": "Ten Sleep",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Thunder Basin Bolts",
@@ -132711,7 +132711,7 @@
         "team_name": "Wheatland Bulldogs",
         "city": "Wheatland",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wind River Cougars",
