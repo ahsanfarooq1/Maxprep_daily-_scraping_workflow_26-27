@@ -43,6 +43,7 @@ EXPECTED_MIN_FILES = 58            # 60 once Wyoming has data
 POWER_FIELDS = ("power_rating", "power_rating_pct", "power_games", "power_basis", "power_confidence")
 LEVEL_FIELDS = ("level", "level_source")
 MP_FIELDS = ("mp_rank_state", "mp_rating", "mp_strength")
+MATCHUP_FIELD = "matchups"   # list of games per team (matchups.py); must agree with wins / losses
 WL_DROP_WARN, WL_DROP_FAIL = 0.005, 0.02          # share of teams whose wins+losses went DOWN
 PG_DROP_WARN, PG_DROP_FAIL = 0.005, 0.02          # ... power_games went DOWN
 SCHED_DROP_WARN, SCHED_DROP_FAIL = 0.05, 0.25     # ... total_games_scheduled went DOWN (games do leave schedules)
@@ -75,7 +76,8 @@ def scan(records):
     Only a few fields per team are kept so that all 58 files fit in memory on a small runner."""
     teams, ids, miss, pnull = {}, set(), set(), 0
     dup = False
-    need = LEVEL_FIELDS + POWER_FIELDS + MP_FIELDS
+    need = LEVEL_FIELDS + POWER_FIELDS + MP_FIELDS + (MATCHUP_FIELD,)
+    wl_bad = 0
     for x in records:
         key = (x["team_id"], x["record_type"], x.get("Name"))
         if key in ids:
@@ -85,7 +87,14 @@ def scan(records):
             continue
         miss.update(k for k in need if k not in x)
         pnull += x.get("power_rating") is None
+        m = x.get(MATCHUP_FIELD)
+        if isinstance(m, list):                          # played games in the list must equal wins / losses
+            w = sum(1 for e in m if e.get("result") == "W")
+            l = sum(1 for e in m if e.get("result") == "L")
+            wl_bad += (w != x.get("wins")) or (l != x.get("losses"))
         teams[x["team_id"]] = {k: x.get(k) for k in KEEP}
+    if wl_bad:
+        miss.add(f"matchups disagree with wins/losses on {wl_bad} teams")
     return teams, miss, dup, pnull
 
 

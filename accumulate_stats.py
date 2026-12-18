@@ -158,6 +158,12 @@ def accumulate_state(folder, st, sport, season="2026-2027", use_stats_tab=True):
             lv += f"; team_name aligned to the master list on {_nm} teams"
     except Exception as e:
         lv += f"; NAME ALIGN FAILED ({e})"
+    try:                                                 # every game of the team (opponent, result, score); see matchups.py
+        import matchups
+        _tn, _tg, _gn = matchups.apply_matchups(final, gaps)
+        lv += f"; matchups on {_tg}/{_tn} teams ({_gn} games)"
+    except Exception as e:
+        lv += f"; MATCHUPS STEP FAILED ({e})"
     try:                                                 # MaxPreps' own rank / rating / strength (mp_*); see mp_rankings.py
         import mp_rankings
         _mn, mp = mp_rankings.apply_rankings(final, folder, st, sport, season)
