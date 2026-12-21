@@ -2673,7 +2673,7 @@
         "team_name": "Madison County Tigers",
         "city": "Gurley",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mae Jemison Jaguars",
@@ -2835,7 +2835,7 @@
         "team_name": "Morgan Academy Senators",
         "city": "Selma",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mortimer Jordan Blue Devils",
@@ -3213,7 +3213,7 @@
         "team_name": "Randolph County Tigers",
         "city": "Wedowee",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Randolph School Raiders",
@@ -3777,7 +3777,7 @@
         "team_name": "Vincent Yellow Jackets",
         "city": "Vincent",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Vinemont Eagles",
@@ -7983,7 +7983,7 @@
         "team_name": "Academy Of Our Lady Of Peace Pilots",
         "city": "San Diego",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Acalanes Dons",
@@ -10821,7 +10821,7 @@
         "team_name": "Forest Lake Christian Falcons",
         "city": "Auburn",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Foresthill Wildfires",
@@ -10977,7 +10977,7 @@
         "team_name": "Gahr Gladiators",
         "city": "Cerritos",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Gala Goddesses",
@@ -13725,7 +13725,7 @@
         "team_name": "Ocean View Seahawks",
         "city": "Huntington Beach",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Oceana Sharks",
@@ -37803,7 +37803,7 @@
         "team_name": "Villa Grove Blue Devils",
         "city": "Villa Grove",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Von Steuben Panthers",
@@ -43233,7 +43233,7 @@
         "team_name": "Bishop Brossart Mustangs",
         "city": "Alexandria",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Blazer Tomcats",
@@ -43653,7 +43653,7 @@
         "team_name": "Fairdale Bulldogs",
         "city": "Fairdale",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Fairview Eagles",
@@ -43893,7 +43893,7 @@
         "team_name": "Highlands Bluebirds",
         "city": "Fort Thomas",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Highlands Latin Highlanders",
@@ -44217,7 +44217,7 @@
         "team_name": "Mercer County Titans",
         "city": "Harrodsburg",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mercy Jaguars",
@@ -91179,7 +91179,7 @@
         "team_name": "Nathan Hale Rangers",
         "city": "Tulsa",
         "state": "OK",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Navajo Indians",
@@ -92415,7 +92415,7 @@
         "team_name": "Bend Lava Bears",
         "city": "Bend",
         "state": "OR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Benson Tech Astros",
@@ -93339,7 +93339,7 @@
         "team_name": "North Eugene Highlanders",
         "city": "Eugene",
         "state": "OR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "North Lake Cowboys",
@@ -117147,7 +117147,7 @@
         "team_name": "Fauquier Falcons",
         "city": "Warrenton",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "First Colonial Patriots",
@@ -121095,7 +121095,7 @@
         "team_name": "North Kitsap Vikings",
         "city": "Poulsbo",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "North Mason Bulldogs",
@@ -126057,7 +126057,7 @@
         "team_name": "Buffalo Bison",
         "city": "Buffalo",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Burlington Huskies",
