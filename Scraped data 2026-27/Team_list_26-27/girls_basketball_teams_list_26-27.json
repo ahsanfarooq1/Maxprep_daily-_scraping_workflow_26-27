@@ -5097,7 +5097,7 @@
         "team_name": "Maumelle Charter Falcons",
         "city": "Maumelle",
         "state": "AR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Maumelle Hornets",
@@ -8631,7 +8631,7 @@
         "team_name": "Berean Christian Eagles",
         "city": "Walnut Creek",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Berkeley Yellowjackets",
@@ -12219,7 +12219,7 @@
         "team_name": "Lawndale Cardinals",
         "city": "Lawndale",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Laytonville Warriors",
@@ -13347,7 +13347,7 @@
         "team_name": "Mt Whitney Pioneers",
         "city": "Visalia",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Muir Mustangs",
@@ -16149,7 +16149,7 @@
         "team_name": "Tracy Bulldogs",
         "city": "Tracy",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Tranquillity Tigers",
@@ -16191,7 +16191,7 @@
         "team_name": "Trinity Classical Academy Knights",
         "city": "Valencia",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Trinity Prep Crusaders",
@@ -17397,7 +17397,7 @@
         "team_name": "Centennial Rams",
         "city": "San Luis",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Center Vikings",
@@ -24183,7 +24183,7 @@
         "team_name": "Nature Coast Tech Sharks",
         "city": "Brooksville",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Navarre Raiders",
@@ -25071,7 +25071,7 @@
         "team_name": "Seminole Seminoles",
         "city": "Sanford",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Seminole Seminoles",
@@ -44049,7 +44049,7 @@
         "team_name": "Lewis County Lions",
         "city": "Vanceburg",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Lexington Catholic Knights",
@@ -47307,7 +47307,7 @@
         "team_name": "Westlake Rams",
         "city": "Westlake",
         "state": "LA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Westminster Christian Academy Crusaders",
@@ -53319,7 +53319,7 @@
         "team_name": "Charlevoix Rayders",
         "city": "Charlevoix",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Charlotte Orioles",
@@ -53439,7 +53439,7 @@
         "team_name": "Clio Mustangs",
         "city": "Clio",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Cody Comets",
@@ -53589,7 +53589,7 @@
         "team_name": "Croswell Lexington Pioneers",
         "city": "Croswell",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Dakota Cougars",
@@ -70527,7 +70527,7 @@
         "team_name": "Winston Salem Christian National Lions",
         "city": "Winston Salem",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Winston Salem Preparatory Academy Phoenix",
@@ -86325,7 +86325,7 @@
         "team_name": "Jefferson Area Falcons",
         "city": "Jefferson",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Jefferson County Christian Royals",
@@ -91911,7 +91911,7 @@
         "team_name": "Talihina Golden Tigers",
         "city": "Talihina",
         "state": "OK",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Taloga Panthers",
@@ -102423,7 +102423,7 @@
         "team_name": "Coffee County Central Red Raiders",
         "city": "Manchester",
         "state": "TN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Collegedale Academy Eagles",
@@ -102585,7 +102585,7 @@
         "team_name": "Davidson Academy Bears",
         "city": "Nashville",
         "state": "TN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Dayspring Academy Shires",
@@ -104637,7 +104637,7 @@
         "team_name": "White House Blue Devils",
         "city": "White House",
         "state": "TN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "White House Heritage Patriots",
@@ -104955,7 +104955,7 @@
         "team_name": "Americas Trail Blazers",
         "city": "El Paso",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Amherst Bulldogs",
@@ -115161,7 +115161,7 @@
         "team_name": "Westwood Panthers",
         "city": "Palestine",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wharton Tigers",
@@ -117993,7 +117993,7 @@
         "team_name": "Manor Presidents",
         "city": "Portsmouth",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Marion Goat",
@@ -118695,7 +118695,7 @@
         "team_name": "South Lakes Seahawks",
         "city": "Reston",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Southampton Academy Raiders",
@@ -118929,7 +118929,7 @@
         "team_name": "The St. James Performance Academy",
         "city": "Springfield",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "The St. James Performance Academy Grey",
@@ -121527,7 +121527,7 @@
         "team_name": "Selah Vikings",
         "city": "Selah",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Selkirk Rangers",
@@ -125217,7 +125217,7 @@
         "team_name": "Capital Cougars",
         "city": "Charleston",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Chapmanville Regional Tigers",
@@ -126141,7 +126141,7 @@
         "team_name": "Fort Washakie Eagles",
         "city": "Fort Washakie",
         "state": "WY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Glenrock Herders",

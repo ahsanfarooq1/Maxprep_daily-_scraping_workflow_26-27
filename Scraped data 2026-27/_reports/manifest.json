@@ -1,545 +1,545 @@
 {
- "generated_at": "2026-12-21 09:31:15 UTC",
+ "generated_at": "2026-12-22 10:19:35 UTC",
  "files": [
   {
    "file": "Alabama/Final_al_accumulated_boys_26_27.json",
-   "sha256": "d193ac2038b58cd0ae2e5634395db1b28e9a7d09f93d6f421b16ad57b6e7e730",
-   "bytes": 8966708,
+   "sha256": "901780cb06377476d840f2a9d32b376bd57a5ea996e991f29970d49360132dfa",
+   "bytes": 9011294,
    "team_records": 503,
-   "player_records": 2400,
-   "teams_with_games": 226,
-   "total_gp": 2177
+   "player_records": 2423,
+   "teams_with_games": 229,
+   "total_gp": 2324
   },
   {
    "file": "Alabama/Final_al_accumulated_girls_26_27.json",
-   "sha256": "37a9e9b7a79450eb72b22189d35ee13cd5121a19e4db821a51841364f85fa059",
-   "bytes": 8127222,
+   "sha256": "1f7bca2c5871dba9921dbe5e9646b8ee2aaff1933d2e4290352f2331589f57f9",
+   "bytes": 8151564,
    "team_records": 497,
-   "player_records": 2004,
+   "player_records": 2014,
    "teams_with_games": 197,
-   "total_gp": 1975
+   "total_gp": 2061
   },
   {
    "file": "Arizona/Final_az_accumulated_boys_26_27.json",
-   "sha256": "3d24b59b647db43b7f0aa14de55436a3a856a8dc3cd7d55095e304d2d23c4cbe",
-   "bytes": 7081182,
+   "sha256": "97f5615f376d2006b975c390a9a8deeb8aacb5292f5d7f1dd99e76df1dc2fcf7",
+   "bytes": 7121631,
    "team_records": 393,
-   "player_records": 2403,
-   "teams_with_games": 207,
-   "total_gp": 1686
+   "player_records": 2417,
+   "teams_with_games": 208,
+   "total_gp": 1739
   },
   {
    "file": "Arizona/Final_az_accumulated_girls_26_27.json",
-   "sha256": "56a66d66251111108a33ea93755caa31f133d9c1a0c0aaf0893cebabc52f0705",
-   "bytes": 6457371,
+   "sha256": "e40ebb620a369dd8c614fa4b64f88acf56fd7b38e0734936f37546c847d3b2ed",
+   "bytes": 6491077,
    "team_records": 344,
-   "player_records": 2237,
+   "player_records": 2241,
    "teams_with_games": 204,
-   "total_gp": 1566
+   "total_gp": 1614
   },
   {
    "file": "Arkansas/Final_ar_accumulated_boys_26_27.json",
-   "sha256": "ba66f83aa03da7da851f308e4d80f091bd27f2e4e4f132aa0c16e6fe37488db6",
-   "bytes": 4224962,
+   "sha256": "a8ff7424b4a8e33798eb5e56d05aaa0bf7b0da840ce7aa25f41bd459b80ffcd3",
+   "bytes": 4258751,
    "team_records": 336,
-   "player_records": 475,
-   "teams_with_games": 46,
-   "total_gp": 381
+   "player_records": 496,
+   "teams_with_games": 47,
+   "total_gp": 398
   },
   {
    "file": "Arkansas/Final_ar_accumulated_girls_26_27.json",
-   "sha256": "a019343992f83e9848d9a0603bad879e5d44ea502cb497d361ecfc5c8cc2afad",
-   "bytes": 4000479,
+   "sha256": "78bbae5b43d1d64a018937490d6e70643087e2d173598a2e028517d85f873e86",
+   "bytes": 4019199,
    "team_records": 318,
-   "player_records": 485,
-   "teams_with_games": 46,
-   "total_gp": 438
+   "player_records": 493,
+   "teams_with_games": 47,
+   "total_gp": 452
   },
   {
    "file": "California/Final_ca_accumulated_boys_26_27.json",
-   "sha256": "29d4d0967f026bdb851ddd750e12567715eb5f6f4acdbb7b9bbaa5ea18cde1b7",
-   "bytes": 28074174,
+   "sha256": "6f5f6404572bb53d50b63436a95b7ce161ea999a1be69b178ea25fd8e2d2e0d1",
+   "bytes": 28192105,
    "team_records": 1565,
-   "player_records": 8243,
-   "teams_with_games": 741,
-   "total_gp": 6103
+   "player_records": 8274,
+   "teams_with_games": 742,
+   "total_gp": 6267
   },
   {
    "file": "California/Final_ca_accumulated_girls_26_27.json",
-   "sha256": "90178d6066629766866a901a5f33d4d9a2766db257310d540cf6bbec24b53518",
-   "bytes": 25403551,
+   "sha256": "3d7a6f8cba6d2a7037098d8e6414dab71e9db7af988e540c74209e2db967008d",
+   "bytes": 25569465,
    "team_records": 1519,
-   "player_records": 7218,
-   "teams_with_games": 715,
-   "total_gp": 5764
+   "player_records": 7276,
+   "teams_with_games": 720,
+   "total_gp": 5995
   },
   {
    "file": "Colorado/Final_co_accumulated_boys_26_27.json",
-   "sha256": "200e68d484a53f6c9aac0dbf4778d01aa9d7e028364a6c14f323a77c0681be11",
-   "bytes": 8927402,
+   "sha256": "38e2821e0b75d2c9219b9ea175fac3b139af9dc966c7b36539cab87cfbb8db15",
+   "bytes": 8955487,
    "team_records": 369,
-   "player_records": 3593,
+   "player_records": 3595,
    "teams_with_games": 320,
-   "total_gp": 1787
+   "total_gp": 1801
   },
   {
    "file": "Colorado/Final_co_accumulated_girls_26_27.json",
-   "sha256": "e674db6b0258b7e0806ce322aabdcef8ade4bc22ee1392b62ab909f9fd9e5085",
-   "bytes": 8125498,
+   "sha256": "80aa82473a16dc2fcd7c899e130ad2b6dc7a6e6d7337b0b9350629ec9dfe1e67",
+   "bytes": 8162952,
    "team_records": 351,
-   "player_records": 3136,
-   "teams_with_games": 302,
-   "total_gp": 1612
+   "player_records": 3146,
+   "teams_with_games": 303,
+   "total_gp": 1634
   },
   {
    "file": "Florida/Final_fl_accumulated_boys_26_27.json",
-   "sha256": "e25d15add90e32bf5bd65c52db260b0880e1541d3c5c21490e4ab9492e6d0822",
-   "bytes": 19658264,
+   "sha256": "61b728b68cbb42cb965a8d29599bd9d4b72d32613d7a88495524cd6a67d4a9cd",
+   "bytes": 19723144,
    "team_records": 954,
-   "player_records": 7386,
-   "teams_with_games": 650,
-   "total_gp": 5350
+   "player_records": 7403,
+   "teams_with_games": 651,
+   "total_gp": 5480
   },
   {
    "file": "Florida/Final_fl_accumulated_girls_26_27.json",
-   "sha256": "3e16f504855f431f2f93231f0341dfd7d8c39fedd5e85fd7501f73091b815a71",
-   "bytes": 14716698,
+   "sha256": "0e5eccd50a8d80d179363f5d0bd5945d518f08abe30752130f7126202fbf33c9",
+   "bytes": 14785607,
    "team_records": 805,
-   "player_records": 5460,
-   "teams_with_games": 518,
-   "total_gp": 3869
+   "player_records": 5487,
+   "teams_with_games": 520,
+   "total_gp": 3995
   },
   {
    "file": "Georgia/Final_ga_accumulated_boys_26_27.json",
-   "sha256": "e677ec95867f9eeab0d009f5ded85490f598e06413e5920a77c54141b0430034",
-   "bytes": 12388047,
+   "sha256": "a311a3a3e21f84001c6337431fb25e54d76f9d4db15afb9a5107180fb4d6e427",
+   "bytes": 12403645,
    "team_records": 649,
-   "player_records": 3946,
-   "teams_with_games": 335,
-   "total_gp": 2582
+   "player_records": 3950,
+   "teams_with_games": 336,
+   "total_gp": 2634
   },
   {
    "file": "Georgia/Final_ga_accumulated_girls_26_27.json",
-   "sha256": "e771bd669966f2347cde21548e6ffd5450c204cafcf3c72c37cd46f6521c14f5",
-   "bytes": 10814716,
+   "sha256": "ec49a9d9fdb956a1bec3b5f1bb5717baa26025847bfb0b538fc745ecaa0e5612",
+   "bytes": 10840603,
    "team_records": 610,
-   "player_records": 3284,
+   "player_records": 3294,
    "teams_with_games": 304,
-   "total_gp": 2348
+   "total_gp": 2389
   },
   {
    "file": "Idaho/Final_id_accumulated_boys_26_27.json",
-   "sha256": "585d3dfa752b6cd154fbaa4de7b669d9380967607c4ac8847436c1bab905e3c6",
-   "bytes": 2751582,
+   "sha256": "2436d4c03719170b82c9512b6c53b47c35d14b6aae5546009feef5e465b5f32f",
+   "bytes": 2776176,
    "team_records": 165,
-   "player_records": 848,
-   "teams_with_games": 84,
-   "total_gp": 406
+   "player_records": 858,
+   "teams_with_games": 86,
+   "total_gp": 414
   },
   {
    "file": "Idaho/Final_id_accumulated_girls_26_27.json",
-   "sha256": "7f460933203b691c450bc8241cdf87d1d4be2fe1e9d33967cb5d68ff97111408",
-   "bytes": 3048592,
+   "sha256": "894a9921e34c846da4de414d5cde466c61682c2f1aa179590becdd7c18d2b8ce",
+   "bytes": 3052518,
    "team_records": 164,
-   "player_records": 1051,
+   "player_records": 1053,
    "teams_with_games": 109,
-   "total_gp": 847
+   "total_gp": 858
   },
   {
    "file": "Illinois/Final_il_accumulated_boys_26_27.json",
-   "sha256": "3d5997e28e611de862ed037bd0359f89a5ffd24589c6ee4b5e6b78e5e24ac865",
-   "bytes": 13486044,
+   "sha256": "f300a7fd5325fabb839e9f72d4dbf8ccd1d7358577801a519c36e5f861e88cb8",
+   "bytes": 13542437,
    "team_records": 824,
-   "player_records": 3365,
-   "teams_with_games": 296,
-   "total_gp": 2248
+   "player_records": 3382,
+   "teams_with_games": 298,
+   "total_gp": 2355
   },
   {
    "file": "Illinois/Final_il_accumulated_girls_26_27.json",
-   "sha256": "257a36cc835e649d473080e25868ddceadd7250c3c898b182b9f379bc0bb746b",
-   "bytes": 13357143,
+   "sha256": "02664f79561ecf3f21e8afe0d80a8c413a2ced59e7dd01c35d4e47b6b52f4c22",
+   "bytes": 13385530,
    "team_records": 800,
-   "player_records": 3619,
+   "player_records": 3613,
    "teams_with_games": 338,
-   "total_gp": 3093
+   "total_gp": 3186
   },
   {
    "file": "Indiana/Final_in_accumulated_boys_26_27.json",
-   "sha256": "ad997d92ff6219516a643336ee294d7d9ed0147e433083902fb8d271b610479a",
-   "bytes": 9949562,
+   "sha256": "465acb5cc31b58005781447f21c40c70804a4742b2094c09a8182d2f3b21c515",
+   "bytes": 9979858,
    "team_records": 492,
-   "player_records": 3601,
+   "player_records": 3603,
    "teams_with_games": 327,
-   "total_gp": 1678
+   "total_gp": 1694
   },
   {
    "file": "Indiana/Final_in_accumulated_girls_26_27.json",
-   "sha256": "3136fa69662c5ffb5b6a451b47aa41593bc2a49780a1ee674ae3d72c5db6b090",
-   "bytes": 10056528,
+   "sha256": "95f443955d58005b4123749d0f12a54a1897b5873371d4b2845d75c906ffc8a8",
+   "bytes": 10077064,
    "team_records": 454,
-   "player_records": 3890,
+   "player_records": 3893,
    "teams_with_games": 342,
-   "total_gp": 3441
+   "total_gp": 3480
   },
   {
    "file": "Kansas/Final_ks_accumulated_boys_26_27.json",
-   "sha256": "909242755badd1c88dd7b8bb19bec590e9cbda41c12f786a284010190e15216c",
-   "bytes": 5119133,
+   "sha256": "b1be1c1c8a264f83e78a913c99713b94b76f27d479c5b8ff120fce8d80c08d43",
+   "bytes": 5128879,
    "team_records": 374,
-   "player_records": 1252,
+   "player_records": 1254,
    "teams_with_games": 112,
-   "total_gp": 558
+   "total_gp": 565
   },
   {
    "file": "Kansas/Final_ks_accumulated_girls_26_27.json",
-   "sha256": "521c39fa0701bf309841886f90a86534feb027ecc52def23d027e08dc834eed9",
-   "bytes": 4796357,
+   "sha256": "54086c90c615a30022a9d8a3ee031f4102192bad82a65096a5365d19e4657807",
+   "bytes": 4796989,
    "team_records": 370,
-   "player_records": 1156,
+   "player_records": 1154,
    "teams_with_games": 109,
-   "total_gp": 534
+   "total_gp": 540
   },
   {
    "file": "Kentucky/Final_ky_accumulated_boys_26_27.json",
-   "sha256": "53b6e90b1720615d5cbcbce0f64a20e6e2df8433e81d8890fe7c25a3a57e699c",
-   "bytes": 4911951,
+   "sha256": "eb13007ac41a20d3ba7a055bb42adfae4cd44a3a5c9826bfaa01e862cdaf16f1",
+   "bytes": 4982748,
    "team_records": 313,
-   "player_records": 803,
-   "teams_with_games": 80,
-   "total_gp": 522
+   "player_records": 822,
+   "teams_with_games": 82,
+   "total_gp": 563
   },
   {
    "file": "Kentucky/Final_ky_accumulated_girls_26_27.json",
-   "sha256": "529d95602a416f34ed81513cb9cb735296820e293080cf6aedd9b7d5517e8fde",
-   "bytes": 4463300,
+   "sha256": "7e4bc772d7c3309fb117cdab7ed5405767039128eb061de07045caac045beaa6",
+   "bytes": 4509076,
    "team_records": 297,
-   "player_records": 653,
-   "teams_with_games": 69,
-   "total_gp": 433
+   "player_records": 668,
+   "teams_with_games": 70,
+   "total_gp": 476
   },
   {
    "file": "Louisiana/Final_la_accumulated_boys_26_27.json",
-   "sha256": "0116aa9ef629c426566ad61eae29a60198c469d9da8ae17025ea3d3c08c92686",
-   "bytes": 5793821,
+   "sha256": "40ef558fb57118188cb50cb835b7b24c24435f17f85aba6f492ec1186704658e",
+   "bytes": 5815500,
    "team_records": 428,
-   "player_records": 836,
+   "player_records": 840,
    "teams_with_games": 73,
-   "total_gp": 596
+   "total_gp": 615
   },
   {
    "file": "Louisiana/Final_la_accumulated_girls_26_27.json",
-   "sha256": "98d921783c1cf4e30082385d6c4178a6b3d26ff8d7128c30b6f7a40e5849c166",
-   "bytes": 5096090,
+   "sha256": "7e77e27d8d40a42b84ae2bb7f292ba3852502c38868e97b83c36aa76020d90c6",
+   "bytes": 5120377,
    "team_records": 403,
-   "player_records": 551,
-   "teams_with_games": 55,
-   "total_gp": 442
+   "player_records": 558,
+   "teams_with_games": 56,
+   "total_gp": 456
   },
   {
    "file": "Michigan/Final_mi_accumulated_boys_26_27.json",
-   "sha256": "e2937861d674b15b95183fadd1ea39d00b6f84044c203da770163d8df520bd22",
-   "bytes": 10611153,
+   "sha256": "2e2357a68f33e860af0af305f2edf82e34793f8362cc492702743d9efbe19d90",
+   "bytes": 10645003,
    "team_records": 792,
-   "player_records": 1757,
-   "teams_with_games": 184,
-   "total_gp": 869
+   "player_records": 1765,
+   "teams_with_games": 185,
+   "total_gp": 898
   },
   {
    "file": "Michigan/Final_mi_accumulated_girls_26_27.json",
-   "sha256": "e2d5c4ee99c62fea2427b05de24c9bc00feb8ceb35315de6b54cdcdd664331ae",
-   "bytes": 8878703,
+   "sha256": "f0f8641e77bb288688f55d0b2b68b17531219cb236ab8d31c34e0e26c327843f",
+   "bytes": 8936715,
    "team_records": 752,
-   "player_records": 1000,
-   "teams_with_games": 114,
-   "total_gp": 341
+   "player_records": 1034,
+   "teams_with_games": 117,
+   "total_gp": 385
   },
   {
    "file": "Mississippi/Final_ms_accumulated_boys_26_27.json",
-   "sha256": "32c97a5ed3d2876ef097f73a4ccfa53c5ddf515f1f79031229fa811baa72bbe0",
-   "bytes": 6421205,
+   "sha256": "0ba39bf8b85b82d3926b8a9d8ffbaa4bc7118d479c9b16cb76d94827d71557d7",
+   "bytes": 6454715,
    "team_records": 357,
-   "player_records": 2033,
-   "teams_with_games": 159,
-   "total_gp": 1712
+   "player_records": 2052,
+   "teams_with_games": 160,
+   "total_gp": 1765
   },
   {
    "file": "Mississippi/Final_ms_accumulated_girls_26_27.json",
-   "sha256": "96720d3246e496e24c41ea3d636d48fd6d8c4187f06cad9423312d9a4ca68493",
-   "bytes": 6191964,
+   "sha256": "70643b0419dbbfb898400e578706c2ca7856328f349e98e8eac08315cb0b9353",
+   "bytes": 6199496,
    "team_records": 346,
-   "player_records": 1929,
+   "player_records": 1933,
    "teams_with_games": 158,
-   "total_gp": 1767
+   "total_gp": 1806
   },
   {
    "file": "Missouri/Final_mo_accumulated_boys_26_27.json",
-   "sha256": "1df6ea23201c0a08ca53fcdcc7b876b9693e91cd181eeb6be2bf81b6295b7b52",
-   "bytes": 7416883,
+   "sha256": "8b6fba559fb618f602215d032e65f3787aeed88cbf1cea729c960c68b2905743",
+   "bytes": 7509287,
    "team_records": 653,
-   "player_records": 969,
-   "teams_with_games": 93,
-   "total_gp": 576
+   "player_records": 992,
+   "teams_with_games": 95,
+   "total_gp": 595
   },
   {
    "file": "Missouri/Final_mo_accumulated_girls_26_27.json",
-   "sha256": "0e505000d2ec2c21bb92638dfbf5f125ce3d9365d5fb0f3fc4977972215fd20c",
-   "bytes": 6987829,
+   "sha256": "325ac419d36a33c7323f5998122120bc2ecba0638a1426f2f496533cb943a2fb",
+   "bytes": 7016430,
    "team_records": 628,
-   "player_records": 906,
+   "player_records": 910,
    "teams_with_games": 94,
-   "total_gp": 542
+   "total_gp": 554
   },
   {
    "file": "Nevada/Final_nv_accumulated_boys_26_27.json",
-   "sha256": "8af3a558174d1d5b1c584808611b5abc94b3b58c678dd9a82b758044b647fe3e",
-   "bytes": 2703285,
+   "sha256": "5c36495394a28d09c60c2b00f8f7be7cbcbfd6c5e5aa4079414535ca94e213ff",
+   "bytes": 2744608,
    "team_records": 123,
-   "player_records": 1030,
-   "teams_with_games": 89,
-   "total_gp": 551
+   "player_records": 1043,
+   "teams_with_games": 90,
+   "total_gp": 597
   },
   {
    "file": "Nevada/Final_nv_accumulated_girls_26_27.json",
-   "sha256": "8882bef21c288d42285a2757c7c5b7ccbcca8d865af25fcba5c18c1faa85f392",
-   "bytes": 2371284,
+   "sha256": "c254517e03d8ecfb4efbdf7553d9df6c6ae8f121aae2cc1013e2b2717824ff44",
+   "bytes": 2383338,
    "team_records": 118,
-   "player_records": 862,
+   "player_records": 863,
    "teams_with_games": 83,
-   "total_gp": 535
+   "total_gp": 553
   },
   {
    "file": "New Mexico/Final_nm_accumulated_boys_26_27.json",
-   "sha256": "ffae28871ba74e0b696331b0ae6fd05e7473caac0a6df28c88ccac8f3eb049c0",
-   "bytes": 2718932,
+   "sha256": "43d24f888b29e4c481d583c27f8be9f43a2f12e87fea5d9ddae17d7b807d93fe",
+   "bytes": 2748474,
    "team_records": 167,
-   "player_records": 769,
-   "teams_with_games": 68,
-   "total_gp": 442
+   "player_records": 787,
+   "teams_with_games": 70,
+   "total_gp": 454
   },
   {
    "file": "New Mexico/Final_nm_accumulated_girls_26_27.json",
-   "sha256": "caa3f5be42ea16e616678f6e153dcf09fd27f0b14c0ed686379be31517f6fa4a",
-   "bytes": 2888657,
+   "sha256": "f3fbb2de478713f07cb993896c879fa8a981e54f8c1d2bd8c7647ec3d1ba9da1",
+   "bytes": 2896124,
    "team_records": 161,
-   "player_records": 892,
+   "player_records": 893,
    "teams_with_games": 87,
-   "total_gp": 566
+   "total_gp": 575
   },
   {
    "file": "North Carolina/Final_nc_accumulated_boys_26_27.json",
-   "sha256": "a099af21043999a68dd7663d479a3d4fc8fdb86b3a466265d572f036c7960ee2",
-   "bytes": 18625838,
+   "sha256": "90a19a57c17e63ebcba72970f0e43b9d66a395caf976a9de167aacf5deb66f0f",
+   "bytes": 18738683,
    "team_records": 802,
-   "player_records": 7171,
-   "teams_with_games": 610,
-   "total_gp": 4907
+   "player_records": 7219,
+   "teams_with_games": 612,
+   "total_gp": 5060
   },
   {
    "file": "North Carolina/Final_nc_accumulated_girls_26_27.json",
-   "sha256": "eb064bccb050cd42fdcf8e6d1d2987fcfedc80a481fa191cc68af4c64690c3d4",
-   "bytes": 15812104,
-   "team_records": 715,
-   "player_records": 6010,
-   "teams_with_games": 547,
-   "total_gp": 4166
+   "sha256": "c58976b95528a42acc01f2111be54525d61b5c522f2e59e3511446a013d385c9",
+   "bytes": 15871037,
+   "team_records": 716,
+   "player_records": 6029,
+   "teams_with_games": 548,
+   "total_gp": 4266
   },
   {
    "file": "Ohio/Final_oh_accumulated_boys_26_27.json",
-   "sha256": "1c6dd3c526488c309c7fbd4a657d381537188aadbd962a7df6aa1390f761e710",
-   "bytes": 12649813,
+   "sha256": "d1087c39b4496b3aa213e95e4d2e7d268fbc1b659100f0c0b6b88dd708820ef9",
+   "bytes": 12714820,
    "team_records": 900,
-   "player_records": 2680,
-   "teams_with_games": 251,
-   "total_gp": 1107
+   "player_records": 2703,
+   "teams_with_games": 253,
+   "total_gp": 1125
   },
   {
    "file": "Ohio/Final_oh_accumulated_girls_26_27.json",
-   "sha256": "11a1ab2aea22833ca8d3a0a85dae0088d3ccb60ec5e6d2f35a043ccc03d6cd57",
-   "bytes": 12787855,
+   "sha256": "f1b8801fd0e2bb5f864484d96c3453a46379db6a981a8d2cdffeda3108ed08f4",
+   "bytes": 12836154,
    "team_records": 866,
-   "player_records": 3063,
-   "teams_with_games": 295,
-   "total_gp": 1611
+   "player_records": 3090,
+   "teams_with_games": 296,
+   "total_gp": 1717
   },
   {
    "file": "Oklahoma/Final_ok_accumulated_boys_26_27.json",
-   "sha256": "7bd30555d491b295103b9f7e59b93399cc42447fb6c3075fcd2080350db6ab47",
-   "bytes": 5742608,
+   "sha256": "e21e366921bc9366078bce78838a96cfba140079bfd748253bde29c35a083148",
+   "bytes": 5759342,
    "team_records": 507,
-   "player_records": 798,
-   "teams_with_games": 72,
-   "total_gp": 466
+   "player_records": 807,
+   "teams_with_games": 73,
+   "total_gp": 468
   },
   {
    "file": "Oklahoma/Final_ok_accumulated_girls_26_27.json",
-   "sha256": "6c1fdcf722175ea965dec1088cd7af9ad231f7cafda52ddb7323ed0a7710e0c1",
-   "bytes": 5273023,
+   "sha256": "b7225efc84469d398bb06fe12f0f160e5e074520ea2d7ba327583d48efc73328",
+   "bytes": 5287921,
    "team_records": 507,
-   "player_records": 539,
-   "teams_with_games": 56,
-   "total_gp": 355
+   "player_records": 548,
+   "teams_with_games": 57,
+   "total_gp": 359
   },
   {
    "file": "Oregon/Final_or_accumulated_boys_26_27.json",
-   "sha256": "8eb056a9e9badfe86b0cc7f5df2323696820f267257dddca685b7feed781b3a3",
-   "bytes": 4137685,
+   "sha256": "9cf98a61dc76629452872c61eeaf43257f2ba88f60568554997958a5b467c93a",
+   "bytes": 4175222,
    "team_records": 287,
-   "player_records": 636,
-   "teams_with_games": 77,
-   "total_gp": 377
+   "player_records": 651,
+   "teams_with_games": 78,
+   "total_gp": 395
   },
   {
    "file": "Oregon/Final_or_accumulated_girls_26_27.json",
-   "sha256": "215319c206f879d0db87a364c0d0fab25605a66a673885e09ea82966860b4cb7",
-   "bytes": 4220183,
+   "sha256": "1de3b8739846abc0cbd9ed585cc23576a1369d41fef234e3bba529b3357a2e7a",
+   "bytes": 4233889,
    "team_records": 288,
-   "player_records": 520,
+   "player_records": 522,
    "teams_with_games": 63,
-   "total_gp": 303
+   "total_gp": 316
   },
   {
    "file": "Tennessee/Final_tn_accumulated_boys_26_27.json",
-   "sha256": "38caf350821a114aa296d75fdcc0eb365342e2b9c4923f957f8c99e60e428755",
-   "bytes": 8466592,
+   "sha256": "999ae803ca1afd1353e28308897f8a3be2ecbf9b741d95cf16806ba9a6e3a044",
+   "bytes": 8523077,
    "team_records": 464,
-   "player_records": 2389,
-   "teams_with_games": 204,
-   "total_gp": 1723
+   "player_records": 2409,
+   "teams_with_games": 205,
+   "total_gp": 1803
   },
   {
    "file": "Tennessee/Final_tn_accumulated_girls_26_27.json",
-   "sha256": "b8a8d388adb10524fba6bbd2214ef2fb022cce19b589c2b6ca4f8505a932394b",
-   "bytes": 7268604,
+   "sha256": "d9c1cbc90176ea2415817ad6767c3a2f7f166f80c03118d8629a1c45b0e08605",
+   "bytes": 7347874,
    "team_records": 454,
-   "player_records": 1846,
-   "teams_with_games": 178,
-   "total_gp": 1415
+   "player_records": 1882,
+   "teams_with_games": 181,
+   "total_gp": 1513
   },
   {
    "file": "Texas/Final_tx_accumulated_boys_26_27.json",
-   "sha256": "81f56026900c49f17f5787c8d163516611784e31d7e2b4110108e72e2018c458",
-   "bytes": 31118827,
+   "sha256": "c0998afd4c57c8f8dea8dae7da1055ec4ae5af43b51f12ff696e75978f85a2fc",
+   "bytes": 31180620,
    "team_records": 1943,
-   "player_records": 6829,
-   "teams_with_games": 607,
-   "total_gp": 7633
+   "player_records": 6853,
+   "teams_with_games": 609,
+   "total_gp": 7776
   },
   {
    "file": "Texas/Final_tx_accumulated_girls_26_27.json",
-   "sha256": "40b6b7540bb20635fb14c19f3be706825f97d3c2e72314369ac23ff30d232a5f",
-   "bytes": 27861765,
+   "sha256": "abcd3525ef51dc92d4f0eab50576c0832482731d5ed8cc0665be37cd099fc796",
+   "bytes": 27918301,
    "team_records": 1801,
-   "player_records": 5658,
-   "teams_with_games": 530,
-   "total_gp": 7591
+   "player_records": 5676,
+   "teams_with_games": 532,
+   "total_gp": 7705
   },
   {
    "file": "Utah/Final_ut_accumulated_boys_26_27.json",
-   "sha256": "dcc693115b98e5d3636d54b1b9174e85b6865f189196edd3d0436b1f08ab532f",
-   "bytes": 3844188,
+   "sha256": "7e228dbfd836c7cc445ef6ae22ba8b42e87efba28dbffc0bf666f1e1dbf5c100",
+   "bytes": 3852447,
    "team_records": 157,
-   "player_records": 1580,
+   "player_records": 1581,
    "teams_with_games": 122,
-   "total_gp": 942
+   "total_gp": 950
   },
   {
    "file": "Utah/Final_ut_accumulated_girls_26_27.json",
-   "sha256": "2f7330d2fc531e6396913452c8bcc3ca2a2ecd427fe103fe43716e7ad16f0cab",
-   "bytes": 3678864,
+   "sha256": "986a2ff6a41200ab75e34c8fe15a32976c9f2f70ae75bc75c2008ab0e9e47d30",
+   "bytes": 3680252,
    "team_records": 152,
    "player_records": 1499,
    "teams_with_games": 125,
-   "total_gp": 899
+   "total_gp": 902
   },
   {
    "file": "Virginia/Final_va_accumulated_boys_26_27.json",
-   "sha256": "402999d9489893d43949379db95066b443e458bb04b9a21c4bd8655b7d7b4f3a",
-   "bytes": 8066826,
+   "sha256": "dee24458d5bc52bf2774757aeda84a6196e837911512f7b91927be784bbcebe9",
+   "bytes": 8115730,
    "team_records": 505,
-   "player_records": 2124,
-   "teams_with_games": 202,
-   "total_gp": 1160
+   "player_records": 2146,
+   "teams_with_games": 204,
+   "total_gp": 1200
   },
   {
    "file": "Virginia/Final_va_accumulated_girls_26_27.json",
-   "sha256": "34da596e29559325de88038f94b5f595128d419c0ac827bc9782aa771a7f5699",
-   "bytes": 7330122,
+   "sha256": "289805632a079cb04f0db9b0579bba29b8f653b2b9613e80b2545693f7493ee8",
+   "bytes": 7382794,
    "team_records": 467,
-   "player_records": 1949,
-   "teams_with_games": 200,
-   "total_gp": 1106
+   "player_records": 1978,
+   "teams_with_games": 203,
+   "total_gp": 1145
   },
   {
    "file": "Washington/Final_wa_accumulated_boys_26_27.json",
-   "sha256": "ea16a3be7875c6fc22f9804a3562a04effd0dbbf487b1225143b5196f75e6cd6",
-   "bytes": 6862361,
+   "sha256": "20d0e009482639dd42824cdc3b64d1b24cfa164a693f547db0e80b574234605e",
+   "bytes": 6922092,
    "team_records": 395,
-   "player_records": 2116,
-   "teams_with_games": 226,
-   "total_gp": 1171
+   "player_records": 2141,
+   "teams_with_games": 230,
+   "total_gp": 1287
   },
   {
    "file": "Washington/Final_wa_accumulated_girls_26_27.json",
-   "sha256": "99fe2ad1e430d7f7173cc9307625cdc6d48003cb1e26875992052c88be573fa4",
-   "bytes": 6264860,
+   "sha256": "3384ddaeb08c68c88798f9ee4212b010eb21239cdfa05a95ba6c5f28fbb63990",
+   "bytes": 6289780,
    "team_records": 395,
-   "player_records": 1793,
-   "teams_with_games": 198,
-   "total_gp": 1069
+   "player_records": 1804,
+   "teams_with_games": 199,
+   "total_gp": 1126
   },
   {
    "file": "West Virginia/Final_wv_accumulated_boys_26_27.json",
-   "sha256": "e3340f587706bf8249a61533da5089ed00486625d08d1f6cfee3a6fb9e74bc96",
-   "bytes": 2431981,
+   "sha256": "4f769ebefe70106fe0b48434d49825a7515421f916d4361ade70fc53020b8f93",
+   "bytes": 2497957,
    "team_records": 148,
-   "player_records": 688,
-   "teams_with_games": 69,
-   "total_gp": 227
+   "player_records": 727,
+   "teams_with_games": 72,
+   "total_gp": 252
   },
   {
    "file": "West Virginia/Final_wv_accumulated_girls_26_27.json",
-   "sha256": "677a1a61a945cce5a050bc958df25dcc887fffd3ed64f2f783f8712ef4295c4c",
-   "bytes": 2499437,
+   "sha256": "d98c7a36cf9cdd642892934d29ddee8e2f84f69a7978f32ec863b44717f8f7da",
+   "bytes": 2516089,
    "team_records": 148,
-   "player_records": 822,
-   "teams_with_games": 77,
-   "total_gp": 298
+   "player_records": 825,
+   "teams_with_games": 78,
+   "total_gp": 318
   },
   {
    "file": "Wisconsin/Final_wi_accumulated_boys_26_27.json",
-   "sha256": "103d31b26f8599bfb7cbecf7deab01e04785d838d8e862a6470b6e62233b7bc4",
-   "bytes": 6015409,
+   "sha256": "053303a02e1dda1eead8ccdfbf0e2906cf93e259311951a6bf6d6f5bf49c81da",
+   "bytes": 6031935,
    "team_records": 534,
-   "player_records": 580,
+   "player_records": 581,
    "teams_with_games": 54,
-   "total_gp": 263
+   "total_gp": 267
   },
   {
    "file": "Wisconsin/Final_wi_accumulated_girls_26_27.json",
-   "sha256": "58433b3f5c8d72d410fa45642a3578ff3ffc8b865e0789cc4ed031ed0adffa5e",
-   "bytes": 5951930,
+   "sha256": "96ca65459732c7f9a29611d47f7613d8faff02d8df07540dbe673ba3f046d0c8",
+   "bytes": 5958895,
    "team_records": 511,
-   "player_records": 723,
+   "player_records": 724,
    "teams_with_games": 67,
-   "total_gp": 379
+   "total_gp": 398
   },
   {
    "file": "Wyoming/Final_wy_accumulated_boys_26_27.json",
-   "sha256": "780cf9c63d6321043729ea2959759673cd85a0e581f6fcf02d97f3b65defc7b6",
-   "bytes": 871281,
+   "sha256": "accbbfbdf4d0c7cea4657b3113fde08c1b8358e436f6ad6db794e1fd24c6d6ae",
+   "bytes": 883018,
    "team_records": 69,
    "player_records": 248,
    "teams_with_games": 27,
-   "total_gp": 87
+   "total_gp": 90
   },
   {
    "file": "Wyoming/Final_wy_accumulated_girls_26_27.json",
-   "sha256": "691fa41af7de2ccfacc21942500343f05d4fdfdbed576f13c98a5ff392a313c0",
-   "bytes": 853056,
+   "sha256": "d27c9aeb88b2883d2b717d5d148745e9c3f9dda611f4037485e72fbb6987783e",
+   "bytes": 870090,
    "team_records": 69,
-   "player_records": 241,
-   "teams_with_games": 26,
-   "total_gp": 80
+   "player_records": 249,
+   "teams_with_games": 27,
+   "total_gp": 81
   }
  ]
 }
