@@ -10779,7 +10779,7 @@
         "team_name": "Foothill Cougars",
         "city": "Palo Cedro",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Foothill Falcons",
@@ -37749,7 +37749,7 @@
         "team_name": "Uplift Titans",
         "city": "Chicago",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Urbana Tigers",
@@ -65265,7 +65265,7 @@
         "team_name": "West Lowndes Panthers",
         "city": "Columbus",
         "state": "MS",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "West Marion Trojans",
@@ -84405,7 +84405,7 @@
         "team_name": "Bellefontaine Chieftains",
         "city": "Bellefontaine",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Bellevue Redmen",
@@ -117075,7 +117075,7 @@
         "team_name": "Eastern View Cyclones",
         "city": "Culpeper",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Eastside Spartans",
@@ -118485,7 +118485,7 @@
         "team_name": "Randolph Henry Statesmen",
         "city": "Charlotte Court House",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Randolph Macon Academy Yellow Jackets",
@@ -120495,7 +120495,7 @@
         "team_name": "Hoquiam Grizzlies",
         "city": "Hoquiam",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Hudsons Bay Eagles",
