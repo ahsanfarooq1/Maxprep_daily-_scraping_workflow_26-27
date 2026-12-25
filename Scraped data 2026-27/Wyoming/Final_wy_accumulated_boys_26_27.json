@@ -3368,7 +3368,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 7,
-        "total_games_scheduled": 20,
+        "total_games_scheduled": 19,
         "wins": 6,
         "losses": 1,
         "win_pct": 0.857,
@@ -3527,15 +3527,6 @@
                 "date": "2027-01-23",
                 "opponent_team_id": "wy/gillette/campbell-county-camels/basketball",
                 "opponent_name": "Campbell County Camels",
-                "result": "scheduled",
-                "team_score": null,
-                "opp_score": null
-            },
-            {
-                "game_id": "55258830-30b8-4d33-9925-87bee86a2ba4",
-                "date": "2027-01-28",
-                "opponent_team_id": "wy/big-horn/big-horn-rams/basketball",
-                "opponent_name": "Big Horn Rams",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -3766,8 +3757,8 @@
             {
                 "game_id": "55258830-30b8-4d33-9925-87bee86a2ba4",
                 "date": "2027-01-28",
-                "opponent_team_id": "wy/sheridan/sheridan-broncs/basketball",
-                "opponent_name": "Sheridan Broncs",
+                "opponent_team_id": "pseudo/unknown/non-varsity-opponent/basketball",
+                "opponent_name": "Non Varsity Opponent",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
