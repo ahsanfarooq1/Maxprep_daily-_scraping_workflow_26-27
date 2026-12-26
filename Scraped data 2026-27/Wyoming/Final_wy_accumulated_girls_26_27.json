@@ -280,7 +280,7 @@
         "Name": "Season Totals",
         "GP": 1,
         "TotalGamesChecked": 3,
-        "total_games_scheduled": 8,
+        "total_games_scheduled": 9,
         "wins": 0,
         "losses": 2,
         "win_pct": 0.0,
@@ -382,6 +382,15 @@
                 "date": "2027-01-15",
                 "opponent_team_id": "wy/midwest/midwest-oilers/basketball/girls",
                 "opponent_name": "Midwest Oilers",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "131afb65-3bf5-46c5-b6c3-12492e542fe2",
+                "date": "2027-01-16",
+                "opponent_team_id": "wy/farson/farson-eden-pronghorns/basketball/girls",
+                "opponent_name": "Farson Eden Pronghorns",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -920,7 +929,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 5,
-        "total_games_scheduled": 10,
+        "total_games_scheduled": 13,
         "wins": 3,
         "losses": 2,
         "win_pct": 0.6,
@@ -1039,6 +1048,15 @@
                 "opp_score": null
             },
             {
+                "game_id": "131afb65-3bf5-46c5-b6c3-12492e542fe2",
+                "date": "2027-01-16",
+                "opponent_team_id": "wy/basin/riverside-rebels/basketball/girls",
+                "opponent_name": "Riverside Rebels",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
                 "game_id": "e08aeefa-234c-4dc5-990a-a0654acfd248",
                 "date": "2027-01-23",
                 "opponent_team_id": "wy/baggs/little-snake-river-rattlers/basketball/girls",
@@ -1057,10 +1075,28 @@
                 "opp_score": null
             },
             {
+                "game_id": "45dddbe4-a8e5-456f-a2bd-9b0ac74907dd",
+                "date": "2027-01-30",
+                "opponent_team_id": "wy/encampment/encampment-tigers/basketball/girls",
+                "opponent_name": "Encampment Tigers",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
                 "game_id": "010565ca-5a80-4171-b6ee-d3d73a39428f",
                 "date": "2027-02-12",
                 "opponent_team_id": "wy/baggs/little-snake-river-rattlers/basketball/girls",
                 "opponent_name": "Little Snake River Rattlers",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "b8373780-dc24-471f-8da9-96392e0cba6d",
+                "date": "2027-02-13",
+                "opponent_team_id": "wy/st-stephens/st-stephens-eagles/basketball/girls",
+                "opponent_name": "St Stephens Eagles",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -9134,7 +9170,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 1,
-        "total_games_scheduled": 3,
+        "total_games_scheduled": 4,
         "wins": 1,
         "losses": 0,
         "win_pct": 1.0,
@@ -9212,6 +9248,15 @@
                 "date": "2027-01-19",
                 "opponent_team_id": "co/walden/north-park-wildcats/basketball/girls",
                 "opponent_name": "North Park Wildcats",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "45dddbe4-a8e5-456f-a2bd-9b0ac74907dd",
+                "date": "2027-01-30",
+                "opponent_team_id": "wy/farson/farson-eden-pronghorns/basketball/girls",
+                "opponent_name": "Farson Eden Pronghorns",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -10693,7 +10738,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 3,
-        "total_games_scheduled": 5,
+        "total_games_scheduled": 6,
         "wins": 0,
         "losses": 3,
         "win_pct": 0.0,
@@ -10798,6 +10843,15 @@
                 "date": "2027-01-29",
                 "opponent_team_id": "wy/cokeville/cokeville-panthers/basketball/girls",
                 "opponent_name": "Cokeville Panthers",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "b8373780-dc24-471f-8da9-96392e0cba6d",
+                "date": "2027-02-13",
+                "opponent_team_id": "wy/farson/farson-eden-pronghorns/basketball/girls",
+                "opponent_name": "Farson Eden Pronghorns",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null

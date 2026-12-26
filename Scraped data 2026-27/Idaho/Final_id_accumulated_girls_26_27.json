@@ -5654,7 +5654,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 10,
-        "total_games_scheduled": 21,
+        "total_games_scheduled": 22,
         "wins": 3,
         "losses": 7,
         "win_pct": 0.3,
@@ -5807,6 +5807,15 @@
                 "result": "L",
                 "team_score": 36,
                 "opp_score": 59
+            },
+            {
+                "game_id": "b82cce49-d218-4e92-81c2-4856805cfd15",
+                "date": "2026-12-29",
+                "opponent_team_id": "id/meridian/mountain-view-mavericks/basketball/girls",
+                "opponent_name": "Mountain View Mavericks",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
             },
             {
                 "game_id": "20943f16-1ca5-4cde-820b-e0374b05c939",
@@ -6881,8 +6890,8 @@
                 "opp_score": null
             },
             {
-                "game_id": "b82cce49-d218-4e92-81c2-4856805cfd15",
-                "date": "2026-12-29",
+                "game_id": "896138ee-c971-405e-9ec7-8e17fb4fc074",
+                "date": "2026-12-30",
                 "opponent_team_id": "id/meridian/mountain-view-mavericks/basketball/girls",
                 "opponent_name": "Mountain View Mavericks",
                 "result": "scheduled",
@@ -20492,7 +20501,7 @@
         "Name": "Season Totals",
         "GP": 9,
         "TotalGamesChecked": 10,
-        "total_games_scheduled": 22,
+        "total_games_scheduled": 21,
         "wins": 6,
         "losses": 4,
         "win_pct": 0.6,
@@ -20655,15 +20664,6 @@
             {
                 "game_id": "b82cce49-d218-4e92-81c2-4856805cfd15",
                 "date": "2026-12-29",
-                "opponent_team_id": "id/nampa/columbia-wildcats/basketball/girls",
-                "opponent_name": "Columbia Wildcats",
-                "result": "scheduled",
-                "team_score": null,
-                "opp_score": null
-            },
-            {
-                "game_id": "896138ee-c971-405e-9ec7-8e17fb4fc074",
-                "date": "2026-12-30",
                 "opponent_team_id": "id/rupert/minico-spartans/basketball/girls",
                 "opponent_name": "Minico Spartans",
                 "result": "scheduled",
@@ -20671,9 +20671,9 @@
                 "opp_score": null
             },
             {
-                "game_id": "c92bb9bd-5469-4ba8-9363-192b68919628",
+                "game_id": "896138ee-c971-405e-9ec7-8e17fb4fc074",
                 "date": "2026-12-30",
-                "opponent_team_id": "ms/columbia/columbia-wildcats/basketball/girls",
+                "opponent_team_id": "id/nampa/columbia-wildcats/basketball/girls",
                 "opponent_name": "Columbia Wildcats",
                 "result": "scheduled",
                 "team_score": null,

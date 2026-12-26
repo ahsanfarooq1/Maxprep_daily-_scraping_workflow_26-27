@@ -12362,8 +12362,8 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 9,
-        "total_games_scheduled": 20,
+        "TotalGamesChecked": 8,
+        "total_games_scheduled": 19,
         "wins": 6,
         "losses": 2,
         "win_pct": 0.75,
@@ -12498,15 +12498,6 @@
                 "result": "W",
                 "team_score": 52,
                 "opp_score": 50
-            },
-            {
-                "game_id": "10023849-fa03-4eca-b7ee-88db4a58b515",
-                "date": "2026-12-21",
-                "opponent_team_id": "wa/enumclaw/enumclaw-hornets/basketball/girls",
-                "opponent_name": "Enumclaw Hornets",
-                "result": "no_result",
-                "team_score": null,
-                "opp_score": null
             },
             {
                 "game_id": "85829c9a-6682-46ff-bd99-17182fedb540",
@@ -41794,7 +41785,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 10,
+        "TotalGamesChecked": 11,
         "total_games_scheduled": 22,
         "wins": 6,
         "losses": 1,
@@ -41945,7 +41936,7 @@
                 "date": "2026-12-25",
                 "opponent_team_id": "or/salem/west-salem-titans/basketball/girls",
                 "opponent_name": "West Salem Titans",
-                "result": "scheduled",
+                "result": "no_result",
                 "team_score": null,
                 "opp_score": null
             },
@@ -170286,7 +170277,7 @@
         "Name": "Season Totals",
         "GP": 7,
         "TotalGamesChecked": 10,
-        "total_games_scheduled": 20,
+        "total_games_scheduled": 18,
         "wins": 5,
         "losses": 3,
         "win_pct": 0.625,
@@ -170421,24 +170412,6 @@
                 "result": "W",
                 "team_score": 76,
                 "opp_score": 57
-            },
-            {
-                "game_id": "10023849-fa03-4eca-b7ee-88db4a58b515",
-                "date": "2026-12-21",
-                "opponent_team_id": "wa/spokane/gonzaga-prep-bullpups/basketball/girls",
-                "opponent_name": "Gonzaga Prep Bullpups",
-                "result": "no_result",
-                "team_score": null,
-                "opp_score": null
-            },
-            {
-                "game_id": "3410f178-6c79-4d9a-bd53-e1208f40ed1c",
-                "date": "2026-12-22",
-                "opponent_team_id": "wa/spokane/lewis-and-clark-tigers/basketball/girls",
-                "opponent_name": "Lewis And Clark Tigers",
-                "result": "no_result",
-                "team_score": null,
-                "opp_score": null
             },
             {
                 "game_id": "d1fb097a-e58d-4bed-bbd9-10f8d425e998",
@@ -179711,7 +179684,7 @@
         "Name": "Season Totals",
         "GP": 8,
         "TotalGamesChecked": 9,
-        "total_games_scheduled": 20,
+        "total_games_scheduled": 19,
         "wins": 6,
         "losses": 2,
         "win_pct": 0.75,
@@ -179852,15 +179825,6 @@
                 "result": "W",
                 "team_score": 61,
                 "opp_score": 52
-            },
-            {
-                "game_id": "3410f178-6c79-4d9a-bd53-e1208f40ed1c",
-                "date": "2026-12-22",
-                "opponent_team_id": "wa/enumclaw/enumclaw-hornets/basketball/girls",
-                "opponent_name": "Enumclaw Hornets",
-                "result": "no_result",
-                "team_score": null,
-                "opp_score": null
             },
             {
                 "game_id": "bca170ad-ce96-4b78-bbf9-aed744d0fd46",
@@ -220840,7 +220804,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 8,
-        "TotalGamesChecked": 10,
+        "TotalGamesChecked": 11,
         "total_games_scheduled": 24,
         "wins": 8,
         "losses": 0,
@@ -220997,7 +220961,7 @@
                 "date": "2026-12-25",
                 "opponent_team_id": "or/tualatin/tualatin-timberwolves/basketball/girls",
                 "opponent_name": "Tualatin Timberwolves",
-                "result": "scheduled",
+                "result": "no_result",
                 "team_score": null,
                 "opp_score": null
             },

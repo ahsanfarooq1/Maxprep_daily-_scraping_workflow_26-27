@@ -29616,7 +29616,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 10,
-        "total_games_scheduled": 21,
+        "total_games_scheduled": 22,
         "wins": 6,
         "losses": 1,
         "win_pct": 0.857,
@@ -29773,6 +29773,15 @@
             {
                 "game_id": "dd885896-42a4-4ed2-ad3f-e4723d23ade4",
                 "date": "2027-01-04",
+                "opponent_team_id": "ok/alex/alex-longhorns/basketball/girls",
+                "opponent_name": "Alex Longhorns",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "ca132dc4-fd97-4ff6-b20d-836c45523911",
+                "date": "2027-01-05",
                 "opponent_team_id": "ok/alex/alex-longhorns/basketball/girls",
                 "opponent_name": "Alex Longhorns",
                 "result": "scheduled",
@@ -36291,7 +36300,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 8,
-        "total_games_scheduled": 18,
+        "total_games_scheduled": 19,
         "wins": 7,
         "losses": 1,
         "win_pct": 0.875,
@@ -36430,6 +36439,15 @@
             {
                 "game_id": "dd885896-42a4-4ed2-ad3f-e4723d23ade4",
                 "date": "2027-01-04",
+                "opponent_team_id": "ok/minco/minco-bulldogs/basketball/girls",
+                "opponent_name": "Minco Bulldogs",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "ca132dc4-fd97-4ff6-b20d-836c45523911",
+                "date": "2027-01-05",
                 "opponent_team_id": "ok/minco/minco-bulldogs/basketball/girls",
                 "opponent_name": "Minco Bulldogs",
                 "result": "scheduled",

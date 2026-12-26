@@ -6673,7 +6673,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 5,
-        "total_games_scheduled": 10,
+        "total_games_scheduled": 12,
         "wins": 0,
         "losses": 5,
         "win_pct": 0.0,
@@ -6801,10 +6801,28 @@
                 "opp_score": null
             },
             {
+                "game_id": "fcd91e66-0100-49a7-b35c-9e6515d3e5bb",
+                "date": "2027-01-16",
+                "opponent_team_id": "wy/basin/riverside-rebels/basketball",
+                "opponent_name": "Riverside Rebels",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
                 "game_id": "39f32746-d16b-44aa-9c01-67a866c2b815",
                 "date": "2027-01-26",
                 "opponent_team_id": "wy/big-piney/big-piney-punchers/basketball",
                 "opponent_name": "Big Piney Punchers",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "98c965a4-3c7e-4fdb-a1aa-da44caad8246",
+                "date": "2027-01-30",
+                "opponent_team_id": "wy/encampment/encampment-tigers/basketball",
+                "opponent_name": "Encampment Tigers",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -15437,7 +15455,7 @@
         "Name": "Season Totals",
         "GP": 3,
         "TotalGamesChecked": 3,
-        "total_games_scheduled": 7,
+        "total_games_scheduled": 8,
         "wins": 3,
         "losses": 2,
         "win_pct": 0.6,
@@ -15557,6 +15575,15 @@
                 "date": "2027-01-19",
                 "opponent_team_id": "co/walden/north-park-wildcats/basketball",
                 "opponent_name": "North Park Wildcats",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "98c965a4-3c7e-4fdb-a1aa-da44caad8246",
+                "date": "2027-01-30",
+                "opponent_team_id": "wy/farson/farson-eden-pronghorns/basketball",
+                "opponent_name": "Farson Eden Pronghorns",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -25409,7 +25436,7 @@
         "Name": "Season Totals",
         "GP": 1,
         "TotalGamesChecked": 4,
-        "total_games_scheduled": 8,
+        "total_games_scheduled": 9,
         "wins": 3,
         "losses": 2,
         "win_pct": 0.6,
@@ -25529,6 +25556,15 @@
                 "date": "2027-01-15",
                 "opponent_team_id": "wy/midwest/midwest-oilers/basketball",
                 "opponent_name": "Midwest Oilers",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "fcd91e66-0100-49a7-b35c-9e6515d3e5bb",
+                "date": "2027-01-16",
+                "opponent_team_id": "wy/farson/farson-eden-pronghorns/basketball",
+                "opponent_name": "Farson Eden Pronghorns",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null

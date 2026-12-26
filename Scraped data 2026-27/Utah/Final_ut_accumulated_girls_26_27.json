@@ -10069,7 +10069,7 @@
         "Name": "Season Totals",
         "GP": 5,
         "TotalGamesChecked": 6,
-        "total_games_scheduled": 20,
+        "total_games_scheduled": 21,
         "wins": 4,
         "losses": 2,
         "win_pct": 0.667,
@@ -10192,6 +10192,15 @@
                 "result": "L",
                 "team_score": 55,
                 "opp_score": 62
+            },
+            {
+                "game_id": "c70a8589-1840-4149-8d35-c3eb89f4a2b8",
+                "date": "2026-12-28",
+                "opponent_team_id": "ca/oceanside/oceanside-pirates/basketball/girls",
+                "opponent_name": "Oceanside Pirates",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
             },
             {
                 "game_id": "75a87578-1c7f-4032-8c71-024fc6b47d2e",

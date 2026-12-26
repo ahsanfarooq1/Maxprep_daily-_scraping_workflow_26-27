@@ -2448,7 +2448,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 7,
+        "TotalGamesChecked": 8,
         "total_games_scheduled": 17,
         "wins": 2,
         "losses": 4,
@@ -3458,7 +3458,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 0,
-        "total_games_scheduled": 13,
+        "total_games_scheduled": 12,
         "wins": 0,
         "losses": 4,
         "win_pct": 0.0,
@@ -3563,15 +3563,6 @@
                 "date": "2026-12-28",
                 "opponent_team_id": "nv/reno/debbie-smith-cte-academy-mavericks/basketball/girls",
                 "opponent_name": "Debbie Smith Cte Academy Mavericks",
-                "result": "scheduled",
-                "team_score": null,
-                "opp_score": null
-            },
-            {
-                "game_id": "36e5ecda-86a9-4355-a1c5-2169d19d66f5",
-                "date": "2026-12-29",
-                "opponent_team_id": "ca/loyalton/loyalton-grizzlies/basketball/girls",
-                "opponent_name": "Loyalton Grizzlies",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -4394,7 +4385,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 7,
+        "TotalGamesChecked": 8,
         "total_games_scheduled": 23,
         "wins": 2,
         "losses": 5,
@@ -56003,7 +55994,7 @@
         "Name": "Season Totals",
         "GP": 6,
         "TotalGamesChecked": 8,
-        "total_games_scheduled": 17,
+        "total_games_scheduled": 18,
         "wins": 5,
         "losses": 4,
         "win_pct": 0.556,
@@ -56153,6 +56144,15 @@
                 "result": "L",
                 "team_score": 50,
                 "opp_score": 58
+            },
+            {
+                "game_id": "34345bba-28b6-4193-8049-e04a5936871d",
+                "date": "2026-12-28",
+                "opponent_team_id": "ca/lake-balboa/birmingham-patriots/basketball/girls",
+                "opponent_name": "Birmingham Patriots",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
             },
             {
                 "game_id": "fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
@@ -63768,7 +63768,7 @@
                 "opponent_name": "Digital Pioneers Academy Pythons",
                 "result": "W",
                 "team_score": 64,
-                "opp_score": 41
+                "opp_score": 42
             },
             {
                 "game_id": "c4387ec9-9d25-4fca-97a2-f3e45c831a39",

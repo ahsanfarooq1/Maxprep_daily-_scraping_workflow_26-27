@@ -503,7 +503,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 7,
-        "total_games_scheduled": 16,
+        "total_games_scheduled": 17,
         "wins": 3,
         "losses": 4,
         "win_pct": 0.429,
@@ -629,6 +629,15 @@
                 "result": "L",
                 "team_score": 37,
                 "opp_score": 54
+            },
+            {
+                "game_id": "3d244441-a164-4e7d-bd27-4445e082701c",
+                "date": "2026-12-28",
+                "opponent_team_id": "ca/cerritos/gahr-gladiators/basketball",
+                "opponent_name": "Gahr Gladiators",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
             },
             {
                 "game_id": "a0192d3f-0717-4707-9b3d-caba28d09d7a",
@@ -7011,7 +7020,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 8,
+        "TotalGamesChecked": 9,
         "total_games_scheduled": 18,
         "wins": 6,
         "losses": 2,
@@ -13439,7 +13448,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 8,
+        "TotalGamesChecked": 9,
         "total_games_scheduled": 20,
         "wins": 5,
         "losses": 2,
@@ -27591,7 +27600,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 7,
+        "TotalGamesChecked": 8,
         "total_games_scheduled": 19,
         "wins": 4,
         "losses": 2,
@@ -201541,7 +201550,7 @@
         "Name": "Season Totals",
         "GP": 6,
         "TotalGamesChecked": 9,
-        "total_games_scheduled": 20,
+        "total_games_scheduled": 19,
         "wins": 2,
         "losses": 6,
         "win_pct": 0.25,
@@ -201682,15 +201691,6 @@
                 "result": "W",
                 "team_score": 69,
                 "opp_score": 66
-            },
-            {
-                "game_id": "e3f7513d-b577-4f3f-a3e2-8879f17223c6",
-                "date": "2026-12-22",
-                "opponent_team_id": "wa/mount-vernon/mount-vernon-bulldogs/basketball",
-                "opponent_name": "Mount Vernon Bulldogs",
-                "result": "no_result",
-                "team_score": null,
-                "opp_score": null
             },
             {
                 "game_id": "95a4f0a4-f1d9-4173-9779-394c5811ce47",
@@ -204141,7 +204141,7 @@
         "Name": "Season Totals",
         "GP": 6,
         "TotalGamesChecked": 8,
-        "total_games_scheduled": 20,
+        "total_games_scheduled": 19,
         "wins": 5,
         "losses": 2,
         "win_pct": 0.714,
@@ -204273,15 +204273,6 @@
                 "result": "W",
                 "team_score": 56,
                 "opp_score": 47
-            },
-            {
-                "game_id": "e3f7513d-b577-4f3f-a3e2-8879f17223c6",
-                "date": "2026-12-22",
-                "opponent_team_id": "wa/marysville/marysville-getchell/basketball",
-                "opponent_name": "Marysville Getchell",
-                "result": "no_result",
-                "team_score": null,
-                "opp_score": null
             },
             {
                 "game_id": "6642d16d-661b-4853-965d-153553b961d9",

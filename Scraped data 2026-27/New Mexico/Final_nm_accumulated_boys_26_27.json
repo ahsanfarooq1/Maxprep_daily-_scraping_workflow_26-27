@@ -306,7 +306,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 7,
+        "TotalGamesChecked": 8,
         "total_games_scheduled": 21,
         "wins": 4,
         "losses": 3,
@@ -5509,7 +5509,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 9,
+        "TotalGamesChecked": 10,
         "total_games_scheduled": 26,
         "wins": 5,
         "losses": 4,
@@ -9145,7 +9145,7 @@
                 "opponent_team_id": "az/st-michaels/st-michael-cardinals/basketball",
                 "opponent_name": "St. Michael Cardinals",
                 "result": "L",
-                "team_score": 32,
+                "team_score": 34,
                 "opp_score": 70
             },
             {

@@ -2588,7 +2588,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 14,
-        "total_games_scheduled": 26,
+        "total_games_scheduled": 27,
         "wins": 6,
         "losses": 8,
         "win_pct": 0.429,
@@ -2777,6 +2777,15 @@
                 "result": "L",
                 "team_score": 28,
                 "opp_score": 75
+            },
+            {
+                "game_id": "beb332a1-63ca-426b-88e2-1ca92f4d9041",
+                "date": "2026-12-28",
+                "opponent_team_id": "ar/benton/harmony-grove-cardinals/basketball/girls",
+                "opponent_name": "Harmony Grove Cardinals",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
             },
             {
                 "game_id": "d89237ea-5bd4-46a2-b94d-96c99ad05313",
@@ -8641,7 +8650,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 12,
-        "total_games_scheduled": 24,
+        "total_games_scheduled": 25,
         "wins": 7,
         "losses": 5,
         "win_pct": 0.583,
@@ -8812,6 +8821,15 @@
                 "result": "W",
                 "team_score": 68,
                 "opp_score": 22
+            },
+            {
+                "game_id": "8e3b0af4-cc5f-4df9-a4e7-ab0950f14e97",
+                "date": "2026-12-28",
+                "opponent_team_id": "tx/plano/dallas-hsaa-angels/basketball/girls",
+                "opponent_name": "Dallas HSAA Angels",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
             },
             {
                 "game_id": "6dd3e0be-9b2e-43b8-8a7e-c32dd7965618",
@@ -14060,7 +14078,7 @@
                 "opponent_name": "Maumelle Charter Falcons",
                 "result": "W",
                 "team_score": 89,
-                "opp_score": 31
+                "opp_score": 41
             },
             {
                 "game_id": "6682f0da-fe3f-44f4-a883-53c25ac80fc5",
@@ -15500,7 +15518,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 13,
-        "total_games_scheduled": 26,
+        "total_games_scheduled": 27,
         "wins": 8,
         "losses": 5,
         "win_pct": 0.615,
@@ -15682,6 +15700,15 @@
                 "opp_score": 16
             },
             {
+                "game_id": "beb332a1-63ca-426b-88e2-1ca92f4d9041",
+                "date": "2026-12-28",
+                "opponent_team_id": "ar/jessieville/jessieville-lions/basketball/girls",
+                "opponent_name": "Jessieville Lions",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
                 "game_id": "4ca72d3e-85dd-4f0c-9a63-43409852a200",
                 "date": "2027-01-04",
                 "opponent_team_id": "ar/stuttgart/stuttgart-ricebirds/basketball/girls",
@@ -15813,7 +15840,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 15,
-        "total_games_scheduled": 26,
+        "total_games_scheduled": 27,
         "wins": 5,
         "losses": 11,
         "win_pct": 0.312,
@@ -16020,6 +16047,15 @@
                 "result": "L",
                 "team_score": 55,
                 "opp_score": 64
+            },
+            {
+                "game_id": "86a36d19-8ef1-4f62-b421-2864f982040f",
+                "date": "2026-12-29",
+                "opponent_team_id": "ar/bald-knob/bald-knob-bulldogs/basketball/girls",
+                "opponent_name": "Bald Knob Bulldogs",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
             },
             {
                 "game_id": "6e03c78b-e264-45ff-8cfb-2ae0b130ecd8",
@@ -18888,7 +18924,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 10,
+        "TotalGamesChecked": 11,
         "total_games_scheduled": 25,
         "wins": 6,
         "losses": 4,
@@ -27267,7 +27303,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 9,
+        "TotalGamesChecked": 10,
         "total_games_scheduled": 25,
         "wins": 6,
         "losses": 3,
@@ -28751,7 +28787,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 11,
+        "TotalGamesChecked": 12,
         "total_games_scheduled": 24,
         "wins": 7,
         "losses": 4,
@@ -30852,7 +30888,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 11,
+        "TotalGamesChecked": 12,
         "total_games_scheduled": 24,
         "wins": 7,
         "losses": 4,
@@ -34185,7 +34221,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 12,
+        "TotalGamesChecked": 13,
         "total_games_scheduled": 23,
         "wins": 3,
         "losses": 7,
@@ -41978,7 +42014,7 @@
                 "opponent_team_id": "ar/batesville/southside-southerners/basketball/girls",
                 "opponent_name": "Southside Southerners",
                 "result": "L",
-                "team_score": 31,
+                "team_score": 41,
                 "opp_score": 89
             },
             {
@@ -46593,7 +46629,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 12,
+        "TotalGamesChecked": 13,
         "total_games_scheduled": 28,
         "wins": 8,
         "losses": 4,
@@ -48758,7 +48794,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 8,
-        "total_games_scheduled": 18,
+        "total_games_scheduled": 17,
         "wins": 0,
         "losses": 6,
         "win_pct": 0.0,
@@ -48893,15 +48929,6 @@
                 "result": "L",
                 "team_score": 16,
                 "opp_score": 53
-            },
-            {
-                "game_id": "86a36d19-8ef1-4f62-b421-2864f982040f",
-                "date": "2026-12-28",
-                "opponent_team_id": "ar/bald-knob/bald-knob-bulldogs/basketball/girls",
-                "opponent_name": "Bald Knob Bulldogs",
-                "result": "scheduled",
-                "team_score": null,
-                "opp_score": null
             },
             {
                 "game_id": "9194b4fa-d947-4c23-9d0c-ae87f3976abc",
@@ -58549,7 +58576,7 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 9,
+        "TotalGamesChecked": 10,
         "total_games_scheduled": 22,
         "wins": 6,
         "losses": 3,
@@ -108241,9 +108268,9 @@
             },
             {
                 "game_id": "86a36d19-8ef1-4f62-b421-2864f982040f",
-                "date": "2026-12-28",
-                "opponent_team_id": "ar/brinkley/brinkley-tigers/basketball/girls",
-                "opponent_name": "Brinkley Tigers",
+                "date": "2026-12-29",
+                "opponent_team_id": "ar/judsonia/white-county-central-bears/basketball/girls",
+                "opponent_name": "White County Central Bears",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
