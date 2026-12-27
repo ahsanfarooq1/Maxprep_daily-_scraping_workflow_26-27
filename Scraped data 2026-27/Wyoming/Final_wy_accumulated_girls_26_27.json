@@ -10870,8 +10870,8 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 2,
-        "total_games_scheduled": 10,
+        "TotalGamesChecked": 3,
+        "total_games_scheduled": 11,
         "wins": 1,
         "losses": 1,
         "win_pct": 0.5,
@@ -10935,6 +10935,15 @@
         "TD": 0,
         "Per_32": null,
         "matchups": [
+            {
+                "game_id": "9aebdb99-1bb5-4197-bffe-59150a36cdac",
+                "date": "2026-12-18",
+                "opponent_team_id": "wy/wheatland/wheatland-bulldogs/basketball/girls",
+                "opponent_name": "Wheatland Bulldogs",
+                "result": "no_result",
+                "team_score": null,
+                "opp_score": null
+            },
             {
                 "game_id": "b86df630-8a6c-481e-a423-dce8a4ed3d7c",
                 "date": "2026-12-18",
@@ -29929,7 +29938,7 @@
         "Name": "Season Totals",
         "GP": 3,
         "TotalGamesChecked": 4,
-        "total_games_scheduled": 16,
+        "total_games_scheduled": 17,
         "wins": 1,
         "losses": 2,
         "win_pct": 0.333,
@@ -30022,6 +30031,15 @@
                 "date": "2026-12-12",
                 "opponent_team_id": "wy/saratoga/saratoga-panthers/basketball/girls",
                 "opponent_name": "Saratoga Panthers",
+                "result": "no_result",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "9aebdb99-1bb5-4197-bffe-59150a36cdac",
+                "date": "2026-12-18",
+                "opponent_team_id": "wy/worland/worland-warriors/basketball/girls",
+                "opponent_name": "Worland Warriors",
                 "result": "no_result",
                 "team_score": null,
                 "opp_score": null

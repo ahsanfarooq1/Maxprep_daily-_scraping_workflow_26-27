@@ -19477,7 +19477,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 14,
-        "total_games_scheduled": 19,
+        "total_games_scheduled": 20,
         "wins": 8,
         "losses": 4,
         "win_pct": 0.667,
@@ -19672,6 +19672,15 @@
                 "date": "2027-01-05",
                 "opponent_team_id": "ok/cyril/cyril-pirates/basketball/girls",
                 "opponent_name": "Cyril Pirates",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "11c7c0ce-c64c-4714-8484-77885d31dcc6",
+                "date": "2027-01-07",
+                "opponent_team_id": "ok/snyder/snyder-cyclones/basketball/girls",
+                "opponent_name": "Snyder Cyclones",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -30170,7 +30179,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 10,
-        "total_games_scheduled": 21,
+        "total_games_scheduled": 22,
         "wins": 6,
         "losses": 3,
         "win_pct": 0.667,
@@ -30338,6 +30347,15 @@
                 "date": "2027-01-05",
                 "opponent_team_id": "ok/mangum/mangum-tigers/basketball/girls",
                 "opponent_name": "Mangum Tigers",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "11c7c0ce-c64c-4714-8484-77885d31dcc6",
+                "date": "2027-01-07",
+                "opponent_team_id": "ok/lookeba/lookeba-sickles-panthers/basketball/girls",
+                "opponent_name": "Lookeba Sickles Panthers",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -119626,8 +119644,8 @@
             {
                 "game_id": "4acbf880-8f38-4503-b91b-7c0053096c28",
                 "date": "2026-12-14",
-                "opponent_team_id": "",
-                "opponent_name": "",
+                "opponent_team_id": "ok/goodwell/felt-yarbrough/basketball/girls",
+                "opponent_name": "Felt Yarbrough",
                 "result": "no_result",
                 "team_score": null,
                 "opp_score": null
@@ -141471,7 +141489,7 @@
         "Name": "Season Totals",
         "GP": 3,
         "TotalGamesChecked": 4,
-        "total_games_scheduled": 18,
+        "total_games_scheduled": 19,
         "wins": 1,
         "losses": 3,
         "win_pct": 0.25,
@@ -141576,6 +141594,15 @@
                 "date": "2027-01-05",
                 "opponent_team_id": "ok/atoka/atoka-wampus-cats/basketball/girls",
                 "opponent_name": "Atoka Wampus Cats",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "00ab44e5-0638-4b28-946f-a7bc164eee34",
+                "date": "2027-01-07",
+                "opponent_team_id": "pseudo/unknown/non-varsity-tournament-opponent/basketball/girls",
+                "opponent_name": "Non Varsity Tournament Opponent",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null

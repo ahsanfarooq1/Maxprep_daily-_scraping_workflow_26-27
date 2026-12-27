@@ -1785,7 +1785,7 @@
         "team_name": "Decatur Red Raiders",
         "city": "Decatur",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Demopolis Tigers",
@@ -8685,7 +8685,7 @@
         "team_name": "Arcadia Apaches",
         "city": "Arcadia",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Arcata Tigers",
@@ -9879,7 +9879,7 @@
         "team_name": "Chaparral Pumas",
         "city": "Temecula",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Charter Oak Chargers",
@@ -10215,7 +10215,7 @@
         "team_name": "Contra Costa Christian Cougars",
         "city": "Walnut Creek",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Contreras Cobras",
@@ -10629,7 +10629,7 @@
         "team_name": "Dominguez Dons",
         "city": "Compton",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Don Lugo Conquistadors",
@@ -13335,7 +13335,7 @@
         "team_name": "Marquez Gladiators",
         "city": "Huntington Park",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Marshall Barristers",
@@ -13437,7 +13437,7 @@
         "team_name": "Mcclatchy Lions",
         "city": "Sacramento",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mcclymonds Warriors",
@@ -17031,7 +17031,7 @@
         "team_name": "Vallejo Redhawks",
         "city": "Vallejo",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Valley Academy Vipers",
@@ -38151,7 +38151,7 @@
         "team_name": "Montini Catholic Broncos",
         "city": "Lombard",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mooseheart Red Ramblers",
@@ -44073,7 +44073,7 @@
         "team_name": "Kapaun Mt Carmel Crusaders",
         "city": "Wichita",
         "state": "KS",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Kingman Eagles",
@@ -46803,7 +46803,7 @@
         "team_name": "Pleasure Ridge Park Panthers",
         "city": "Louisville",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Portland Christian Eagles",
@@ -67659,7 +67659,7 @@
         "team_name": "Mooreville Troopers",
         "city": "Mooreville",
         "state": "MS",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Morton Panthers",
@@ -89433,7 +89433,7 @@
         "team_name": "Cincinnati Trailblazers Homeschool Trailblazers",
         "city": "Cincinnati",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Cincinnati Warriors Warriors",
@@ -92721,7 +92721,7 @@
         "team_name": "Shaker Heights Raiders",
         "city": "Shaker Heights",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Shaw Cardinals",
@@ -113157,7 +113157,7 @@
         "team_name": "Fort Bend Kempner Cougars",
         "city": "Sugar Land",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Fort Bend Marshall Buffalos",
@@ -120849,7 +120849,7 @@
         "team_name": "West Brook Bruins",
         "city": "Beaumont",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "West Columbia Christian",
@@ -122343,7 +122343,7 @@
         "team_name": "Whitehorse Raiders",
         "city": "Montezuma Creek",
         "state": "UT",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Woods Cross Wildcats",

@@ -5654,7 +5654,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 10,
-        "total_games_scheduled": 22,
+        "total_games_scheduled": 21,
         "wins": 3,
         "losses": 7,
         "win_pct": 0.3,
@@ -5822,15 +5822,6 @@
                 "date": "2026-12-30",
                 "opponent_team_id": "id/boise/borah-lions/basketball/girls",
                 "opponent_name": "Borah Lions",
-                "result": "scheduled",
-                "team_score": null,
-                "opp_score": null
-            },
-            {
-                "game_id": "896138ee-c971-405e-9ec7-8e17fb4fc074",
-                "date": "2026-12-30",
-                "opponent_team_id": "id/meridian/mountain-view-mavericks/basketball/girls",
-                "opponent_name": "Mountain View Mavericks",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -55468,7 +55459,7 @@
         "Name": "Season Totals",
         "GP": 9,
         "TotalGamesChecked": 10,
-        "total_games_scheduled": 17,
+        "total_games_scheduled": 18,
         "wins": 5,
         "losses": 5,
         "win_pct": 0.5,
@@ -55621,6 +55612,15 @@
                 "result": "W",
                 "team_score": 51,
                 "opp_score": 49
+            },
+            {
+                "game_id": "93d95dd5-cdac-4524-96d2-3a3185e254c7",
+                "date": "2026-12-28",
+                "opponent_team_id": "ut/north-logan/green-canyon-wolfpack/basketball/girls",
+                "opponent_name": "Green Canyon Wolves",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
             },
             {
                 "game_id": "a5f07ff9-25f0-40b6-a2c7-b93e3b381e9b",
@@ -69830,7 +69830,7 @@
         "Name": "Season Totals",
         "GP": 8,
         "TotalGamesChecked": 9,
-        "total_games_scheduled": 20,
+        "total_games_scheduled": 21,
         "wins": 7,
         "losses": 2,
         "win_pct": 0.778,
@@ -69986,6 +69986,15 @@
                 "date": "2026-12-28",
                 "opponent_team_id": "pseudo/unknown/non-varsity-tournament-opponent/basketball/girls",
                 "opponent_name": "Non Varsity Tournament Opponent",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "52315baa-da34-4122-b271-93c40ed19599",
+                "date": "2026-12-28",
+                "opponent_team_id": "ut/millville/ridgeline-riverhawks/basketball/girls",
+                "opponent_name": "Ridgeline Riverhawks",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null

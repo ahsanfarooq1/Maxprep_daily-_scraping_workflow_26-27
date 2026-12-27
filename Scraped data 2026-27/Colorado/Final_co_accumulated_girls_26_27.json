@@ -5750,7 +5750,7 @@
         "Name": "Season Totals",
         "GP": 1,
         "TotalGamesChecked": 5,
-        "total_games_scheduled": 22,
+        "total_games_scheduled": 23,
         "wins": 1,
         "losses": 3,
         "win_pct": 0.25,
@@ -5897,6 +5897,15 @@
                 "date": "2027-01-15",
                 "opponent_team_id": "co/carbondale/roaring-fork-rams/basketball/girls",
                 "opponent_name": "Roaring Fork Rams",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "2684bc31-dac4-4622-80ed-7b14a070a695",
+                "date": "2027-01-16",
+                "opponent_team_id": "co/olathe/olathe-pirates/basketball/girls",
+                "opponent_name": "Olathe Pirates",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -6378,7 +6387,7 @@
         "Name": "Season Totals",
         "GP": 0,
         "TotalGamesChecked": 5,
-        "total_games_scheduled": 20,
+        "total_games_scheduled": 21,
         "wins": 3,
         "losses": 2,
         "win_pct": 0.6,
@@ -6501,6 +6510,15 @@
                 "date": "2027-01-12",
                 "opponent_team_id": "co/cedaredge/cedaredge-bruins/basketball/girls",
                 "opponent_name": "Cedaredge Bruins",
+                "result": "scheduled",
+                "team_score": null,
+                "opp_score": null
+            },
+            {
+                "game_id": "2684bc31-dac4-4622-80ed-7b14a070a695",
+                "date": "2027-01-16",
+                "opponent_team_id": "co/granby/middle-park-panthers/basketball/girls",
+                "opponent_name": "Middle Park Panthers",
                 "result": "scheduled",
                 "team_score": null,
                 "opp_score": null
@@ -159734,7 +159752,7 @@
         "Name": "Season Totals",
         "GP": 7,
         "TotalGamesChecked": 8,
-        "total_games_scheduled": 20,
+        "total_games_scheduled": 19,
         "wins": 7,
         "losses": 1,
         "win_pct": 0.875,
@@ -159869,15 +159887,6 @@
                 "result": "L",
                 "team_score": 47,
                 "opp_score": 57
-            },
-            {
-                "game_id": "e53a0755-c5ff-41fb-b10e-1279d17db835",
-                "date": "2027-01-02",
-                "opponent_team_id": "nv/las-vegas/mater-academy-east-las-vegas-knights/basketball/girls",
-                "opponent_name": "Mater Academy East Las Vegas Knights",
-                "result": "scheduled",
-                "team_score": null,
-                "opp_score": null
             },
             {
                 "game_id": "fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
