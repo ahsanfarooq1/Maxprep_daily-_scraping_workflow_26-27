@@ -2823,7 +2823,7 @@
         "team_name": "Montgomery Catholic Knights",
         "city": "Montgomery",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Moody Blue Devils",
@@ -24915,7 +24915,7 @@
         "team_name": "Rocky Bayou Christian Knights",
         "city": "Niceville",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Royal Palm Beach Wildcats",
@@ -27477,7 +27477,7 @@
         "team_name": "Harlem Bulldogs",
         "city": "Harlem",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Harris County Tigers",
@@ -44037,7 +44037,7 @@
         "team_name": "Leslie County Eagles",
         "city": "Hyden",
         "state": "KY",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Letcher County Central Cougars Lady Cougars",
@@ -60099,7 +60099,7 @@
         "team_name": "Cassville Wildcats",
         "city": "Cassville",
         "state": "MO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Center Place Golden Eagles",
@@ -64725,7 +64725,7 @@
         "team_name": "Pine Grove Panthers",
         "city": "Ripley",
         "state": "MS",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Piney Woods Tornadoes",
@@ -66513,7 +66513,7 @@
         "team_name": "Ashe County Huskies",
         "city": "West Jefferson",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Asheboro Blue Comets",
@@ -112119,7 +112119,7 @@
         "team_name": "Parkland Matadors",
         "city": "El Paso",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Pasadena Eagles",
@@ -125871,7 +125871,7 @@
         "team_name": "Tolsia Rebels",
         "city": "Fort Gay",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Tri County Homeschool Crusaders",

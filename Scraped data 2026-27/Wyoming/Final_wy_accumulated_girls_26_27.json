@@ -934,7 +934,7 @@
         "losses": 2,
         "win_pct": 0.6,
         "power_score": 0.37,
-        "power_rank": 25,
+        "power_rank": 24,
         "power_games": 5,
         "win_pct_vs_similar": 1.0,
         "power_rating": -1.22,
@@ -944,10 +944,10 @@
         "power_rating_pct": 39.2,
         "mp_rank_state": 21,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.15,
-        "mp_strength": -8.4968,
+        "mp_rating": -2.16,
+        "mp_strength": -8.5113,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -1275,13 +1275,13 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 6,
+        "TotalGamesChecked": 7,
         "total_games_scheduled": 18,
         "wins": 4,
         "losses": 2,
         "win_pct": 0.667,
         "power_score": 0.54,
-        "power_rank": 23,
+        "power_rank": 22,
         "power_games": 6,
         "win_pct_vs_similar": 1.0,
         "power_rating": 4.74,
@@ -1289,12 +1289,12 @@
         "power_basis": "size_and_results",
         "power_confidence": "medium",
         "power_rating_pct": 65.6,
-        "mp_rank_state": 11,
+        "mp_rank_state": 10,
         "mp_rank_state_total": 33,
         "mp_rating": 8.63,
-        "mp_strength": 5.2428,
+        "mp_strength": 5.2338,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -2041,12 +2041,12 @@
         "power_basis": "size_and_results",
         "power_confidence": "medium",
         "power_rating_pct": 85.5,
-        "mp_rank_state": 6,
+        "mp_rank_state": 5,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.67,
-        "mp_strength": 4.8848,
+        "mp_rating": 10.66,
+        "mp_strength": 4.8659,
         "mp_record": "5-2-0",
-        "mp_updated": "2026-12-24T01:55:42",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -2345,15 +2345,15 @@
         "wins": 0,
         "losses": 2,
         "win_pct": 0.0,
-        "power_score": -7.7,
+        "power_score": -8.95,
         "power_rank": null,
         "power_games": 2,
         "win_pct_vs_similar": 0.0,
-        "power_rating": -1.36,
-        "power_performance": -9.36,
+        "power_rating": -2.78,
+        "power_performance": -10.78,
         "power_basis": "size_and_results",
         "power_confidence": "low",
-        "power_rating_pct": 38.6,
+        "power_rating_pct": 32.6,
         "mp_rank_state": null,
         "mp_rank_state_total": null,
         "mp_rating": null,
@@ -2577,7 +2577,7 @@
         "wins": 0,
         "losses": 2,
         "win_pct": 0.0,
-        "power_score": -2.78,
+        "power_score": -2.79,
         "power_rank": null,
         "power_games": 2,
         "win_pct_vs_similar": null,
@@ -2782,15 +2782,15 @@
         "wins": 0,
         "losses": 1,
         "win_pct": 0.0,
-        "power_score": 0.28,
+        "power_score": -1.24,
         "power_rank": null,
         "power_games": 1,
         "win_pct_vs_similar": 0.0,
-        "power_rating": 7.71,
-        "power_performance": -0.29,
+        "power_rating": 5.99,
+        "power_performance": -2.01,
         "power_basis": "size_and_results",
         "power_confidence": "low",
-        "power_rating_pct": 77.0,
+        "power_rating_pct": 70.7,
         "mp_rank_state": null,
         "mp_rank_state_total": null,
         "mp_rating": null,
@@ -3246,7 +3246,7 @@
         "wins": 1,
         "losses": 3,
         "win_pct": 0.25,
-        "power_score": -2.27,
+        "power_score": -2.28,
         "power_rank": 31,
         "power_games": 4,
         "win_pct_vs_similar": 0.5,
@@ -3464,13 +3464,13 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 4,
+        "TotalGamesChecked": 5,
         "total_games_scheduled": 11,
         "wins": 1,
         "losses": 2,
         "win_pct": 0.333,
         "power_score": -0.72,
-        "power_rank": 29,
+        "power_rank": 28,
         "power_games": 3,
         "win_pct_vs_similar": 0.0,
         "power_rating": 5.16,
@@ -3648,7 +3648,7 @@
         "losses": 2,
         "win_pct": 0.714,
         "power_score": 5.31,
-        "power_rank": 10,
+        "power_rank": 9,
         "power_games": 7,
         "win_pct_vs_similar": 1.0,
         "power_rating": 6.33,
@@ -3656,12 +3656,12 @@
         "power_basis": "size_and_results",
         "power_confidence": "medium",
         "power_rating_pct": 72.0,
-        "mp_rank_state": 10,
+        "mp_rank_state": 9,
         "mp_rank_state_total": 33,
-        "mp_rating": 8.65,
-        "mp_strength": 1.8436,
+        "mp_rating": 8.64,
+        "mp_strength": 1.83,
         "mp_record": "5-2-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -3826,7 +3826,7 @@
         "losses": 2,
         "win_pct": 0.714,
         "power_score": 2.9,
-        "power_rank": 18,
+        "power_rank": 17,
         "power_games": 7,
         "win_pct_vs_similar": 0.75,
         "power_rating": 2.53,
@@ -3836,10 +3836,10 @@
         "power_rating_pct": 56.0,
         "mp_rank_state": 13,
         "mp_rank_state_total": 33,
-        "mp_rating": 3.65,
-        "mp_strength": -4.7846,
+        "mp_rating": 3.64,
+        "mp_strength": -4.791,
         "mp_record": "5-2-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -4058,7 +4058,7 @@
         "losses": 2,
         "win_pct": 0.5,
         "power_score": 2.7,
-        "power_rank": 19,
+        "power_rank": 18,
         "power_games": 4,
         "win_pct_vs_similar": null,
         "power_rating": 5.03,
@@ -4292,9 +4292,9 @@
         "mp_rank_state": 1,
         "mp_rank_state_total": 33,
         "mp_rating": 21.66,
-        "mp_strength": 9.064,
+        "mp_strength": 9.061,
         "mp_record": "5-0-0",
-        "mp_updated": "2026-12-24T01:55:42",
+        "mp_updated": "2026-12-28T01:55:38",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -4480,20 +4480,20 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 3,
+        "TotalGamesChecked": 4,
         "total_games_scheduled": 18,
         "wins": 1,
         "losses": 2,
         "win_pct": 0.333,
-        "power_score": -4.63,
-        "power_rank": 39,
+        "power_score": -5.69,
+        "power_rank": 42,
         "power_games": 3,
         "win_pct_vs_similar": 0.0,
-        "power_rating": 1.3,
-        "power_performance": -6.7,
+        "power_rating": 0.1,
+        "power_performance": -7.9,
         "power_basis": "size_and_results",
         "power_confidence": "medium",
-        "power_rating_pct": 50.5,
+        "power_rating_pct": 45.0,
         "mp_rank_state": null,
         "mp_rank_state_total": null,
         "mp_rating": null,
@@ -4961,9 +4961,9 @@
         "mp_rank_state": 27,
         "mp_rank_state_total": 33,
         "mp_rating": -7.82,
-        "mp_strength": 3.4763,
+        "mp_strength": 3.475,
         "mp_record": "1-5-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:41",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -5174,10 +5174,10 @@
         "power_rating_pct": 12.2,
         "mp_rank_state": 31,
         "mp_rank_state_total": 33,
-        "mp_rating": -13.04,
-        "mp_strength": -2.8298,
+        "mp_rating": -13.06,
+        "mp_strength": -2.8498,
         "mp_record": "1-6-0",
-        "mp_updated": "2026-12-24T01:55:45",
+        "mp_updated": "2026-12-28T01:55:41",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -5405,7 +5405,7 @@
         "losses": 3,
         "win_pct": 0.5,
         "power_score": 0.51,
-        "power_rank": 24,
+        "power_rank": 23,
         "power_games": 6,
         "win_pct_vs_similar": 0.5,
         "power_rating": -1.09,
@@ -5416,9 +5416,9 @@
         "mp_rank_state": 20,
         "mp_rank_state_total": 33,
         "mp_rating": -0.73,
-        "mp_strength": -1.8154,
+        "mp_strength": -1.8163,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -6383,10 +6383,10 @@
         "power_rating_pct": 8.1,
         "mp_rank_state": 28,
         "mp_rank_state_total": 33,
-        "mp_rating": -9,
-        "mp_strength": 1.4941,
+        "mp_rating": -9.01,
+        "mp_strength": 1.4873,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:41",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -6535,9 +6535,9 @@
         "mp_rank_state": 29,
         "mp_rank_state_total": 33,
         "mp_rating": -9.97,
-        "mp_strength": -5.535,
+        "mp_strength": -5.5391,
         "mp_record": "2-5-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:41",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -7384,7 +7384,7 @@
         "losses": 1,
         "win_pct": 0.667,
         "power_score": 0.77,
-        "power_rank": 22,
+        "power_rank": 21,
         "power_games": 3,
         "win_pct_vs_similar": 1.0,
         "power_rating": -1.45,
@@ -7556,8 +7556,8 @@
         "power_rank": null,
         "power_games": 1,
         "win_pct_vs_similar": 1.0,
-        "power_rating": 10.35,
-        "power_performance": 6.35,
+        "power_rating": 10.34,
+        "power_performance": 6.34,
         "power_basis": "size_and_results",
         "power_confidence": "low",
         "power_rating_pct": 85.1,
@@ -7802,15 +7802,15 @@
         "wins": 3,
         "losses": 0,
         "win_pct": 1.0,
-        "power_score": 11.09,
+        "power_score": 11.03,
         "power_rank": 2,
         "power_games": 3,
         "win_pct_vs_similar": 1.0,
-        "power_rating": 15.66,
-        "power_performance": 11.66,
+        "power_rating": 15.6,
+        "power_performance": 11.6,
         "power_basis": "size_and_results",
         "power_confidence": "medium",
-        "power_rating_pct": 95.0,
+        "power_rating_pct": 94.9,
         "mp_rank_state": null,
         "mp_rank_state_total": null,
         "mp_rating": null,
@@ -8331,10 +8331,10 @@
         "power_rating_pct": 4.4,
         "mp_rank_state": 32,
         "mp_rank_state_total": 33,
-        "mp_rating": -14.03,
-        "mp_strength": -1.7801,
+        "mp_rating": -14.04,
+        "mp_strength": -1.7887,
         "mp_record": "1-6-0",
-        "mp_updated": "2026-12-24T01:55:45",
+        "mp_updated": "2026-12-28T01:55:41",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -8791,15 +8791,15 @@
         "wins": 2,
         "losses": 0,
         "win_pct": 1.0,
-        "power_score": 10.0,
+        "power_score": 9.82,
         "power_rank": null,
         "power_games": 2,
         "win_pct_vs_similar": null,
-        "power_rating": 15.64,
-        "power_performance": 11.64,
+        "power_rating": 15.44,
+        "power_performance": 11.44,
         "power_basis": "size_and_results",
         "power_confidence": "low",
-        "power_rating_pct": 95.0,
+        "power_rating_pct": 94.7,
         "mp_rank_state": null,
         "mp_rank_state_total": null,
         "mp_rating": null,
@@ -9289,21 +9289,21 @@
         "wins": 1,
         "losses": 4,
         "win_pct": 0.2,
-        "power_score": -5.37,
-        "power_rank": 42,
+        "power_score": -5.64,
+        "power_rank": 41,
         "power_games": 5,
         "win_pct_vs_similar": null,
-        "power_rating": -1.56,
-        "power_performance": -1.56,
+        "power_rating": -1.86,
+        "power_performance": -1.86,
         "power_basis": "size_and_results",
         "power_confidence": "medium",
-        "power_rating_pct": 37.7,
+        "power_rating_pct": 36.4,
         "mp_rank_state": 26,
         "mp_rank_state_total": 33,
-        "mp_rating": -5.6,
-        "mp_strength": 6.001,
+        "mp_rating": -6.23,
+        "mp_strength": 5.0597,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -9600,15 +9600,15 @@
         "wins": 3,
         "losses": 1,
         "win_pct": 0.75,
-        "power_score": 5.38,
-        "power_rank": 9,
+        "power_score": 4.93,
+        "power_rank": 13,
         "power_games": 4,
         "win_pct_vs_similar": 1.0,
-        "power_rating": 12.14,
-        "power_performance": 4.14,
+        "power_rating": 11.62,
+        "power_performance": 3.62,
         "power_basis": "size_and_results",
         "power_confidence": "medium",
-        "power_rating_pct": 89.3,
+        "power_rating_pct": 88.2,
         "mp_rank_state": null,
         "mp_rank_state_total": null,
         "mp_rating": null,
@@ -9870,10 +9870,10 @@
         "power_rating_pct": 18.2,
         "mp_rank_state": 30,
         "mp_rank_state_total": 33,
-        "mp_rating": -13,
-        "mp_strength": 2.8985,
+        "mp_rating": -13.01,
+        "mp_strength": 2.8861,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45",
+        "mp_updated": "2026-12-28T01:55:41",
         "MPG": 0.0,
         "PPG": 0.0,
         "DEFR": 0.0,
@@ -10131,12 +10131,12 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 0,
-        "TotalGamesChecked": 3,
+        "TotalGamesChecked": 4,
         "total_games_scheduled": 14,
         "wins": 3,
         "losses": 0,
         "win_pct": 1.0,
-        "power_score": 8.11,
+        "power_score": 8.1,
         "power_rank": 5,
         "power_games": 3,
         "win_pct_vs_similar": null,
@@ -10342,7 +10342,7 @@
         "losses": 1,
         "win_pct": 0.667,
         "power_score": 5.25,
-        "power_rank": 13,
+        "power_rank": 12,
         "power_games": 3,
         "win_pct_vs_similar": null,
         "power_rating": 6.73,
@@ -10555,15 +10555,15 @@
         "wins": 0,
         "losses": 1,
         "win_pct": 0.0,
-        "power_score": -8.46,
+        "power_score": -8.55,
         "power_rank": null,
         "power_games": 1,
         "win_pct_vs_similar": null,
-        "power_rating": -2.79,
-        "power_performance": -10.79,
+        "power_rating": -2.89,
+        "power_performance": -10.89,
         "power_basis": "size_and_results",
         "power_confidence": "low",
-        "power_rating_pct": 32.5,
+        "power_rating_pct": 32.1,
         "mp_rank_state": null,
         "mp_rank_state_total": null,
         "mp_rating": null,
@@ -10875,7 +10875,7 @@
         "wins": 1,
         "losses": 1,
         "win_pct": 0.5,
-        "power_score": 2.71,
+        "power_score": 2.7,
         "power_rank": null,
         "power_games": 2,
         "win_pct_vs_similar": 0.5,
@@ -11688,7 +11688,7 @@
         "losses": 1,
         "win_pct": 0.8,
         "power_score": 3.37,
-        "power_rank": 15,
+        "power_rank": 14,
         "power_games": 5,
         "win_pct_vs_similar": null,
         "power_rating": 3.89,
@@ -11698,10 +11698,10 @@
         "power_rating_pct": 62.0,
         "mp_rank_state": 12,
         "mp_rank_state_total": 33,
-        "mp_rating": 4.62,
-        "mp_strength": -6.6874,
+        "mp_rating": 4.6,
+        "mp_strength": -6.7132,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 38.0,
         "DEFR": 9.0,
@@ -11963,10 +11963,10 @@
         },
         "mp_rank_state": 12,
         "mp_rank_state_total": 33,
-        "mp_rating": 4.62,
-        "mp_strength": -6.6874,
+        "mp_rating": 4.6,
+        "mp_strength": -6.7132,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/mountain-view/mountain-view-buffalos/basketball/girls",
@@ -12032,10 +12032,10 @@
         },
         "mp_rank_state": 12,
         "mp_rank_state_total": 33,
-        "mp_rating": 4.62,
-        "mp_strength": -6.6874,
+        "mp_rating": 4.6,
+        "mp_strength": -6.7132,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/mountain-view/mountain-view-buffalos/basketball/girls",
@@ -12101,10 +12101,10 @@
         },
         "mp_rank_state": 12,
         "mp_rank_state_total": 33,
-        "mp_rating": 4.62,
-        "mp_strength": -6.6874,
+        "mp_rating": 4.6,
+        "mp_strength": -6.7132,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/mountain-view/mountain-view-buffalos/basketball/girls",
@@ -12170,10 +12170,10 @@
         },
         "mp_rank_state": 12,
         "mp_rank_state_total": 33,
-        "mp_rating": 4.62,
-        "mp_strength": -6.6874,
+        "mp_rating": 4.6,
+        "mp_strength": -6.7132,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/mountain-view/mountain-view-buffalos/basketball/girls",
@@ -12239,10 +12239,10 @@
         },
         "mp_rank_state": 12,
         "mp_rank_state_total": 33,
-        "mp_rating": 4.62,
-        "mp_strength": -6.6874,
+        "mp_rating": 4.6,
+        "mp_strength": -6.7132,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/mountain-view/mountain-view-buffalos/basketball/girls",
@@ -12308,10 +12308,10 @@
         },
         "mp_rank_state": 12,
         "mp_rank_state_total": 33,
-        "mp_rating": 4.62,
-        "mp_strength": -6.6874,
+        "mp_rating": 4.6,
+        "mp_strength": -6.7132,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/mountain-view/mountain-view-buffalos/basketball/girls",
@@ -12377,10 +12377,10 @@
         },
         "mp_rank_state": 12,
         "mp_rank_state_total": 33,
-        "mp_rating": 4.62,
-        "mp_strength": -6.6874,
+        "mp_rating": 4.6,
+        "mp_strength": -6.7132,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/mountain-view/mountain-view-buffalos/basketball/girls",
@@ -12446,10 +12446,10 @@
         },
         "mp_rank_state": 12,
         "mp_rank_state_total": 33,
-        "mp_rating": 4.62,
-        "mp_strength": -6.6874,
+        "mp_rating": 4.6,
+        "mp_strength": -6.7132,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -12469,7 +12469,7 @@
         "losses": 1,
         "win_pct": 0.8,
         "power_score": 5.25,
-        "power_rank": 12,
+        "power_rank": 11,
         "power_games": 5,
         "win_pct_vs_similar": 1.0,
         "power_rating": 4.36,
@@ -12477,12 +12477,12 @@
         "power_basis": "size_and_results",
         "power_confidence": "medium",
         "power_rating_pct": 64.0,
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42",
+        "mp_updated": "2026-12-28T01:55:38",
         "MPG": 0.0,
         "PPG": 26.0,
         "DEFR": 14.7,
@@ -12724,12 +12724,12 @@
             "Stl": 1.5,
             "Blk": 0.0
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -12793,12 +12793,12 @@
             "Stl": 1.2,
             "Blk": 0.0
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -12862,12 +12862,12 @@
             "Stl": 5.6,
             "Blk": 0.0
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -12931,12 +12931,12 @@
             "Stl": 0.0,
             "Blk": 0.0
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -13000,12 +13000,12 @@
             "Stl": 1.6,
             "Blk": 0.0
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -13069,12 +13069,12 @@
             "Stl": 1.0,
             "Blk": 1.0
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -13138,12 +13138,12 @@
             "Stl": 4.5,
             "Blk": 0.7
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -13207,12 +13207,12 @@
             "Stl": 1.1,
             "Blk": 2.1
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -13276,12 +13276,12 @@
             "Stl": 0.0,
             "Blk": 0.0
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/burlington/burlington-huskies/basketball/girls",
@@ -13345,12 +13345,12 @@
             "Stl": 0.0,
             "Blk": 0.0
         },
-        "mp_rank_state": 5,
+        "mp_rank_state": 4,
         "mp_rank_state_total": 33,
         "mp_rating": 11.05,
-        "mp_strength": 3.6214,
+        "mp_strength": 3.618,
         "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/lyman/lyman-eagles/basketball/girls",
@@ -13370,7 +13370,7 @@
         "losses": 2,
         "win_pct": 0.6,
         "power_score": 3.05,
-        "power_rank": 17,
+        "power_rank": 16,
         "power_games": 5,
         "win_pct_vs_similar": null,
         "power_rating": 4.33,
@@ -13380,10 +13380,10 @@
         "power_rating_pct": 63.9,
         "mp_rank_state": 18,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.88,
-        "mp_strength": -2.4467,
+        "mp_rating": 1.86,
+        "mp_strength": -2.4748,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 34.5,
         "DEFR": 20.5,
@@ -13654,10 +13654,10 @@
         },
         "mp_rank_state": 18,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.88,
-        "mp_strength": -2.4467,
+        "mp_rating": 1.86,
+        "mp_strength": -2.4748,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/lyman/lyman-eagles/basketball/girls",
@@ -13723,10 +13723,10 @@
         },
         "mp_rank_state": 18,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.88,
-        "mp_strength": -2.4467,
+        "mp_rating": 1.86,
+        "mp_strength": -2.4748,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/lyman/lyman-eagles/basketball/girls",
@@ -13792,10 +13792,10 @@
         },
         "mp_rank_state": 18,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.88,
-        "mp_strength": -2.4467,
+        "mp_rating": 1.86,
+        "mp_strength": -2.4748,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/lyman/lyman-eagles/basketball/girls",
@@ -13861,10 +13861,10 @@
         },
         "mp_rank_state": 18,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.88,
-        "mp_strength": -2.4467,
+        "mp_rating": 1.86,
+        "mp_strength": -2.4748,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/lyman/lyman-eagles/basketball/girls",
@@ -13930,10 +13930,10 @@
         },
         "mp_rank_state": 18,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.88,
-        "mp_strength": -2.4467,
+        "mp_rating": 1.86,
+        "mp_strength": -2.4748,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/lyman/lyman-eagles/basketball/girls",
@@ -13999,10 +13999,10 @@
         },
         "mp_rank_state": 18,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.88,
-        "mp_strength": -2.4467,
+        "mp_rating": 1.86,
+        "mp_strength": -2.4748,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/lyman/lyman-eagles/basketball/girls",
@@ -14068,10 +14068,10 @@
         },
         "mp_rank_state": 18,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.88,
-        "mp_strength": -2.4467,
+        "mp_rating": 1.86,
+        "mp_strength": -2.4748,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14101,10 +14101,10 @@
         "power_rating_pct": 44.3,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 47.3,
         "DEFR": 14.5,
@@ -14372,10 +14372,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14435,10 +14435,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14498,10 +14498,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14561,10 +14561,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14624,10 +14624,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14687,10 +14687,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14750,10 +14750,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14813,10 +14813,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14876,10 +14876,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -14939,10 +14939,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -15002,10 +15002,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -15065,10 +15065,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/gillette/campbell-county-camels/basketball/girls",
@@ -15128,10 +15128,10 @@
         "Per_32": null,
         "mp_rank_state": 23,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.32,
-        "mp_strength": 7.7749,
+        "mp_rating": -3.34,
+        "mp_strength": 7.7526,
         "mp_record": "1-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/hulett/hulett-red-devils/basketball/girls",
@@ -15826,12 +15826,12 @@
         "power_basis": "size_and_results",
         "power_confidence": "medium",
         "power_rating_pct": 69.2,
-        "mp_rank_state": 9,
+        "mp_rank_state": 8,
         "mp_rank_state_total": 33,
         "mp_rating": 9.35,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 6.0,
         "DEFR": 2.0,
@@ -16037,12 +16037,12 @@
             "Stl": 2.9,
             "Blk": 0.0
         },
-        "mp_rank_state": 9,
+        "mp_rank_state": 8,
         "mp_rank_state_total": 33,
         "mp_rating": 9.35,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/greybull/greybull-buffaloes/basketball/girls",
@@ -16106,12 +16106,12 @@
             "Stl": 8.0,
             "Blk": 0.0
         },
-        "mp_rank_state": 9,
+        "mp_rank_state": 8,
         "mp_rank_state_total": 33,
         "mp_rating": 9.35,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "3-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -16131,7 +16131,7 @@
         "losses": 3,
         "win_pct": 0.5,
         "power_score": 0.16,
-        "power_rank": 26,
+        "power_rank": 25,
         "power_games": 6,
         "win_pct_vs_similar": null,
         "power_rating": 0.51,
@@ -16141,10 +16141,10 @@
         "power_rating_pct": 46.9,
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 40.0,
         "DEFR": 16.2,
@@ -16424,10 +16424,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -16493,10 +16493,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -16562,10 +16562,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -16631,10 +16631,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -16700,10 +16700,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -16769,10 +16769,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -16838,10 +16838,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -16907,10 +16907,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -16976,10 +16976,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -17039,10 +17039,10 @@
         "Per_32": null,
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/pine-bluffs/pine-bluffs-hornets/basketball/girls",
@@ -17108,10 +17108,10 @@
         },
         "mp_rank_state": 17,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.94,
-        "mp_strength": 3.0286,
+        "mp_rating": 1.93,
+        "mp_strength": 3.0232,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -17141,10 +17141,10 @@
         "power_rating_pct": 81.0,
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42",
+        "mp_updated": "2026-12-28T01:55:38",
         "MPG": 0.0,
         "PPG": 69.0,
         "DEFR": 19.0,
@@ -17388,10 +17388,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -17457,10 +17457,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -17526,10 +17526,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -17595,10 +17595,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -17664,10 +17664,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -17733,10 +17733,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -17802,10 +17802,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -17871,10 +17871,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -17940,10 +17940,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -18009,10 +18009,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/shoshoni/shoshoni-wranglers/basketball/girls",
@@ -18078,10 +18078,10 @@
         },
         "mp_rank_state": 2,
         "mp_rank_state_total": 33,
-        "mp_rating": 14.66,
-        "mp_strength": -1.1669,
+        "mp_rating": 14.65,
+        "mp_strength": -1.1713,
         "mp_record": "6-0-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/ten-sleep/ten-sleep-pioneers/basketball/girls",
@@ -18762,26 +18762,26 @@
         "record_type": "team_total",
         "Name": "Season Totals",
         "GP": 3,
-        "TotalGamesChecked": 4,
-        "total_games_scheduled": 15,
+        "TotalGamesChecked": 7,
+        "total_games_scheduled": 16,
         "wins": 4,
-        "losses": 1,
-        "win_pct": 0.8,
-        "power_score": 3.83,
-        "power_rank": 14,
-        "power_games": 5,
-        "win_pct_vs_similar": 0.75,
-        "power_rating": 10.43,
-        "power_performance": 2.43,
+        "losses": 3,
+        "win_pct": 0.571,
+        "power_score": -0.72,
+        "power_rank": 29,
+        "power_games": 7,
+        "win_pct_vs_similar": 0.5,
+        "power_rating": 5.27,
+        "power_performance": -2.73,
         "power_basis": "size_and_results",
         "power_confidence": "medium",
-        "power_rating_pct": 85.3,
-        "mp_rank_state": 4,
+        "power_rating_pct": 67.8,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42",
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 65.3,
         "DEFR": 16.3,
@@ -18868,9 +18868,9 @@
                 "date": "2026-12-19",
                 "opponent_team_id": "or/albany/west-albany-bulldogs/basketball/girls",
                 "opponent_name": "West Albany Bulldogs",
-                "result": "no_result",
-                "team_score": null,
-                "opp_score": null
+                "result": "L",
+                "team_score": 65,
+                "opp_score": 84
             },
             {
                 "game_id": "bd045170-ffd5-4cd9-b8b2-a55038b49512",
@@ -18880,6 +18880,15 @@
                 "result": "L",
                 "team_score": 48,
                 "opp_score": 69
+            },
+            {
+                "game_id": "8070f508-547a-4760-be08-057c30a041dc",
+                "date": "2026-12-22",
+                "opponent_team_id": "ok/newcastle/newcastle-racers/basketball/girls",
+                "opponent_name": "Newcastle Racers",
+                "result": "L",
+                "team_score": 44,
+                "opp_score": 64
             },
             {
                 "game_id": "0a317b56-4be4-4173-b39d-2cbee95d87d8",
@@ -19020,12 +19029,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19083,12 +19092,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19146,12 +19155,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19209,12 +19218,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19272,12 +19281,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19335,12 +19344,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19398,12 +19407,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19461,12 +19470,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19524,12 +19533,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19587,12 +19596,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19650,12 +19659,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/laramie/laramie-plainsmen/basketball/girls",
@@ -19713,12 +19722,12 @@
         "DD": 0,
         "TD": 0,
         "Per_32": null,
-        "mp_rank_state": 4,
+        "mp_rank_state": 11,
         "mp_rank_state_total": 33,
-        "mp_rating": 12.31,
-        "mp_strength": 5.239,
-        "mp_record": "4-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_rating": 7,
+        "mp_strength": 7.1445,
+        "mp_record": "4-3-0",
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -19737,21 +19746,21 @@
         "wins": 3,
         "losses": 4,
         "win_pct": 0.429,
-        "power_score": -0.26,
-        "power_rank": 27,
+        "power_score": -0.27,
+        "power_rank": 26,
         "power_games": 7,
         "win_pct_vs_similar": 0.0,
-        "power_rating": 1.04,
-        "power_performance": -2.96,
+        "power_rating": 1.03,
+        "power_performance": -2.97,
         "power_basis": "size_and_results",
         "power_confidence": "medium",
-        "power_rating_pct": 49.3,
+        "power_rating_pct": 49.2,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 35.5,
         "DEFR": 17.8,
@@ -20028,10 +20037,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20091,10 +20100,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20154,10 +20163,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20217,10 +20226,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20280,10 +20289,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20343,10 +20352,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20406,10 +20415,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20469,10 +20478,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20532,10 +20541,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20595,10 +20604,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20658,10 +20667,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20721,10 +20730,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/burns/burns-broncs/basketball/girls",
@@ -20784,10 +20793,10 @@
         "Per_32": null,
         "mp_rank_state": 16,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.06,
-        "mp_strength": 6.6876,
+        "mp_rating": 2.03,
+        "mp_strength": 6.647,
         "mp_record": "3-4-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -20807,20 +20816,20 @@
         "losses": 2,
         "win_pct": 0.667,
         "power_score": 3.08,
-        "power_rank": 16,
+        "power_rank": 15,
         "power_games": 6,
         "win_pct_vs_similar": 0.333,
-        "power_rating": 7.42,
-        "power_performance": 3.42,
+        "power_rating": 7.41,
+        "power_performance": 3.41,
         "power_basis": "size_and_results",
         "power_confidence": "medium",
         "power_rating_pct": 76.0,
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 30.2,
         "DEFR": 11.3,
@@ -21098,12 +21107,12 @@
             "Stl": 5.6,
             "Blk": 0.0
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21167,12 +21176,12 @@
             "Stl": 0.0,
             "Blk": 0.0
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21236,12 +21245,12 @@
             "Stl": 2.5,
             "Blk": 0.3
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21305,12 +21314,12 @@
             "Stl": 1.3,
             "Blk": 0.0
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21374,12 +21383,12 @@
             "Stl": 3.3,
             "Blk": 0.0
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21443,12 +21452,12 @@
             "Stl": 0.0,
             "Blk": 0.0
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21512,12 +21521,12 @@
             "Stl": 3.7,
             "Blk": 0.0
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21581,12 +21590,12 @@
             "Stl": 0.5,
             "Blk": 0.0
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21650,12 +21659,12 @@
             "Stl": 0.0,
             "Blk": 0.0
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21719,12 +21728,12 @@
             "Stl": 0.0,
             "Blk": 0.0
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/douglas/douglas-bearcats/basketball/girls",
@@ -21788,12 +21797,12 @@
             "Stl": 0.0,
             "Blk": 2.5
         },
-        "mp_rank_state": 8,
+        "mp_rank_state": 7,
         "mp_rank_state_total": 33,
-        "mp_rating": 9.6,
-        "mp_strength": 7.0203,
+        "mp_rating": 9.56,
+        "mp_strength": 6.9689,
         "mp_record": "4-2-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -21821,12 +21830,12 @@
         "power_basis": "size_and_results",
         "power_confidence": "medium",
         "power_rating_pct": 84.2,
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 19.0,
         "DEFR": 9.6,
@@ -22113,12 +22122,12 @@
             "Stl": 9.1,
             "Blk": 0.0
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22182,12 +22191,12 @@
             "Stl": 5.9,
             "Blk": 0.0
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22251,12 +22260,12 @@
             "Stl": 1.2,
             "Blk": 0.0
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22320,12 +22329,12 @@
             "Stl": 1.7,
             "Blk": 0.0
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22389,12 +22398,12 @@
             "Stl": 7.4,
             "Blk": 0.0
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22458,12 +22467,12 @@
             "Stl": 3.6,
             "Blk": 0.0
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22527,12 +22536,12 @@
             "Stl": 1.5,
             "Blk": 1.5
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22596,12 +22605,12 @@
             "Stl": 5.6,
             "Blk": 2.8
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22665,12 +22674,12 @@
             "Stl": 2.1,
             "Blk": 0.5
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22734,12 +22743,12 @@
             "Stl": 4.2,
             "Blk": 0.0
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22803,12 +22812,12 @@
             "Stl": 2.0,
             "Blk": 0.0
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22872,12 +22881,12 @@
             "Stl": 4.4,
             "Blk": 0.0
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lingle/lingle-fort-laramie-doggers/basketball/girls",
@@ -22941,12 +22950,12 @@
             "Stl": 2.2,
             "Blk": 1.1
         },
-        "mp_rank_state": 7,
+        "mp_rank_state": 6,
         "mp_rank_state_total": 33,
-        "mp_rating": 10.56,
-        "mp_strength": -0.7465,
+        "mp_rating": 10.55,
+        "mp_strength": -0.7597,
         "mp_record": "6-1-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/lovell/lovell-bulldogs/basketball/girls",
@@ -22976,10 +22985,10 @@
         "power_rating_pct": 84.0,
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42",
+        "mp_updated": "2026-12-28T01:55:38",
         "MPG": 0.0,
         "PPG": 14.7,
         "DEFR": 5.7,
@@ -23205,10 +23214,10 @@
         },
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/lovell/lovell-bulldogs/basketball/girls",
@@ -23274,10 +23283,10 @@
         },
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/lovell/lovell-bulldogs/basketball/girls",
@@ -23343,10 +23352,10 @@
         },
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/lovell/lovell-bulldogs/basketball/girls",
@@ -23412,10 +23421,10 @@
         },
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/lovell/lovell-bulldogs/basketball/girls",
@@ -23481,10 +23490,10 @@
         },
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/lovell/lovell-bulldogs/basketball/girls",
@@ -23550,10 +23559,10 @@
         },
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/lovell/lovell-bulldogs/basketball/girls",
@@ -23619,10 +23628,10 @@
         },
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/lovell/lovell-bulldogs/basketball/girls",
@@ -23688,10 +23697,10 @@
         },
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/lovell/lovell-bulldogs/basketball/girls",
@@ -23757,10 +23766,10 @@
         },
         "mp_rank_state": 3,
         "mp_rank_state_total": 33,
-        "mp_rating": 13.02,
-        "mp_strength": 2.6949,
+        "mp_rating": 12.99,
+        "mp_strength": 2.6543,
         "mp_record": "5-1-0",
-        "mp_updated": "2026-12-24T01:55:42"
+        "mp_updated": "2026-12-28T01:55:38"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -23791,9 +23800,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45",
+        "mp_updated": "2026-12-28T01:55:41",
         "MPG": 0.0,
         "PPG": 8.7,
         "DEFR": 11.7,
@@ -24074,9 +24083,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -24143,9 +24152,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -24212,9 +24221,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -24281,9 +24290,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -24350,9 +24359,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -24419,9 +24428,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -24488,9 +24497,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -24557,9 +24566,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -24626,9 +24635,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/meeteetse/meeteetse-longhorns/basketball/girls",
@@ -24695,9 +24704,9 @@
         "mp_rank_state": 33,
         "mp_rank_state_total": 33,
         "mp_rating": -14.7,
-        "mp_strength": 1.5002,
+        "mp_strength": 1.4958,
         "mp_record": "0-6-0",
-        "mp_updated": "2026-12-24T01:55:45"
+        "mp_updated": "2026-12-28T01:55:41"
     },
     {
         "team_id": "wy/newcastle/newcastle-dogies/basketball/girls",
@@ -24728,9 +24737,9 @@
         "mp_rank_state": 25,
         "mp_rank_state_total": 33,
         "mp_rating": -5.38,
-        "mp_strength": 0.9457,
+        "mp_strength": 0.9428,
         "mp_record": "1-3-1",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 12.0,
         "DEFR": 2.0,
@@ -24993,9 +25002,9 @@
         "mp_rank_state": 25,
         "mp_rank_state_total": 33,
         "mp_rating": -5.38,
-        "mp_strength": 0.9457,
+        "mp_strength": 0.9428,
         "mp_record": "1-3-1",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/newcastle/newcastle-dogies/basketball/girls",
@@ -25062,9 +25071,9 @@
         "mp_rank_state": 25,
         "mp_rank_state_total": 33,
         "mp_rating": -5.38,
-        "mp_strength": 0.9457,
+        "mp_strength": 0.9428,
         "mp_record": "1-3-1",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/newcastle/newcastle-dogies/basketball/girls",
@@ -25131,9 +25140,9 @@
         "mp_rank_state": 25,
         "mp_rank_state_total": 33,
         "mp_rating": -5.38,
-        "mp_strength": 0.9457,
+        "mp_strength": 0.9428,
         "mp_record": "1-3-1",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/newcastle/newcastle-dogies/basketball/girls",
@@ -25200,9 +25209,9 @@
         "mp_rank_state": 25,
         "mp_rank_state_total": 33,
         "mp_rating": -5.38,
-        "mp_strength": 0.9457,
+        "mp_strength": 0.9428,
         "mp_record": "1-3-1",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/newcastle/newcastle-dogies/basketball/girls",
@@ -25269,9 +25278,9 @@
         "mp_rank_state": 25,
         "mp_rank_state_total": 33,
         "mp_rating": -5.38,
-        "mp_strength": 0.9457,
+        "mp_strength": 0.9428,
         "mp_record": "1-3-1",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/rock-river/rock-river-longhorns/basketball/girls",
@@ -25301,10 +25310,10 @@
         "power_rating_pct": 23.6,
         "mp_rank_state": 24,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.52,
-        "mp_strength": -0.2856,
+        "mp_rating": -3.53,
+        "mp_strength": -0.2922,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 15.5,
         "DEFR": 12.3,
@@ -25494,10 +25503,10 @@
         },
         "mp_rank_state": 24,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.52,
-        "mp_strength": -0.2856,
+        "mp_rating": -3.53,
+        "mp_strength": -0.2922,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/rock-river/rock-river-longhorns/basketball/girls",
@@ -25563,10 +25572,10 @@
         },
         "mp_rank_state": 24,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.52,
-        "mp_strength": -0.2856,
+        "mp_rating": -3.53,
+        "mp_strength": -0.2922,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/rock-river/rock-river-longhorns/basketball/girls",
@@ -25632,10 +25641,10 @@
         },
         "mp_rank_state": 24,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.52,
-        "mp_strength": -0.2856,
+        "mp_rating": -3.53,
+        "mp_strength": -0.2922,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/rock-river/rock-river-longhorns/basketball/girls",
@@ -25701,10 +25710,10 @@
         },
         "mp_rank_state": 24,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.52,
-        "mp_strength": -0.2856,
+        "mp_rating": -3.53,
+        "mp_strength": -0.2922,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/rock-river/rock-river-longhorns/basketball/girls",
@@ -25770,10 +25779,10 @@
         },
         "mp_rank_state": 24,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.52,
-        "mp_strength": -0.2856,
+        "mp_rating": -3.53,
+        "mp_strength": -0.2922,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/rock-river/rock-river-longhorns/basketball/girls",
@@ -25839,10 +25848,10 @@
         },
         "mp_rank_state": 24,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.52,
-        "mp_strength": -0.2856,
+        "mp_rating": -3.53,
+        "mp_strength": -0.2922,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/rock-river/rock-river-longhorns/basketball/girls",
@@ -25908,10 +25917,10 @@
         },
         "mp_rank_state": 24,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.52,
-        "mp_strength": -0.2856,
+        "mp_rating": -3.53,
+        "mp_strength": -0.2922,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/rock-river/rock-river-longhorns/basketball/girls",
@@ -25977,10 +25986,10 @@
         },
         "mp_rank_state": 24,
         "mp_rank_state_total": 33,
-        "mp_rating": -3.52,
-        "mp_strength": -0.2856,
+        "mp_rating": -3.53,
+        "mp_strength": -0.2922,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26000,7 +26009,7 @@
         "losses": 3,
         "win_pct": 0.5,
         "power_score": 2.22,
-        "power_rank": 20,
+        "power_rank": 19,
         "power_games": 6,
         "win_pct_vs_similar": 0.0,
         "power_rating": 7.26,
@@ -26010,10 +26019,10 @@
         "power_rating_pct": 75.4,
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 23.2,
         "DEFR": 10.8,
@@ -26081,7 +26090,7 @@
                 "opponent_name": "Timberline Wolves",
                 "result": "L",
                 "team_score": 17,
-                "opp_score": 67
+                "opp_score": 61
             },
             {
                 "game_id": "ee865e0a-3fc6-4ae6-9d65-cc53d7e194d1",
@@ -26293,10 +26302,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26362,10 +26371,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26431,10 +26440,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26500,10 +26509,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26569,10 +26578,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26638,10 +26647,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26707,10 +26716,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26776,10 +26785,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26845,10 +26854,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26914,10 +26923,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -26983,10 +26992,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/rock-springs/rock-springs-tigers/basketball/girls",
@@ -27052,10 +27061,10 @@
         },
         "mp_rank_state": 15,
         "mp_rank_state_total": 33,
-        "mp_rating": 2.97,
-        "mp_strength": 3.5252,
+        "mp_rating": 2.96,
+        "mp_strength": 3.5115,
         "mp_record": "3-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27075,7 +27084,7 @@
         "losses": 3,
         "win_pct": 0.4,
         "power_score": 1.54,
-        "power_rank": 21,
+        "power_rank": 20,
         "power_games": 5,
         "win_pct_vs_similar": 0.4,
         "power_rating": 1.37,
@@ -27086,9 +27095,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43",
+        "mp_updated": "2026-12-28T01:55:39",
         "MPG": 0.0,
         "PPG": 55.5,
         "DEFR": 29.8,
@@ -27279,9 +27288,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27348,9 +27357,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27417,9 +27426,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27486,9 +27495,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27555,9 +27564,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27624,9 +27633,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27693,9 +27702,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27762,9 +27771,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27831,9 +27840,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27900,9 +27909,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/cowley/rocky-mountain-grizzlies/basketball/girls",
@@ -27969,9 +27978,9 @@
         "mp_rank_state": 14,
         "mp_rank_state_total": 33,
         "mp_rating": 3.25,
-        "mp_strength": 9.2189,
+        "mp_strength": 9.2152,
         "mp_record": "2-3-0",
-        "mp_updated": "2026-12-24T01:55:43"
+        "mp_updated": "2026-12-28T01:55:39"
     },
     {
         "team_id": "wy/yoder/southeast-cyclones/basketball/girls",
@@ -27991,11 +28000,11 @@
         "losses": 1,
         "win_pct": 0.75,
         "power_score": 5.27,
-        "power_rank": 11,
+        "power_rank": 10,
         "power_games": 4,
         "win_pct_vs_similar": 1.0,
-        "power_rating": 4.08,
-        "power_performance": 8.08,
+        "power_rating": 4.07,
+        "power_performance": 8.07,
         "power_basis": "size_and_results",
         "power_confidence": "medium",
         "power_rating_pct": 62.8,
@@ -29126,7 +29135,7 @@
         "losses": 4,
         "win_pct": 0.333,
         "power_score": -5.06,
-        "power_rank": 41,
+        "power_rank": 40,
         "power_games": 6,
         "win_pct_vs_similar": 0.5,
         "power_rating": -0.05,
@@ -29136,10 +29145,10 @@
         "power_rating_pct": 44.4,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 35.0,
         "DEFR": 18.7,
@@ -29416,10 +29425,10 @@
         "Per_32": null,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/afton/star-valley-braves/basketball/girls",
@@ -29479,10 +29488,10 @@
         "Per_32": null,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/afton/star-valley-braves/basketball/girls",
@@ -29542,10 +29551,10 @@
         "Per_32": null,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/afton/star-valley-braves/basketball/girls",
@@ -29605,10 +29614,10 @@
         "Per_32": null,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/afton/star-valley-braves/basketball/girls",
@@ -29668,10 +29677,10 @@
         "Per_32": null,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/afton/star-valley-braves/basketball/girls",
@@ -29731,10 +29740,10 @@
         "Per_32": null,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/afton/star-valley-braves/basketball/girls",
@@ -29794,10 +29803,10 @@
         "Per_32": null,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/afton/star-valley-braves/basketball/girls",
@@ -29857,10 +29866,10 @@
         "Per_32": null,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/afton/star-valley-braves/basketball/girls",
@@ -29920,10 +29929,10 @@
         "Per_32": null,
         "mp_rank_state": 19,
         "mp_rank_state_total": 33,
-        "mp_rating": 1.39,
-        "mp_strength": 10.8416,
+        "mp_rating": 1.41,
+        "mp_strength": 10.8667,
         "mp_record": "2-4-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/wheatland/wheatland-bulldogs/basketball/girls",
@@ -29943,7 +29952,7 @@
         "losses": 2,
         "win_pct": 0.333,
         "power_score": -0.54,
-        "power_rank": 28,
+        "power_rank": 27,
         "power_games": 3,
         "win_pct_vs_similar": 1.0,
         "power_rating": 1.28,
@@ -30940,7 +30949,7 @@
         "losses": 3,
         "win_pct": 0.571,
         "power_score": -4.66,
-        "power_rank": 40,
+        "power_rank": 39,
         "power_games": 7,
         "win_pct_vs_similar": 0.5,
         "power_rating": -5.78,
@@ -30950,10 +30959,10 @@
         "power_rating_pct": 21.4,
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44",
+        "mp_updated": "2026-12-28T01:55:40",
         "MPG": 0.0,
         "PPG": 23.7,
         "DEFR": 17.0,
@@ -31242,10 +31251,10 @@
         },
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/wright/wright-panthers/basketball/girls",
@@ -31311,10 +31320,10 @@
         },
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/wright/wright-panthers/basketball/girls",
@@ -31380,10 +31389,10 @@
         },
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/wright/wright-panthers/basketball/girls",
@@ -31449,10 +31458,10 @@
         },
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/wright/wright-panthers/basketball/girls",
@@ -31518,10 +31527,10 @@
         },
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/wright/wright-panthers/basketball/girls",
@@ -31587,10 +31596,10 @@
         },
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/wright/wright-panthers/basketball/girls",
@@ -31656,10 +31665,10 @@
         },
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/wright/wright-panthers/basketball/girls",
@@ -31725,10 +31734,10 @@
         },
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     },
     {
         "team_id": "wy/wright/wright-panthers/basketball/girls",
@@ -31794,9 +31803,9 @@
         },
         "mp_rank_state": 22,
         "mp_rank_state_total": 33,
-        "mp_rating": -2.27,
-        "mp_strength": -4.7846,
+        "mp_rating": -2.28,
+        "mp_strength": -4.791,
         "mp_record": "4-3-0",
-        "mp_updated": "2026-12-24T01:55:44"
+        "mp_updated": "2026-12-28T01:55:40"
     }
 ]
