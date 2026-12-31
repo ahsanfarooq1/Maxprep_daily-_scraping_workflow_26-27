@@ -3081,7 +3081,7 @@
         "team_name": "Pickens Academy Pirates",
         "city": "Carrollton",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Pickens County Tornadoes",
@@ -4935,7 +4935,7 @@
         "team_name": "Lamar Warriors",
         "city": "Lamar",
         "state": "AR",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Lavaca Golden Arrows",
@@ -8703,7 +8703,7 @@
         "team_name": "Biggs Wolverines",
         "city": "Biggs",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Birmingham Patriots",
@@ -23865,7 +23865,7 @@
         "team_name": "Maclay Marauders",
         "city": "Tallahassee",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Madison County Cowboys",
@@ -33357,7 +33357,7 @@
         "team_name": "Abingdon Avon Tornadoes",
         "city": "Abingdon",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Acero Garcia Patriots",
@@ -54153,7 +54153,7 @@
         "team_name": "Glenn Bobcats",
         "city": "Bay City",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Glenn Rockets",
@@ -54459,7 +54459,7 @@
         "team_name": "Hillsdale Academy Colts",
         "city": "Hillsdale",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Hillsdale Colts",
@@ -77271,7 +77271,7 @@
         "team_name": "Silver Slvr Ftg Colts",
         "city": "Silver City",
         "state": "NM",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Socorro Warriors",
@@ -105393,7 +105393,7 @@
         "team_name": "Benbrook Bobcats",
         "city": "Benbrook",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Benjamin Davis Panthers",
@@ -118539,7 +118539,7 @@
         "team_name": "Ridgeview Wolfpack",
         "city": "Clintwood",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Rise Academy",
@@ -118725,7 +118725,7 @@
         "team_name": "Spotswood Trailblazers",
         "city": "Penn Laird",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Spotsylvania Knights",
@@ -120897,7 +120897,7 @@
         "team_name": "Meadowdale Mavericks",
         "city": "Lynnwood",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Medical Lake Cardinals",
@@ -120993,7 +120993,7 @@
         "team_name": "Mountlake Terrace Hawks",
         "city": "Mountlake Terrace",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mt Baker Mountaineers",
@@ -121017,7 +121017,7 @@
         "team_name": "Muckleshoot Tribal Kings",
         "city": "Auburn",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Naches Valley Rangers",
@@ -121617,7 +121617,7 @@
         "team_name": "South Kitsap Wolves",
         "city": "Port Orchard",
         "state": "WA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "South Whidbey Falcons",
@@ -125727,7 +125727,7 @@
         "team_name": "Richwood Lumberjacks",
         "city": "Richwood",
         "state": "WV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Ripley Christian Academy Rhinos",
