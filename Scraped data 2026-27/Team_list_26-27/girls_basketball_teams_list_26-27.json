@@ -2769,7 +2769,7 @@
         "team_name": "Meek Tigers",
         "city": "Arley",
         "state": "AL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Midfield Patriots",
@@ -7383,7 +7383,7 @@
         "team_name": "Rio Rico Hawks",
         "city": "Rio Rico",
         "state": "AZ",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "River Valley Dust Devils",
@@ -13305,7 +13305,7 @@
         "team_name": "Mountain View Spartans",
         "city": "Mountain View",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Mountain View Vikings",
@@ -21675,7 +21675,7 @@
         "team_name": "Bolles Bulldogs",
         "city": "Jacksonville",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Bonita Springs Bullsharks",
@@ -33045,7 +33045,7 @@
         "team_name": "Post Falls Trojans",
         "city": "Post Falls",
         "state": "ID",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Potlatch Loggers",
@@ -36987,7 +36987,7 @@
         "team_name": "Richwoods Knights",
         "city": "Peoria",
         "state": "IL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Rickover Naval Seadragons",
@@ -53409,7 +53409,7 @@
         "team_name": "Clarkston Wolves",
         "city": "Clarkston",
         "state": "MI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Clawson Trojans",
@@ -68721,7 +68721,7 @@
         "team_name": "North Edgecombe Warriors",
         "city": "Tarboro",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "North Forsyth Vikings",
@@ -77001,7 +77001,7 @@
         "team_name": "Miyamura Patriots",
         "city": "Gallup",
         "state": "NM",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Monte Del Sol Charter Dragons",
@@ -107931,7 +107931,7 @@
         "team_name": "Fort Bend Christian Academy Eagles",
         "city": "Sugar Land",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Fort Bend Clements Rangers",
@@ -122901,7 +122901,7 @@
         "team_name": "Franklin Sabers",
         "city": "Franklin",
         "state": "WI",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Frederic Vikings",

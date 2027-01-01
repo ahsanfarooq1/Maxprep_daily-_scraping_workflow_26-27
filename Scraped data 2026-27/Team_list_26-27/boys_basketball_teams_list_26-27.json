@@ -12549,7 +12549,7 @@
         "team_name": "La Jolla Country Day Torreys",
         "city": "La Jolla",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "La Jolla Vikings",
@@ -16095,7 +16095,7 @@
         "team_name": "Sonoma Valley Dragons",
         "city": "Sonoma",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Sonora Raiders",
@@ -17589,7 +17589,7 @@
         "team_name": "Willows Honkers",
         "city": "Willows",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wilson Mules",
@@ -17751,7 +17751,7 @@
         "team_name": "Yosemite Badgers",
         "city": "Oakhurst",
         "state": "CA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Yreka Miners",
@@ -17865,7 +17865,7 @@
         "team_name": "Arvada Bulldogs",
         "city": "Arvada",
         "state": "CO",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Arvada West Wildcats",
@@ -22107,7 +22107,7 @@
         "team_name": "Academy Of Central Florida National Golden Bulls",
         "city": "Orlando",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Admiral Farragut Blue Jackets",
@@ -25299,7 +25299,7 @@
         "team_name": "Milton Panthers",
         "city": "Milton",
         "state": "FL",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Miramar Patriots",
@@ -29751,7 +29751,7 @@
         "team_name": "Macon County Bulldogs",
         "city": "Montezuma",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Madison County Red Raiders",
@@ -30939,7 +30939,7 @@
         "team_name": "Tattnall County Battle Creek Warriors",
         "city": "Reidsville",
         "state": "GA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Tattnall Square Academy Trojans",
@@ -40977,7 +40977,7 @@
         "team_name": "Fort Wayne Blackhawk Christian Braves",
         "city": "Fort Wayne",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Fort Wayne Canterbury Cavaliers",
@@ -42147,7 +42147,7 @@
         "team_name": "Owen Valley Patriots",
         "city": "Spencer",
         "state": "IN",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Paoli Rams",
@@ -71745,7 +71745,7 @@
         "team_name": "John A Holmes Aces",
         "city": "Edenton",
         "state": "NC",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "John Paul Ii Catholic Saints",
@@ -81945,7 +81945,7 @@
         "team_name": "Virgin Valley Bulldogs",
         "city": "Mesquite",
         "state": "NV",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Virginia City Muckers",
@@ -90723,7 +90723,7 @@
         "team_name": "Hopewell Loudon Chieftains",
         "city": "Bascom",
         "state": "OH",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Horizon Science Academy",
@@ -96843,7 +96843,7 @@
         "team_name": "Weleetka Outlaws",
         "city": "Weleetka",
         "state": "OK",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Wellston Tigers",
@@ -109959,7 +109959,7 @@
         "team_name": "Alto Yellowjackets",
         "city": "Alto",
         "state": "TX",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Alvarado Indians",
@@ -123321,7 +123321,7 @@
         "team_name": "George Wythe Maroons",
         "city": "Wytheville",
         "state": "VA",
-        "data_availablity": "none"
+        "data_availablity": "partial"
     },
     {
         "team_name": "Giles Spartans",
